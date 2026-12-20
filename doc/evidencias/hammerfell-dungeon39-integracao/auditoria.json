@@ -1,0 +1,49 @@
+{
+  "base": "1c13726a593377f4f1487afcdbf1e0233234e304",
+  "sourceBranch": "feature/opcional-hammerfell-dungeon-39",
+  "sourceSha": "e80cc95a3a38c106b913a0a58e5f47a82be75630",
+  "integrationBranch": "feature/integracao-hammerfell-dungeon39",
+  "integrationMerge": "33ea1384b6534665b21adb187cd9afde41cf89d1",
+  "sharedFiles": [
+    "data/MapInfos.json",
+    "js/plugins.js"
+  ],
+  "priorMapInfosArrayEntriesPreserved": 26,
+  "priorPluginRecordsPreserved": 71,
+  "pluginOrderAndParametersPreserved": true,
+  "existingRuntimeFilesByteIdentical": 512,
+  "campaignTablesMapsAssetsUnchanged": true,
+  "pilotRuntimeFilesAdded": [
+    "data/ArenaHammerfellDungeon39.json",
+    "data/Map026.json",
+    "js/plugins/Arena_HammerfellDungeon39.js"
+  ],
+  "pilotPluginUnmodifiedFromAuthor": true,
+  "onlyAuthorizedBranchMerged": true,
+  "otherWorktreesUnchanged": 75,
+  "visualProposalsKeptSeparate": 13,
+  "reservedMapId": 26,
+  "encounters": 8,
+  "doors": 14,
+  "nativeTraversal": {
+    "reachable": 9065,
+    "open": 9072,
+    "solidPropBases": 7,
+    "oneWayEdges": 0
+  },
+  "browser": "159.0.8154.110",
+  "successfulFocalChecks": 14,
+  "readOnlySourceHashChecks": 6,
+  "localLinksChecked": 45,
+  "debugOnly": true,
+  "worldMapOrCampaignDestinationAdded": false,
+  "pagesPublished": false,
+  "personalSavesUsed": false,
+  "manualApproval": false,
+  "limits": [
+    "Controlled current-format save, not a historical fixture",
+    "Automated pass does not approve fidelity, visual direction, navigation or balance",
+    "Procedural assembly from source snapshot and OpenTESArena interpretation; no DOS observation",
+    "Human assets, column/roots/hatch, stairs and covered water remain pending"
+  ]
+}

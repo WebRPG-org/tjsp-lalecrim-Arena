@@ -1,0 +1,45 @@
+{
+  "readOnly": true,
+  "originalExecuted": false,
+  "hashes": [
+    {
+      "name": "GLOBAL.BSA",
+      "recorded": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d",
+      "actual": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+    },
+    {
+      "name": "RANDOM1.MIF",
+      "recorded": "48d36718291522f626d258c7fdc6802d482ecf5ea00e6031aa66827323a73b97",
+      "actual": "48d36718291522f626d258c7fdc6802d482ecf5ea00e6031aa66827323a73b97"
+    },
+    {
+      "name": "CITYDATA.65",
+      "recorded": "db2dd184d96e7fb8df052d8e157b2bf2f15ccf6e37e53d8a943f0dd9a7ed5ab2",
+      "actual": "db2dd184d96e7fb8df052d8e157b2bf2f15ccf6e37e53d8a943f0dd9a7ed5ab2"
+    },
+    {
+      "name": "ACD.EXE",
+      "recorded": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+      "actual": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d"
+    },
+    {
+      "name": "GLOBAL.BSA/RANDOM1.MIF (não usado)",
+      "recorded": "82461f414e1b2e88e72cf30643e64252c20b49c33de43e5105538fa9985174b6",
+      "actual": "82461f414e1b2e88e72cf30643e64252c20b49c33de43e5105538fa9985174b6"
+    },
+    {
+      "name": "RD1.INF",
+      "recorded": "0312c79ebae65d54ebd6ee6499a451ebc1dc68cb41f80db6ca39534face4af1e",
+      "actual": "0312c79ebae65d54ebd6ee6499a451ebc1dc68cb41f80db6ca39534face4af1e"
+    }
+  ],
+  "slot": {
+    "index": 39,
+    "name": "",
+    "position": [
+      275,
+      80
+    ]
+  },
+  "limit": "Confere identidade dos insumos e registro CITYDATA; composição procedural vem da interpretação autoral/OpenTESArena, sem observação DOS."
+}

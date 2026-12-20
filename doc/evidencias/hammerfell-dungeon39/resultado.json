@@ -1,0 +1,16 @@
+{
+  "base": "60005bb50e265cf75553690e599da500e2b4b25c",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "duas reconstruções idênticas",
+    "runtime preexistente intacto; somente MapInfos.json e plugins.js receberam uma entrada cada",
+    "2048 células MIF correspondem à grade 3×3; 1008 abertas; sem vínculo com campanha, mapa mundial ou descanso",
+    "entrada pelo Debug Hub com teclado; salvamento normal bloqueado",
+    "ida e volta nativas: 9065/9072 tiles (diferença = 7 bases sólidas)",
+    "14 portas: bloqueio, abertura, travessia e fechamento pelos dois lados",
+    "RAM restaura posição, porta e inventário",
+    "contato e vitória de rato e goblin; derrota registrada só na sessão; quests iguais",
+    "saída com cancelamento; armazenamento do navegador idêntico; sem erro de página ou recurso ausente"
+  ],
+  "limits": "Automação não equivale à avaliação visual, de navegação ou de balanceamento do responsável."
+}
