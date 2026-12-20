@@ -79,3 +79,25 @@ Implementação M01-13 e testes técnicos em LOOT_M01_13.md e evidencias/m01-13;
 ## Resolução M01-13
 
 Mantida a definição existente de loot individual de origem: limite de uma peça por inimigo, não por batalha. Resumo agregado não perde origem no recibo. Gate low-quality item, candidatos arma/armadura e raridade substitutiva explicitados em LOOT_M01_13.md. Coleta automática após vitória, sem pagamento paralelo nativo; EXP preservada uma vez. Reserva persistente para excedentes, sem perda silenciosa no limite. Chave de MQ01 mantém evento-fonte na cela, sem drop aleatório obrigatório; integração de fonte em tabela validada somente no laboratório. Raridade2% e4 variantes +1 são balanceamento provisório, não dados do original. Esta seção substitui indefinições históricas sobre momento/resolução/apresentação/capacidade.
+
+## REF05 — pesquisa de drops por espécie
+
+Registro único da pesquisa documental REF05, uma subseção por espécie. **Nenhuma tabela, chance, valor, item ou recompensa foi alterado por esta pesquisa.** A seção comum "Mecânica genérica de criaturas" (fontes UESP/OpenTESArena, fórmula, divergência de índice e verificação no ACD.EXE) foi publicada na branch `feature/qualidade-ref05-drops-rato` (`e3d5d51`); ao integrar, manter um único cabeçalho desta seção e a ordem rato → goblin → esqueleto.
+
+### Esqueleto (`Enemies` 4)
+
+Base: `origin/develop` `8b76f85ecff0e09f7994e797b02268d8829c96f1`, branch `feature/qualidade-ref05-drops-esqueleto`. Consultas em 20/12/2026.
+
+| Tipo | Registro |
+| --- | --- |
+| **Fontes e localização** | `doc/wiki/Arena_Monsters…pdf` pp.17–18 (já citada em SKELETON_M02.md); [Arena:Monsters](https://en.uesp.net/wiki/Arena:Monsters), entrada *Skeleton*; [Arena:Skeleton](https://en.uesp.net/wiki/Arena:Skeleton); [Arena talk:Monsters](https://en.uesp.net/wiki/Arena_talk:Monsters), seções *Skeleton*, *Conflicting In Game Data* e *Monster Loot Chance and no corpse*; Player's Guide PDF88/impresso 80 já citado em SKELETON_M02.md; seção comum (branch do rato). |
+| **Fato confirmado** | UESP: Vida 25–45, dano 2–16, EXP Vida×15+250 (625–925), metade do dano de adagas, espadas, machados e arcos. Linha *Loot* **vazia**, apenas "(?)" para *Pages Missing Data*; página individual idêntica. Discussão da UESP trata só de EXP (média observada 856,5 em 23 vitórias, Kalevala 2011) e não de loot. Sem nível informado. |
+| **Pode deixar loot?** | **Não confirmado.** Nenhuma fonte consultada afirma nem nega. |
+| **Corpo** | A nota do Codex Scientia citada na discussão lista quem "vaporize after being killed" (fantasmas, wraith, homunculus, firedaemon, vampiro, lich); **o esqueleto não aparece**. Interpretação: provavelmente deixa corpo revistável, mas a tabela `CreatureHasNoCorpse` não foi lida. Não confirmado. |
+| **Categorias, ouro e quantidade** | Não confirmados. Haveria um registro de quatro bytes na tabela genérica, de valor não publicado. A quantidade de ouro dependeria do nível da espécie, desconhecido. |
+| **Equipamentos, materiais, livros, poções** | Não confirmados. A espada do sprite **não** foi usada como evidência de drop. |
+| **Condições** | Segundo OpenTESArena, só o nível fixo da espécie (item mágico/poção > 2; arma/armadura mágica > 6). EXP alta não permite deduzir o nível. |
+| **Específica ou genérica** | Valores específicos da espécie em tabela/algoritmo genéricos. |
+| **Adaptação atual do Arena** | `data/ArenaLoot.json`, inimigo 4: todas as chances 0, `difficulty: "campaign exemplar; item/gold loot unknown, deliberately empty"`; `Enemies.json` 4: `gold` 0, EXP 50 (adaptação, não a fórmula original). SKELETON_M02.md já registra o vazio como decisão provisória por loot desconhecido. Esqueletos aparecem em vários encontros de Stonekeep, então uma mudança futura afetaria a economia da dungeon. |
+| **Divergência comprovada** | Nenhuma. |
+| **Ponto para revisão futura** | Ler o registro do esqueleto em 0x37605, seu nível em 0x3E669 e `CreatureHasNoCorpse` no ACD.EXE, com o alinhamento de índice descrito na seção comum. Até lá, manter o vazio como provisório e não como ausência comprovada. |
