@@ -500,5 +500,79 @@
     "evidence": "doc/evidencias/stonekeep-a3-tesouros/fontes.json",
     "preserved": "IDs 0–836, terreno,180 contatos/70 portas,quest,pergaminho; refúgio50,60 e chave opcional permanecem pendentes",
     "result": "doc/evidencias/stonekeep-a3-tesouros/resultado.json"
+  },
+  "refuge5060": {
+    "original": [
+      50,
+      60
+    ],
+    "map015": [
+      120,
+      183
+    ],
+    "status": "pendente: travessia sobre volumes baixos ainda não comprovada",
+    "surface": {
+      "map1": "0x1808",
+      "flor": "0x0600",
+      "bottomUnits": 0,
+      "topUnits": 25,
+      "side": "CASF.SET / BOXSIDE8",
+      "cap": "FLCAS_A1.IMG / BOXCAP0"
+    },
+    "access": {
+      "localSourceCells": 9,
+      "localTiles": 81,
+      "disconnectedEvenWithAllDoorsOpen": true,
+      "underpassApplicable": false,
+      "reason": "Volumes de base0, sem folga inferior; não há água neste trajeto."
+    },
+    "restAuthorized": false,
+    "activeRefugesBefore": 6,
+    "activeRefugesAfter": 6,
+    "observationNeeded": {
+      "north": [
+        [
+          50,
+          57
+        ],
+        [
+          50,
+          58
+        ],
+        [
+          50,
+          59
+        ],
+        [
+          50,
+          60
+        ]
+      ],
+      "northTopUnits": [
+        0,
+        31,
+        44,
+        25
+      ],
+      "south": [
+        [
+          47,
+          63
+        ],
+        [
+          48,
+          63
+        ],
+        [
+          48,
+          62
+        ]
+      ],
+      "southObstacleTopUnits": 44,
+      "question": "Como cruzar e retornar no original: caminhada/degrau automático, salto ou escalada? Confirmar os volumes específicos; manual geral e física do OpenTESArena não resolvem isso."
+    },
+    "evidence": "doc/evidencias/stonekeep-refugio-5060/diagnostico.json",
+    "diagram": "doc/evidencias/stonekeep-refugio-5060/planta-local.png",
+    "runtimeChanges": false
   }
 }

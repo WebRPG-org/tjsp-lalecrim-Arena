@@ -1,0 +1,650 @@
+{
+  "source": {
+    "mif": "39699021.MIF",
+    "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "layersFreshlyDecoded": {
+      "MAP1": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da",
+      "FLOR": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+    },
+    "map2TagPresent": false,
+    "inf": "STKEEP1.INF: BOXSIDE8=CASF.SET#4; BOXCAP0=FLCAS_A1.IMG; CEILING150",
+    "infArchiveBytesMatchPriorExtraction": true,
+    "infArchiveSha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+    "heightTables": "Existing EXE/ACD extraction, not freshly unpacked; source hashes retained below",
+    "heightTableSource": {
+      "exeSHA256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+      "unpackedSHA256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+      "length": 305520,
+      "boxArraysOffset": "0x48594",
+      "heightsInterior": [
+        0,
+        12,
+        25,
+        37,
+        50,
+        62,
+        75,
+        87
+      ],
+      "thicknessesInterior": [
+        6,
+        13,
+        19,
+        25,
+        31,
+        38,
+        44,
+        50,
+        56,
+        63,
+        69,
+        75,
+        81,
+        88,
+        94,
+        100
+      ]
+    }
+  },
+  "candidate": {
+    "original": [
+      50,
+      60
+    ],
+    "map015": [
+      120,
+      183
+    ],
+    "map1": "0x1808",
+    "flor": "0x600",
+    "region": 4,
+    "inOptimisticMain": false,
+    "heightIndex": 0,
+    "thicknessIndex": 3,
+    "bottomUnits": 0,
+    "thicknessUnits": 25,
+    "topUnits": 25,
+    "boxSide": 8,
+    "boxCap": 0,
+    "lowerClearanceForExistingUnderpass": false,
+    "triggerRecordsAtPosition": []
+  },
+  "classification": {
+    "visual": "Confirmed dry low raised platform, CASF sides/FLCAS_A1 cap; same0x1808 as six existing points. Neither a bed denomination nor an individual rest action was established by a dedicated record.",
+    "access": "Not connected even in generous region graph with all70doors open. Three local chains need traversal ON floor-based raised volumes, not UNDER a suspended structure.",
+    "restAuthorization": "Not registered/authorized. Surface can remain a candidate under the existing explicit-point adaptation; access/return must be established first.",
+    "conclusion": "Evidence insufficient for circulation change. Keep pending; no event, collider, recovery behavior or runtime file changed."
+  },
+  "component": {
+    "optimisticMainTiles": 32772,
+    "localTiles": 81,
+    "localOriginalCells": [
+      [
+        47,
+        58
+      ],
+      [
+        47,
+        59
+      ],
+      [
+        47,
+        60
+      ],
+      [
+        50,
+        60
+      ],
+      [
+        47,
+        61
+      ],
+      [
+        48,
+        61
+      ],
+      [
+        49,
+        61
+      ],
+      [
+        50,
+        61
+      ],
+      [
+        48,
+        62
+      ]
+    ],
+    "nativeGraphEvidenceReused": "doc/evidencias/stonekeep-acessos-finais-v01/depois.json:120,183 unreachable",
+    "limits": "Static generous region upper bound, not a new native movement test, original physics simulator, or proof that main-side entry cells are free of objects."
+  },
+  "routesToObserve": [
+    {
+      "id": "north",
+      "volumes": [
+        {
+          "original": [
+            50,
+            58
+          ],
+          "map015": [
+            120,
+            177
+          ],
+          "map1": "0x20e3",
+          "flor": "0x200",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 4,
+          "bottomUnits": 0,
+          "thicknessUnits": 31,
+          "topUnits": 31,
+          "boxSide": 3,
+          "boxCap": 14,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            50,
+            59
+          ],
+          "map015": [
+            120,
+            180
+          ],
+          "map1": "0x300d",
+          "flor": "0x200",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 6,
+          "bottomUnits": 0,
+          "thicknessUnits": 44,
+          "topUnits": 44,
+          "boxSide": 13,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        }
+      ],
+      "uncertainty": "Confirmar subida e descida entre piso, topo31, topo44 e topo25; caminhar basta ou exige salto/escalada?",
+      "cells": [
+        {
+          "original": [
+            50,
+            57
+          ],
+          "map015": [
+            120,
+            174
+          ],
+          "map1": "0x8024",
+          "flor": "0x200",
+          "region": 4,
+          "inOptimisticMain": true,
+          "flatResource": "CLOTHES.IMG"
+        },
+        {
+          "original": [
+            50,
+            58
+          ],
+          "map015": [
+            120,
+            177
+          ],
+          "map1": "0x20e3",
+          "flor": "0x200",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 4,
+          "bottomUnits": 0,
+          "thicknessUnits": 31,
+          "topUnits": 31,
+          "boxSide": 3,
+          "boxCap": 14,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            50,
+            59
+          ],
+          "map015": [
+            120,
+            180
+          ],
+          "map1": "0x300d",
+          "flor": "0x200",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 6,
+          "bottomUnits": 0,
+          "thicknessUnits": 44,
+          "topUnits": 44,
+          "boxSide": 13,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            50,
+            60
+          ],
+          "map015": [
+            120,
+            183
+          ],
+          "map1": "0x1808",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 3,
+          "bottomUnits": 0,
+          "thicknessUnits": 25,
+          "topUnits": 25,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "volumes": [
+        {
+          "original": [
+            48,
+            63
+          ],
+          "map015": [
+            126,
+            192
+          ],
+          "map1": "0x3008",
+          "flor": "0x600",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 6,
+          "bottomUnits": 0,
+          "thicknessUnits": 44,
+          "topUnits": 44,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        }
+      ],
+      "uncertainty": "Confirmar transposição e retorno do volume44 em48,63 a partir do piso47,63. Não há folga inferior.",
+      "cells": [
+        {
+          "original": [
+            47,
+            63
+          ],
+          "map015": [
+            129,
+            192
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": true
+        },
+        {
+          "original": [
+            48,
+            63
+          ],
+          "map015": [
+            126,
+            192
+          ],
+          "map1": "0x3008",
+          "flor": "0x600",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 6,
+          "bottomUnits": 0,
+          "thicknessUnits": 44,
+          "topUnits": 44,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            48,
+            62
+          ],
+          "map015": [
+            126,
+            189
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            48,
+            61
+          ],
+          "map015": [
+            126,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            49,
+            61
+          ],
+          "map015": [
+            123,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            50,
+            61
+          ],
+          "map015": [
+            120,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            50,
+            60
+          ],
+          "map015": [
+            120,
+            183
+          ],
+          "map1": "0x1808",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 3,
+          "bottomUnits": 0,
+          "thicknessUnits": 25,
+          "topUnits": 25,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "volumes": [
+        {
+          "original": [
+            46,
+            57
+          ],
+          "map015": [
+            132,
+            174
+          ],
+          "map1": "0x4008",
+          "flor": "0x200",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 8,
+          "bottomUnits": 0,
+          "thicknessUnits": 56,
+          "topUnits": 56,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            47,
+            57
+          ],
+          "map015": [
+            129,
+            174
+          ],
+          "map1": "0x3008",
+          "flor": "0x600",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 6,
+          "bottomUnits": 0,
+          "thicknessUnits": 44,
+          "topUnits": 44,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        }
+      ],
+      "uncertainty": "Confirmar subida/retorno nos topos56/44; não equivalem ao padrão de plataforma25 já adaptado.",
+      "cells": [
+        {
+          "original": [
+            45,
+            57
+          ],
+          "map015": [
+            135,
+            174
+          ],
+          "map1": "0x0",
+          "flor": "0x200",
+          "region": 4,
+          "inOptimisticMain": true
+        },
+        {
+          "original": [
+            46,
+            57
+          ],
+          "map015": [
+            132,
+            174
+          ],
+          "map1": "0x4008",
+          "flor": "0x200",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 8,
+          "bottomUnits": 0,
+          "thicknessUnits": 56,
+          "topUnits": 56,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            47,
+            57
+          ],
+          "map015": [
+            129,
+            174
+          ],
+          "map1": "0x3008",
+          "flor": "0x600",
+          "region": 1,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 6,
+          "bottomUnits": 0,
+          "thicknessUnits": 44,
+          "topUnits": 44,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        },
+        {
+          "original": [
+            47,
+            58
+          ],
+          "map015": [
+            129,
+            177
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            47,
+            59
+          ],
+          "map015": [
+            129,
+            180
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            47,
+            60
+          ],
+          "map015": [
+            129,
+            183
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            47,
+            61
+          ],
+          "map015": [
+            129,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            48,
+            61
+          ],
+          "map015": [
+            126,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            49,
+            61
+          ],
+          "map015": [
+            123,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            50,
+            61
+          ],
+          "map015": [
+            120,
+            186
+          ],
+          "map1": "0x0",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false
+        },
+        {
+          "original": [
+            50,
+            60
+          ],
+          "map015": [
+            120,
+            183
+          ],
+          "map1": "0x1808",
+          "flor": "0x600",
+          "region": 4,
+          "inOptimisticMain": false,
+          "heightIndex": 0,
+          "thicknessIndex": 3,
+          "bottomUnits": 0,
+          "thicknessUnits": 25,
+          "topUnits": 25,
+          "boxSide": 8,
+          "boxCap": 0,
+          "lowerClearanceForExistingUnderpass": false
+        }
+      ]
+    }
+  ],
+  "rules": [
+    "doc/POCOES_E_DESCANSO_M01_17.md: explicit adapted points; no immunity or automatic authorization of all raised surfaces",
+    "Installed Manual.pdf PDFpage4: vertical/running jump, influenced by Strength/Speed; does not specify traversability of these cells or an automatic step limit",
+    "Existing OpenTESArena MapGeneration.cpp:595–677 decodes platform textures/dimensions; auxiliary format interpretation, not original DOS movement validation",
+    "Existing OpenTESArena Player.h STEPPING_HEIGHT0.25 is reimplementation guidance, not confirmed original physics; Player.cpp documents unfinished stair stepping"
+  ],
+  "counts": {
+    "refugesBefore": 6,
+    "refugesAfter": 6,
+    "treasuresPreserved": 22,
+    "encountersPreserved": 180,
+    "doorsPreserved": 70
+  },
+  "notExecuted": [
+    "No DOS observation, browser campaign, rest/save/load or map reconstruction: no implementation/runtime delta",
+    "No new mechanics or recovery/risk rules",
+    "No investigation of optional iron key",
+    "Owner manual tests and M02-BAL remain pending"
+  ]
+}
