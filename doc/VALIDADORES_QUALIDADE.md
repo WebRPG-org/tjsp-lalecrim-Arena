@@ -10,7 +10,7 @@ Entrega `d6e017209f111cdccef77e47b7c1f153eb38c1b4` incorporada com a consolidaç
 
 **Pesquisa reutilizada:** a checagem de dados de Fang Lair reproduziu o resultado existente ([resultado](evidencias/integracao-validadores-pesquisa/pesquisa.json)), sem observação no DOSBox nem inferir fachada exterior, vagonete ou espécie do Servo. [Auditoria de escopo/worktrees e propostas separadas](evidencias/integracao-validadores-pesquisa/auditoria.json).
 
-**Não executado:** suíte completa, demais focais de gameplay, percurso Chrome e testes manuais/físicos. Nenhuma cobertura desses testes ou aprovação visual é presumida. O jogo público continua na fonte `d976d655c233321d654b989bdb1aec4c8459406c`; os commits posteriores de documentação/ferramentas não mudam seu runtime. M02/QUALIDADE-01 continuam abertos. Detalhes da manutenção original e suas evidências seguem abaixo.
+**Não executado:** suíte completa, demais focais de gameplay, percurso Chrome e testes manuais/físicos. Nenhuma cobertura desses testes ou aprovação visual é presumida. O jogo público continua na fonte `d976d655c233321d654b989bdb1aec4c8459406c`; a integração dos três validadores/documentos não mudou seu runtime. A geometria posterior de Fang Lair (main 62f91bc) altera dois JSON de campanha e ainda não foi publicada. M02/QUALIDADE-01 continuam abertos. Detalhes da manutenção original e suas evidências seguem abaixo.
 
 Estado: **validadores recuperados para o estado atual**. Isto não aprova a suíte inteira nem substitui testes manuais.
 
@@ -80,5 +80,5 @@ Exemplos:
 ## Limites
 
 - Não alterei código ou dados do jogo. Só mudaram estes dois validadores, e acrescentei a verificação de mutações.
-- Os demais testes do repositório não foram revisados. As falhas preexistentes de `test-inventory`, `test-abilities`, `test-local-groups` e `test-persistence`, registradas na entrega de favoritos, continuam fora desta manutenção.
+- No recorte histórico destes dois validadores, os quatro testes focais permaneceram fora da manutenção. Posteriormente foram recuperados nas quatro branches autorizadas e executados no resultado integrado: inventário 18, habilidades 629/192 ações, persistência 27 e grupos locais 16 casos, todos aprovados tecnicamente. [Estado vigente e limites](ROTEIRO_AVALIACAO_QUALIDADE.md#manutenção-integrada-dos-quatro-testes--estado-posterior-à-geometria-de-fang-lair). Isso não amplia a cobertura desta execução dos validadores nem declara a suíte completa aprovada.
 - Isto não aprova a suíte inteira e não equivale a aprovação manual.
