@@ -13,7 +13,9 @@ module.exports = function (map, config) {
     const treasureTemplate = imperial.events[dungeon.integration.treasures[0].eventId];
     const refugeTemplate = imperial.events[recovery.restPoints.find(point => point.dungeonRefuge).eventId];
     const containerFlats = new Set([7, 8, 9, 10, 11, 17, 18]); // STKEEP1 ITEM2–8.
-    const blockedTreasures = new Set(['21,4', '12,5', '11,13', '16,13']);
+    // Append the newly reachable A3 piles AFTER legacy treasures/refuges below.
+    // Inserting them in inventory order would renumber saved events 813–836.
+    const a3Treasures = new Set(['21,4', '12,5', '11,13', '16,13']);
     const blockedRefuge = '50,60';
 
     function append(source, id, template, name, call) {
@@ -31,7 +33,7 @@ module.exports = function (map, config) {
     }
 
     config.treasures = inventory.optionalSources
-        .filter(source => containerFlats.has(source.flat) && !blockedTreasures.has(source.original.join(',')))
+        .filter(source => containerFlats.has(source.flat) && !a3Treasures.has(source.original.join(',')))
         .map(source => ({
             ...append(source, 'MQ02.stonekeep.treasure.' + source.original.join('.'),
                 treasureTemplate, 'Tesouro de Stonekeep', 'ArenaStonekeepWhole.collectTreasure(this);'),
@@ -49,6 +51,20 @@ module.exports = function (map, config) {
             source: 'STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado.'
         });
     }
-    config.provisionsPending = { treasures: [...blockedTreasures], refuges: [blockedRefuge] };
+    for (const source of inventory.optionalSources.filter(source => a3Treasures.has(source.original.join(',')))) {
+        // Fresh MIF/INF check: ITEM4/TREASRE1 (flat9), ITEM6/TREASRE3 (flat11).
+        // These are piles, not an inference from an unknown container's filename.
+        if (![[9, 'TREASRE1.IMG'], [11, 'TREASRE3.IMG']].some(([flat, file]) =>
+            source.flat === flat && source.resource === file)) throw Error('Stonekeep A3: fonte não confirmada');
+        config.treasures.push({
+            ...append(source, 'MQ02.stonekeep.treasure.' + source.original.join('.'),
+                treasureTemplate, 'Tesouro de Stonekeep', 'ArenaStonekeepWhole.collectTreasure(this);'),
+            sourceFlat: source.resource
+        });
+    }
+    if (config.treasures.length !== 22 || config.treasures.slice(-4).length !== a3Treasures.size) {
+        throw Error('Stonekeep A3: inventário de tesouros incompleto');
+    }
+    config.provisionsPending = { treasures: [], refuges: [blockedRefuge] };
     fs.writeFileSync(path.join(root, 'data/ArenaRecovery.json'), JSON.stringify(recovery, null, 2) + '\n');
 };
