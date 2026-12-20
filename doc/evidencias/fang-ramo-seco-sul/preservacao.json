@@ -1,0 +1,52 @@
+{
+  "base": "1e962062b0b6ee044592a932c15e7744d693493f",
+  "branch": "feature/m02-fang-ramo-seco-sul",
+  "runtimeFilesByteIdentical": 517,
+  "runtimeDiffEmpty": true,
+  "matrixChangesOnly": [
+    "levels[1].geometryTriage.southDryBranchReview",
+    "levels[1].geometryTriage.remainingSourceInventory.omittedDryPatches.reason"
+  ],
+  "previousMatrixOtherwiseIdentical": true,
+  "northDiagnosisAndEvidencePreserved": true,
+  "northResearchRepeated": false,
+  "heightTableReadbackReused": true,
+  "southCells": 17,
+  "boundaryEdgesChecked": 36,
+  "dryBoundaryEdges": 0,
+  "sourceReadbacks": 1,
+  "sourceScriptSyntaxChecked": true,
+  "classification": "insufficient-evidence",
+  "coverage": {
+    "previousDryPending": 34,
+    "currentDryPending": 34,
+    "newWalkableCells": 0
+  },
+  "otherWorktreesIdentical": 78,
+  "otherObservedChanges": [
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/opcional-hammerfell39-roots1/Arena",
+      "headBefore": "1e962062b0b6ee044592a932c15e7744d693493f",
+      "headNow": "671baaaf4cb4e24221a8fac5b488fd4fd5281d75",
+      "statusChanged": true,
+      "handling": "Observed only; not edited or incorporated"
+    }
+  ],
+  "visualProposalsSeparate": 13,
+  "columnBranchIncorporated": false,
+  "optionalPilotUnmodified": true,
+  "nativeSaveIndex": {
+    "sha256": "02057fd5d596eb7c9b7e291b02a54d629680cc98e010555c367b792f8a3fa6c4",
+    "equalToPreviousConsultation": true,
+    "meaning": "No south checkpoint identified; unchanged index is not proof of save location"
+  },
+  "originalGameplayObserved": false,
+  "nativeSaveLoadedOrChanged": false,
+  "mapRebuildsRun": 0,
+  "browserOrCampaignTestsRun": false,
+  "reason": "No functional change; static source diagnosis and preservation checks only",
+  "manualTests": "postponed",
+  "balance": "M02-BAL pending",
+  "pagesPublished": false,
+  "localNewSectionLinksChecked": 3
+}
