@@ -4,10 +4,16 @@
 
 **Base:** `origin/develop` `60c7911b687d0ac71efc5f0fcbc2beee9f86708a`, branch `feature/qualidade-ref05-dados-originais`, 20/12/2026. A integração das pesquisas de rato, goblin e esqueleto em `LOOT.md` ainda não estava em `origin/develop`, por isso este registro fica separado.
 
+## Revisão da integração
+
+A síntese vigente está em [LOOT.md](../../LOOT.md#ref05--pesquisa-de-drops-por-espécie). A base e a ausência da integração anterior citadas acima descrevem o momento autoral, não o estado atual. A leitura foi reproduzida nesta integração para o **ACD.EXE 1.07 CD-ROM e os hashes abaixo**, sem executar ou alterar o original: todos os campos de `tabelas.json` coincidiram, incluindo os controles de alinhamento. Registro e limites em [reprodução](../ref05-integracao-leitura/README.md).
+
+A comparação com A.EXE 1.06/UESP e as transcrições dos PDFs permanecem **resultados registrados pelo autor**, não reconsultados nesta integração. O auxiliar `aExeStrings.txt` não estava disponível no cache usado. Os controles de coincidência usam a transcrição da wiki embutida na ferramenta; não são observação independente de gameplay nem confirmação do algoritmo completo. A conciliação dos endereços vale para os bytes e a versão consultados, sem generalização automática.
+
 ## Resultado
 
 1. **A divergência de índice entre UESP e OpenTESArena é só aparente.** As duas fontes apontam para os mesmos bytes: há um registro zerado antes do rato. O OpenTESArena cita o início desse registro e soma 1; a UESP cita diretamente o rato.
-2. **O offset de nível do OpenTESArena para o ACD.EXE (`0x3E669`) está um byte adiantado.** A tabela começa em `0x3E66A`. Isso corrige os níveis deduzidos na rodada anterior.
+2. **O offset de nível do OpenTESArena para o ACD.EXE (`0x3E669`) está um byte antes do início correto.** A tabela começa em `0x3E66A`. Isso corrige os níveis deduzidos na rodada anterior.
 3. **O percentual de ouro da UESP não é o byte bruto.** O byte do goblin é 25, não 19.
 
 | Espécie (índice) | Loot: offset e bytes (hex) | Ouro / mágico ou poção / comum / arma ou armadura mágica | Nível: offset e byte | Sem corpo: offset e byte |
@@ -91,7 +97,7 @@ Trechos da rodada anterior (`e3d5d51`, `4359d30`, `15911f4`) superados por este 
 
 - Divergência "First 4 bytes are for Rat" × índice + 1: **resolvida**.
 - "Goblin = nível 1; ghoul = nível 6; orc = nível 3": os bytes são **2, 7 e 4**.
-- "O percentual publicado pela UESP é o byte bruto" e "O 19% é o byte bruto": **incorreto para o ouro**. Vale para as três colunas de itens.
+- "O percentual publicado pela UESP é o byte bruto" e "O 19% é o byte bruto": **incorreto para o ouro**. Nos controles com valor publicado, há coincidência numérica nas três colunas de itens; isso não comprova condições nem probabilidades efetivas.
 - Offset `0x3E669` para ler o nível: usar `0x3E66A` no ACD.EXE.
-- "Valores brutos desconhecidos" de rato e esqueleto e corpo do esqueleto: agora lidos.
+- "Valores brutos desconhecidos" de rato e esqueleto e marcação de ausência de corpo do esqueleto: agora lidos, sem observar o corpo em gameplay.
 - Os limites "nível > 2" e "nível > 6" e a fórmula `nível + 1` vêm do OpenTESArena, que lê os níveis um byte antes. Não aplicá-los aos níveis deste anexo sem nova conferência.

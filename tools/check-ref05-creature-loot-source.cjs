@@ -3,9 +3,25 @@
 // Transcrição para Node do leitor PKLITE já usado no projeto (tmp/stonekeep-review/read-exe-tables.py).
 // Não executa, altera nem copia o original. Uso:
 //   node tools/check-ref05-creature-loot-source.cjs <ACD.EXE> <ExeUnpacker.cpp do OpenTESArena> [saida.json]
-const fs = require('fs'), assert = require('assert'), crypto = require('crypto');
+const fs = require('fs'), assert = require('assert'), crypto = require('crypto'), path = require('path');
 const [exePath, unpackerPath, outPath] = process.argv.slice(2);
 assert(exePath && unpackerPath, 'informe ACD.EXE e ExeUnpacker.cpp');
+// Keep even an accidental output argument from changing either research input or
+// any file in the source executable directory. Resolve links before comparing.
+if (outPath) {
+    const sourceFile = fs.realpathSync(exePath), helperFile = fs.realpathSync(unpackerPath);
+    const outputFile = fs.existsSync(outPath) ? fs.realpathSync(outPath) : path.join(fs.realpathSync(path.dirname(path.resolve(outPath))), path.basename(outPath));
+    const relative = path.relative(path.dirname(sourceFile), outputFile);
+    assert(relative.startsWith('..' + path.sep) || path.isAbsolute(relative), 'grave a saída fora do diretório do executável original');
+    assert(outputFile.toLowerCase() !== helperFile.toLowerCase(), 'a saída não pode sobrescrever ExeUnpacker.cpp');
+    if (fs.existsSync(outputFile)) {
+        const target = fs.statSync(outputFile);
+        for (const input of [sourceFile, helperFile]) {
+            const source = fs.statSync(input);
+            assert(target.dev !== source.dev || target.ino !== source.ino, 'a saída não pode ser um vínculo para um insumo');
+        }
+    }
+}
 const sha = buffer => crypto.createHash('sha256').update(buffer).digest('hex');
 const EXE_SHA = '40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d';
 const UNPACKED_SHA = '8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca';
@@ -124,6 +140,13 @@ const report = {
     hitPointControl: { offset: '0x3E6B2', match: hpMatch, total: hpTotal },
     lootAlignment: [lootAlignment(0x37605), lootAlignment(LOOT)],
     levelAlignment: [levelAlignment(0x3E669, 1), levelAlignment(0x3E669, 0), levelAlignment(LEVEL, 1), levelAlignment(LEVEL, 0)],
+    // Narrow checks for boundaries already claimed in the author's annex.
+    // Values only: this does not execute or reconstruct the game's draw logic.
+    layoutControls: {
+        lootPrefix: { offset: '0x37605', bytes: loot(0x37605, 0), firstNamedCreatureOffset: hex(LOOT) },
+        levels: { scaleStart: '0x3E63A', scaleCount: 24, scaleElementBytes: 2, scaleEndExclusive: hex(0x3E63A + 24 * 2), lastScale: data.readUInt16LE(0x3E668), precedingByteOffset: '0x3E669', precedingByte: data[0x3E669], start: hex(LEVEL), count: 24, endExclusive: hex(LEVEL + 24) },
+        noCorpse: { start: hex(NO_CORPSE), count: 24, endExclusive: hex(NO_CORPSE + 24) }
+    },
     creatures: names.map((name, i) => ({ index: i, name, lootOffset: hex(LOOT + i * 4), lootBytes: loot(LOOT, i), levelOffset: hex(LEVEL + i), levelByte: data[LEVEL + i], noCorpseOffset: hex(NO_CORPSE + i), noCorpseByte: data[NO_CORPSE + i] }))
 };
 const text = JSON.stringify(report, null, 2).replace(/\[\s+([\d,\s]+?)\s+\]/g, (m, v) => '[' + v.replace(/\s+/g, ' ') + ']') + '\n';

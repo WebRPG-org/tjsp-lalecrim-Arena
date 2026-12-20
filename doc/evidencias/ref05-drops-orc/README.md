@@ -1,5 +1,7 @@
 # REF05 — anexo de evidências: drops do orc comum
 
+**Revisão da integração:** valores do ACD.EXE referem-se exclusivamente à versão **ARENA CD-ROM V1.07**, SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`, imagem em memória `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`. Foram reproduzidos os bytes e os controles registrados, com o mesmo método de leitura; [evidência e limites](../ref05-integracao-leitura/README.md). Percentuais e categorias da wiki/PDF continuam atribuições das fontes transcritas pelo autor, não novas observações de gameplay. O algoritmo completo, as condições efetivas e recompensas fora da tabela continuam não confirmados; zero num campo não prova ausência de qualquer recompensa. Os limiares de nível da reimplementação não podem ser transferidos automaticamente aos bytes corrigidos. [Síntese vigente e histórico superado](../../LOOT.md#ref05--pesquisa-de-drops-por-espécie). As tabelas do projeto permanecem intactas.
+
 **Natureza:** anexo de evidências, não fonte normativa; as regras continuam em [LOOT.md](../../LOOT.md). Nenhuma recompensa, chance, item ou dado do jogo foi alterado, e nenhum número de balanceamento é proposto. Os testes manuais continuam adiados.
 
 **Base:** `origin/develop` `60c7911b687d0ac71efc5f0fcbc2beee9f86708a`, branch `feature/qualidade-ref05-drops-orc`, 20/12/2026.
@@ -12,10 +14,10 @@
 
 | Categoria | UESP | Byte no ACD.EXE | Situação |
 | --- | --- | --- | --- |
-| Ouro | 25%, 4–40 | 50 | Confirmado que existe; ver a relação entre 50 e 25% abaixo |
-| Item mágico ou poção | 15% | 15 | Chance confirmada nas duas fontes |
+| Ouro | 25%, 4–40 | 50 | Publicado na UESP e registrado nos bytes; ver a relação entre 50 e 25% abaixo |
+| Item mágico ou poção | 15% | 15 | Percentual publicado e valor bruto coincidem; ocorrência não observada |
 | Arma ou armadura comum | 50%, "low-quality item" | 50 | Chance confirmada nas duas fontes |
-| Arma ou armadura mágica | 5% | 5 | Chance gravada; há dúvida se chega a ocorrer (ver abaixo) |
+| Arma ou armadura mágica | 5% | 5 | Valor gravado; há dúvida se chega a ocorrer (ver abaixo) |
 
 ## Fontes e localização
 
@@ -37,7 +39,7 @@ As páginas individuais da UESP não foram consultadas: o site recusou o acesso 
 | Grau | Registro |
 | --- | --- |
 | **Confirmado pela fonte** | 25% e 4–40 (UESP). A distribuição dentro do intervalo não é informada. |
-| **Confirmado nos bytes** | Chance bruta 50 e nível 4. |
+| **Confirmado nos bytes** | Valor bruto 50 e nível 4. |
 | **Interpretação** | 50 × (100 − 50) / 100 = 25. É coerente com a dupla rolagem descrita pelo OpenTESArena. Não conferido no código do original. |
 | **Interpretação** | 4–40 equivale a nível 4 × (1 a 10). Se for assim, o ouro original sairia em múltiplos de 4. |
 | **Divergência da reimplementação** | O OpenTESArena lê os níveis um byte antes e calcula `nível + 1`. Para o orc isso daria 5–50, contra 4–40 da UESP. A leitura correta da tabela reproduz a UESP. |
@@ -69,9 +71,9 @@ Os quadros originais `ORC1`, `ORC3` e `ORC6.CFA` mostram elmo, proteções, **ma
 | Item | `data/ArenaLoot.json`, inimigo 7 | Diferença |
 | --- | --- | --- |
 | Ouro | 25%, 4–40, sorteio único, qualquer inteiro | Chance e limites iguais à UESP. Possível diferença na distribuição, só por interpretação |
-| Poção ou item mágico | 0 | Original tem 15% |
-| Equipamento comum | 0 | Original tem 50% |
-| Equipamento mágico ou raro | 0 | Original tem 5% gravados, com a dúvida acima |
+| Poção ou item mágico | 0 | UESP publica 15%; byte 15 |
+| Equipamento comum | 0 | UESP publica 50%; byte 50 |
+| Equipamento mágico ou raro | 0 | UESP publica 5%; byte 5 gravado, com a dúvida acima |
 
 A própria configuração declara essas categorias "deferred, not absence in original". É adiamento conhecido, não erro. O projeto também limita cada loot a um equipamento, enquanto a UESP descreve categorias independentes.
 

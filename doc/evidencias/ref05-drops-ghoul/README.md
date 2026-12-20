@@ -1,5 +1,7 @@
 # REF05 — anexo de evidências: drops do ghoul
 
+**Revisão da integração:** valores do ACD.EXE referem-se exclusivamente à versão **ARENA CD-ROM V1.07**, SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`, imagem em memória `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`. Foram reproduzidos os bytes e os controles registrados, com o mesmo método de leitura; [evidência e limites](../ref05-integracao-leitura/README.md). Percentuais e categorias da wiki/PDF continuam atribuições das fontes transcritas pelo autor, não novas observações de gameplay. O algoritmo completo, as condições efetivas e recompensas fora da tabela continuam não confirmados; zero num campo não prova ausência de qualquer recompensa. Os limiares de nível da reimplementação não podem ser transferidos automaticamente aos bytes corrigidos. [Síntese vigente e histórico superado](../../LOOT.md#ref05--pesquisa-de-drops-por-espécie). As tabelas do projeto permanecem intactas.
+
 **Natureza:** anexo de evidências, não fonte normativa; as regras continuam em [LOOT.md](../../LOOT.md). Nenhuma recompensa, chance, item ou dado do jogo foi alterado, e nenhum número de balanceamento é proposto. Os testes manuais continuam adiados.
 
 **Base:** `origin/develop` `60c7911b687d0ac71efc5f0fcbc2beee9f86708a`, branch `feature/qualidade-ref05-drops-ghoul`, 20/12/2026.
@@ -12,9 +14,9 @@
 
 | Categoria | UESP | Byte no ACD.EXE | Situação |
 | --- | --- | --- | --- |
-| Ouro | 24%, 7–70 | 60 | Confirmado que existe; ver a relação entre 60 e 24% abaixo |
+| Ouro | 24%, 7–70 | 60 | Publicado na UESP e registrado nos bytes; ver a relação entre 60 e 24% abaixo |
 | Item mágico ou poção | Não cita | 0 | Zero na tabela |
-| Arma ou armadura comum | 5%, "low-quality item" | 5 | Confirmado nas duas fontes |
+| Arma ou armadura comum | 5%, "low-quality item" | 5 | Valor numérico coincidente; ocorrência não observada |
 | Arma ou armadura mágica | Não cita | 0 | Zero na tabela |
 
 ## Fontes e localização
@@ -37,7 +39,7 @@ As páginas individuais da UESP não foram consultadas: o site recusou o acesso 
 | Grau | Registro |
 | --- | --- |
 | **Confirmado pela fonte** | 24% e 7–70 (UESP). A distribuição dentro do intervalo não é informada. |
-| **Confirmado nos bytes** | Chance bruta 60 e nível 7. |
+| **Confirmado nos bytes** | Valor bruto 60 e nível 7. |
 | **Interpretação** | 60 × (100 − 60) / 100 = 24. É coerente com a dupla rolagem descrita pelo OpenTESArena: os 24% seriam o resultado final, e 60, o valor gravado. Não conferido no código do original. |
 | **Interpretação** | 7–70 equivale a nível 7 × (1 a 10). Se for assim, o ouro original sairia em múltiplos de 7. O padrão repete nas 15 espécies com fonte, mas não foi observado em jogo. |
 | **Condições** | Nenhuma fonte consultada liga o drop à masmorra, à dificuldade ou ao nível do jogador. O nível usado seria o fixo da espécie. |

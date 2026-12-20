@@ -1,5 +1,7 @@
 # REF05 — anexo de evidências: drops do lobo comum
 
+**Revisão da integração:** valores do ACD.EXE referem-se exclusivamente à versão **ARENA CD-ROM V1.07**, SHA-256 `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`, imagem em memória `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`. Foram reproduzidos os bytes e os controles registrados, com o mesmo método de leitura; [evidência e limites](../ref05-integracao-leitura/README.md). Percentuais e categorias da wiki/PDF continuam atribuições das fontes transcritas pelo autor, não novas observações de gameplay. O algoritmo completo, as condições efetivas e recompensas fora da tabela continuam não confirmados; zero num campo não prova ausência de qualquer recompensa. Os limiares de nível da reimplementação não podem ser transferidos automaticamente aos bytes corrigidos. [Síntese vigente e histórico superado](../../LOOT.md#ref05--pesquisa-de-drops-por-espécie). As tabelas do projeto permanecem intactas.
+
 **Natureza:** anexo de evidências, não fonte normativa; as regras continuam em [LOOT.md](../../LOOT.md). Nenhuma recompensa, chance, item ou dado do jogo foi alterado, e nenhum número de balanceamento é proposto. Os testes manuais continuam adiados.
 
 **Base:** `origin/develop` `60c7911b687d0ac71efc5f0fcbc2beee9f86708a`, branch `feature/qualidade-ref05-drops-lobo`, 20/12/2026.
@@ -10,7 +12,7 @@
 
 **A tabela de loot do original tem quatro zeros gravados para o lobo comum:** ouro, item mágico ou poção, item comum e arma ou armadura mágica. A conclusão vem desses bytes, e não do fato de ser um animal nem do campo vazio da UESP.
 
-Isso confirma que essa tabela não dá recompensa ao lobo. Não prova que nenhuma outra parte do jogo possa colocar um item associado a ele.
+Sob a interpretação dos campos como chances, os zeros não indicariam concessão nessa tabela. O caminho de execução não foi observado e isso não prova ausência de recompensa em outra parte do jogo.
 
 | Categoria | UESP | Byte no ACD.EXE |
 | --- | --- | --- |
@@ -48,7 +50,7 @@ As páginas individuais da UESP não foram consultadas: o site recusou o acesso 
 
 | Grau | Registro |
 | --- | --- |
-| **Confirmado nos bytes** | Quatro chances 0 e nível 3 para o lobo comum. |
+| **Confirmado nos bytes** | Quatro valores brutos 0 e byte de nível 3 para o lobo comum. |
 | **Confirmado pela fonte** | A UESP não sabe o loot do lobo. O "(?)" dela é falta de dado e, sozinho, não significa zero. |
 | **Interpretação** | Chance 0 não produziria ouro nem item pelas regras descritas no OpenTESArena. Não conferido no código do original nem observado em jogo. |
 | **Interpretação** | O lobo não está marcado como "sem corpo". O mais provável é um corpo que pode ser revistado e está vazio, o que não foi observado. |
