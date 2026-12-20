@@ -8272,7 +8272,7 @@
                 74
               ]
             ],
-            "reason": "34 dry source cells remain pending in two branches. North17: localized northDryBranchReview distinguishes open lava and raised frontiers; no bidirectional native traversal/condition confirmed. South17 not re-evaluated in this delivery. Neither branch declared solid, dispensable or complete."
+            "reason": "34 dry source cells remain pending in two branches. North17 diagnosis preserved; south17 now has its own localized southDryBranchReview. Both have mapped frontiers but no confirmed bidirectional native traversal/condition. Neither branch declared solid, dispensable or complete."
           }
         },
         "classificationCompleteForInventoriedRecords": true,
@@ -8379,6 +8379,126 @@
           ],
           "decision": "Unresolved. No runtime/generator/rows/encounters/treasures/quest/environmental-protection changes. All17 north cells remain pending; southern branch not re-evaluated.",
           "manualEvaluation": "postponed; no approval inferred"
+        },
+        "southDryBranchReview": {
+          "base": "1e962062b0b6ee044592a932c15e7744d693493f",
+          "scope": {
+            "level": 2,
+            "mifBounds": [
+              74,
+              76,
+              79,
+              92
+            ],
+            "dryCells": 17,
+            "coordinates": "MIF X,Y base zero; MV center x=3+3*(92-X), y=3+3*(Y-53)"
+          },
+          "classification": "insufficient-evidence",
+          "evidence": "doc/evidencias/fang-ramo-seco-sul/fonte.json",
+          "frontier": {
+            "cardinalEdges": 36,
+            "openLavaEdges": 17,
+            "raisedEdges": 18,
+            "ordinarySolidEdges": 1,
+            "ordinarySolidNeighbor": [
+              74,
+              93
+            ],
+            "ordinarySolidMap1": "0x1818",
+            "dryFloorEdges": 0
+          },
+          "confirmedRecords": [
+            "17 dry floor records FLOR3/4 with empty MAP1 or BRAZIER flat at76,79; all current centers region1",
+            "Platform approach74,76 ->75,76 ->75,77 ->75,78 ->75,79;75,76 is already +/region4, while75,77 and75,78 are blocked0x1021 records",
+            "West alternative73,79 ->74,79 ->75,79 crosses one FLOR14/MAP1=0 cell outside current authored protected lava lane"
+          ],
+          "heightInterpretation": {
+            "source": "Previously verified ACD1.07 arrays reused; cached OpenTESArena format reference, not native movement behavior",
+            "inf": "FANG2.INF CEILING175/BOXScale448",
+            "raisedRecords": [
+              "0x1021",
+              "0x1121",
+              "0x1221"
+            ],
+            "basesUnits": [
+              0,
+              12,
+              25
+            ],
+            "thicknessUnits": 33,
+            "topsUnits": [
+              33,
+              45,
+              58
+            ],
+            "standingClearanceProven": false
+          },
+          "existingAdaptationComparison": {
+            "landing": [
+              75,
+              76
+            ],
+            "projection": "+ becomes cut floor/region4; MV has no height transition here",
+            "rule": "Existing lower dry/lava routes are authored and bounded; + at one existing landing is not a rule opening every same-value platform",
+            "northDiagnosisReexecuted": false,
+            "northConclusionTransported": false,
+            "heightTableEvidenceReused": true
+          },
+          "candidates": {
+            "raisedDry": {
+              "chain": [
+                [
+                  74,
+                  76
+                ],
+                [
+                  75,
+                  76
+                ],
+                [
+                  75,
+                  77
+                ],
+                [
+                  75,
+                  78
+                ],
+                [
+                  75,
+                  79
+                ]
+              ],
+              "missingEvidence": "Native traversal across75,77/78, descent into75,79 and33-unit return ascent; identify automatic step, jump, climb or a different proven access",
+              "localizedProposal": "If native traversal is confirmed, retain the existing75,76 landing and adapt only the two following platform cells plus a bounded ledge descent/re-ascent and17 dry branch cells. Preserve lateral volumes and wall74,93. If it requires an absent mechanic, decide a local adaptation before any implementation."
+            },
+            "lava": {
+              "chain": [
+                [
+                  73,
+                  79
+                ],
+                [
+                  74,
+                  79
+                ],
+                [
+                  75,
+                  79
+                ]
+              ],
+              "missingEvidence": "Native lava bank ascent/return at74,79-75,79; guide notes about island swimming do not identify this branch access",
+              "localizedProposal": "Would require a separately bounded lava lane/bank adaptation; not added and no expansion/change of island protection authorized here."
+            }
+          },
+          "nativeObservation": {
+            "gameplayObserved": false,
+            "checkpointIdentified": false,
+            "saveNameIndexMatchesPreviousConsultationCopy": true,
+            "reason": "No documented checkpoint for this south approach; numeric save-name index unchanged. Prior absence of a labelled checkpoint is not proof of save location. No native save loaded/edited or extensive original campaign attempted."
+          },
+          "decision": "Keep all17 south cells pending. No functional/generator/rows/event/state change; not classified optional, dispensable or complete.",
+          "remainingEvidence": "First-person entry AND return on the specified south platform/ledge, with required controls; or equivalent native movement/clearance evidence. Do not infer from map or floor presence alone.",
+          "manualEvaluation": "postponed; not approval"
         }
       }
     }
