@@ -986,6 +986,66 @@
           "orientation": "adaptação à conexão local; empate=face frontal"
         },
         {
+          "id": "fang.brace.mif19.83",
+          "eventId": 900,
+          "original": [
+            19,
+            83
+          ],
+          "origin": [
+            243,
+            252
+          ],
+          "file": "!$Arena_Mine_Brace_V01",
+          "direction": 6,
+          "source": "BRACE.IMG / MAP1 0x9138",
+          "kind": "brace",
+          "collision": "passable",
+          "adaptation": "Reuse of confirmed noncolliding BRACE on restored original dry floor; no raised box opened.",
+          "status": "integrated",
+          "currentRegion": 4
+        },
+        {
+          "id": "fang.brace.mif9.87",
+          "eventId": 901,
+          "original": [
+            9,
+            87
+          ],
+          "origin": [
+            273,
+            264
+          ],
+          "file": "!$Arena_Mine_Brace_V01",
+          "direction": 2,
+          "source": "BRACE.IMG / MAP1 0x9138",
+          "kind": "brace",
+          "collision": "passable",
+          "adaptation": "Reuse of confirmed noncolliding BRACE on restored original dry floor; no raised box opened.",
+          "status": "integrated",
+          "currentRegion": 4
+        },
+        {
+          "id": "fang.brace.mif9.90",
+          "eventId": 902,
+          "original": [
+            9,
+            90
+          ],
+          "origin": [
+            273,
+            273
+          ],
+          "file": "!$Arena_Mine_Brace_V01",
+          "direction": 2,
+          "source": "BRACE.IMG / MAP1 0x9138",
+          "kind": "brace",
+          "collision": "passable",
+          "adaptation": "Reuse of confirmed noncolliding BRACE on restored original dry floor; no raised box opened.",
+          "status": "integrated",
+          "currentRegion": 4
+        },
+        {
           "id": "visual.fang.1.entry-face",
           "eventId": 600,
           "original": [
@@ -1348,6 +1408,44 @@
           "kind": "barrel",
           "collision": "solid",
           "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+        },
+        {
+          "id": "fang.prop.barrel.mif3.60",
+          "eventId": 922,
+          "original": [
+            3,
+            60
+          ],
+          "origin": [
+            291,
+            183
+          ],
+          "file": "!$Arena_Fang_barrel_V02",
+          "direction": 2,
+          "source": "BARREL.IMG / MAP1 0x801C / flat28",
+          "kind": "barrel",
+          "collision": "solid",
+          "function": "Existing one-MV-tile physical base reused, no loot. Original static flat at restored niche.",
+          "status": "integrated"
+        },
+        {
+          "id": "fang.prop.torch.mif16.83",
+          "eventId": 923,
+          "original": [
+            16,
+            83
+          ],
+          "origin": [
+            252,
+            252
+          ],
+          "file": "!$Arena_Fang_torch_V02",
+          "direction": 2,
+          "source": "TORCHPST.DFA / MAP1 0x8018 / flat24",
+          "kind": "torch",
+          "collision": "solid",
+          "function": "Existing static torch-pole and one-tile base reused; no new light/risk/loot system.",
+          "status": "integrated"
         }
       ]
     },

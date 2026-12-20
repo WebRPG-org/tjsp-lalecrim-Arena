@@ -16,14 +16,13 @@
         252
       ],
       "file": "!$Arena_Mine_Brace_V01",
-      "direction": 2,
+      "direction": 6,
       "source": "BRACE.IMG / MAP1 0x9138",
       "kind": "brace",
       "collision": "passable",
-      "adaptation": "Visual support only; preserved source height/roof and existing collision. Does not open the unresolved raised geometry.",
-      "status": "pending-placement",
-      "currentRegion": 1,
-      "dependency": "Source support confirmed, but current projection has no usable floor here. Existing brace asset is available; do not render floating or open geometry by assumption."
+      "adaptation": "Reuse of confirmed noncolliding BRACE on restored original dry floor; no raised box opened.",
+      "status": "integrated",
+      "currentRegion": 4
     },
     {
       "id": "fang.brace.mif9.87",
@@ -41,10 +40,9 @@
       "source": "BRACE.IMG / MAP1 0x9138",
       "kind": "brace",
       "collision": "passable",
-      "adaptation": "Visual support only; preserved source height/roof and existing collision. Does not open the unresolved raised geometry.",
-      "status": "pending-placement",
-      "currentRegion": 1,
-      "dependency": "Source support confirmed, but current projection has no usable floor here. Existing brace asset is available; do not render floating or open geometry by assumption."
+      "adaptation": "Reuse of confirmed noncolliding BRACE on restored original dry floor; no raised box opened.",
+      "status": "integrated",
+      "currentRegion": 4
     },
     {
       "id": "fang.brace.mif9.90",
@@ -62,10 +60,9 @@
       "source": "BRACE.IMG / MAP1 0x9138",
       "kind": "brace",
       "collision": "passable",
-      "adaptation": "Visual support only; preserved source height/roof and existing collision. Does not open the unresolved raised geometry.",
-      "status": "pending-placement",
-      "currentRegion": 1,
-      "dependency": "Source support confirmed, but current projection has no usable floor here. Existing brace asset is available; do not render floating or open geometry by assumption."
+      "adaptation": "Reuse of confirmed noncolliding BRACE on restored original dry floor; no raised box opened.",
+      "status": "integrated",
+      "currentRegion": 4
     },
     {
       "id": "fang.prop.brazier.mif70.72",
@@ -436,10 +433,50 @@
         50,
         84
       ],
-      "scope": "Appearance and position confirmed; no collection implemented without source evidence."
+      "scope": "ITEM3 pile/container function supported by original INF binding and secondary format interpretation; exact native interaction/rewards remain unverified. No loot invented."
     }
   ],
-  "preserved": "No geometry, architectural perspective, quests, loot, encounters, lava or namespaces changed.",
-  "integrated": 19,
-  "pendingPlacement": 3
+  "preserved": "Original IDs/quests/loot/lava unchanged. Three pending supports placed only after source-supported floor restoration; extra barrel at3,60 reuses the existing asset.",
+  "integrated": 22,
+  "pendingPlacement": 0,
+  "additionalGeometryOccurrences": [
+    {
+      "id": "fang.prop.barrel.mif3.60",
+      "eventId": 922,
+      "original": [
+        3,
+        60
+      ],
+      "origin": [
+        291,
+        183
+      ],
+      "file": "!$Arena_Fang_barrel_V02",
+      "direction": 2,
+      "source": "BARREL.IMG / MAP1 0x801C / flat28",
+      "kind": "barrel",
+      "collision": "solid",
+      "function": "Existing one-MV-tile physical base reused, no loot. Original static flat at restored niche.",
+      "status": "integrated"
+    },
+    {
+      "id": "fang.prop.torch.mif16.83",
+      "eventId": 923,
+      "original": [
+        16,
+        83
+      ],
+      "origin": [
+        252,
+        252
+      ],
+      "file": "!$Arena_Fang_torch_V02",
+      "direction": 2,
+      "source": "TORCHPST.DFA / MAP1 0x8018 / flat24",
+      "kind": "torch",
+      "collision": "solid",
+      "function": "Existing static torch-pole and one-tile base reused; no new light/risk/loot system.",
+      "status": "integrated"
+    }
+  ]
 }

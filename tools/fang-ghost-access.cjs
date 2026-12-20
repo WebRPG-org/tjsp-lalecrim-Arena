@@ -4,7 +4,8 @@ const spec=()=>JSON.parse(fs.readFileSync(path.join(R,'doc/mapas/FANG_FANTASMA_A
 const west=()=>JSON.parse(fs.readFileSync(path.join(R,'doc/mapas/FANG_OESTE_SUL_M02.json')));
 const east=()=>JSON.parse(fs.readFileSync(path.join(R,'doc/mapas/FANG_NORDESTE_LESTE_M02.json')));
 const south=()=>JSON.parse(fs.readFileSync(path.join(R,'doc/mapas/FANG_CENTRO_SUL_M02.json')));
-const routes=()=>[spec().route,...west().routes,...east().routes,...south().routes];
+const completion=()=>JSON.parse(fs.readFileSync(path.join(R,'doc/mapas/FANG_COBERTURA_M02.json'))).levels[0].passages.geometryCompletion;
+const routes=()=>[spec().route,...west().routes,...east().routes,...south().routes,...(completion()?.routes||[])];
 const world=([x,y])=>[3+3*(99-x),3+3*y];
 function masks(plan){
  if(plan.level!==1)return {};
