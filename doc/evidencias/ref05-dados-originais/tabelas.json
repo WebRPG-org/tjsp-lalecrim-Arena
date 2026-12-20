@@ -1,0 +1,378 @@
+{
+  "exe": {
+    "sha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "bytes": 174429,
+    "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "unpackedBytes": 305520,
+    "version": "ARENA CD-ROM V1.07"
+  },
+  "offsets": "relativos à imagem descompactada, sem cabeçalho MZ",
+  "hitPointControl": {
+    "offset": "0x3E6B2",
+    "match": 13,
+    "total": 13
+  },
+  "lootAlignment": [
+    {
+      "ratRecord": "0x37605",
+      "itemColumns": {
+        "match": 2,
+        "total": 20
+      },
+      "goldRaw": {
+        "match": 0,
+        "total": 15
+      },
+      "goldNet": {
+        "match": 2,
+        "total": 15
+      },
+      "differences": [
+        "Goblin coluna 2: fonte 25, byte 0",
+        "Goblin ouro: fonte 19%, byte 0, c*(100-c)/100=0%",
+        "Lizard Man ouro: fonte 23%, byte 25, c*(100-c)/100=19%",
+        "Orc coluna 1: fonte 15, byte 0",
+        "Orc coluna 2: fonte 50, byte 0",
+        "Orc coluna 3: fonte 5, byte 0",
+        "Orc ouro: fonte 25%, byte 0, c*(100-c)/100=0%",
+        "Minotaur coluna 1: fonte 20, byte 0",
+        "Minotaur ouro: fonte 25%, byte 10, c*(100-c)/100=9%",
+        "Spider ouro: fonte 16%, byte 50, c*(100-c)/100=25%",
+        "Ghoul coluna 2: fonte 5, byte 0",
+        "Ghoul ouro: fonte 24%, byte 20, c*(100-c)/100=16%",
+        "Zombie ouro: fonte 25%, byte 0, c*(100-c)/100=0%",
+        "Homonculus coluna 1: fonte 90, byte 0",
+        "Homonculus ouro: fonte 16%, byte 0, c*(100-c)/100=0%",
+        "Ice Golem ouro: fonte 9%, byte 20, c*(100-c)/100=16%",
+        "Fire Daemon coluna 1: fonte 75, byte 0",
+        "Fire Daemon coluna 2: fonte 50, byte 0",
+        "Fire Daemon coluna 3: fonte 50, byte 0",
+        "Fire Daemon ouro: fonte 19%, byte 90, c*(100-c)/100=9%",
+        "Medusa coluna 1: fonte 60, byte 75",
+        "Medusa coluna 2: fonte 90, byte 50",
+        "Medusa ouro: fonte 9%, byte 70, c*(100-c)/100=21%",
+        "Vampire coluna 1: fonte 40, byte 60",
+        "Vampire coluna 2: fonte 50, byte 90",
+        "Vampire coluna 3: fonte 85, byte 0",
+        "Vampire ouro: fonte 5%, byte 90, c*(100-c)/100=9%",
+        "Lich coluna 1: fonte 90, byte 40",
+        "Lich coluna 2: fonte 90, byte 50",
+        "Lich coluna 3: fonte 90, byte 85",
+        "Lich ouro: fonte 9%, byte 95, c*(100-c)/100=5%"
+      ]
+    },
+    {
+      "ratRecord": "0x37609",
+      "itemColumns": {
+        "match": 20,
+        "total": 20
+      },
+      "goldRaw": {
+        "match": 0,
+        "total": 15
+      },
+      "goldNet": {
+        "match": 14,
+        "total": 15
+      },
+      "differences": [
+        "Fire Daemon ouro: fonte 19%, byte 70, c*(100-c)/100=21%"
+      ]
+    }
+  ],
+  "levelAlignment": [
+    {
+      "ratRecord": "0x3E669",
+      "minimumGold": "byte+1",
+      "match": 11,
+      "total": 15,
+      "differences": [
+        "Lizard Man: fonte 2, cálculo 3",
+        "Orc: fonte 4, cálculo 5",
+        "Spider: fonte 6, cálculo 7",
+        "Zombie: fonte 9, cálculo 10"
+      ]
+    },
+    {
+      "ratRecord": "0x3E669",
+      "minimumGold": "byte",
+      "match": 4,
+      "total": 15,
+      "differences": [
+        "Goblin: fonte 2, cálculo 1",
+        "Minotaur: fonte 6, cálculo 5",
+        "Ghoul: fonte 7, cálculo 6",
+        "Homonculus: fonte 13, cálculo 12",
+        "Ice Golem: fonte 14, cálculo 13",
+        "Stone Golem: fonte 15, cálculo 14",
+        "Iron Golem: fonte 16, cálculo 15",
+        "Fire Daemon: fonte 17, cálculo 16",
+        "Medusa: fonte 18, cálculo 17",
+        "Vampire: fonte 19, cálculo 18",
+        "Lich: fonte 20, cálculo 19"
+      ]
+    },
+    {
+      "ratRecord": "0x3E66A",
+      "minimumGold": "byte+1",
+      "match": 0,
+      "total": 15,
+      "differences": [
+        "Goblin: fonte 2, cálculo 3",
+        "Lizard Man: fonte 2, cálculo 3",
+        "Orc: fonte 4, cálculo 5",
+        "Minotaur: fonte 6, cálculo 7",
+        "Spider: fonte 6, cálculo 7",
+        "Ghoul: fonte 7, cálculo 8",
+        "Zombie: fonte 9, cálculo 10",
+        "Homonculus: fonte 13, cálculo 14",
+        "Ice Golem: fonte 14, cálculo 15",
+        "Stone Golem: fonte 15, cálculo 16",
+        "Iron Golem: fonte 16, cálculo 17",
+        "Fire Daemon: fonte 17, cálculo 18",
+        "Medusa: fonte 18, cálculo 19",
+        "Vampire: fonte 19, cálculo 20",
+        "Lich: fonte 20, cálculo 21"
+      ]
+    },
+    {
+      "ratRecord": "0x3E66A",
+      "minimumGold": "byte",
+      "match": 15,
+      "total": 15,
+      "differences": []
+    }
+  ],
+  "creatures": [
+    {
+      "index": 0,
+      "name": "Rat",
+      "lootOffset": "0x37609",
+      "lootBytes": [0, 0, 0, 0],
+      "levelOffset": "0x3E66A",
+      "levelByte": 1,
+      "noCorpseOffset": "0x3E622",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 1,
+      "name": "Goblin",
+      "lootOffset": "0x3760D",
+      "lootBytes": [25, 0, 25, 0],
+      "levelOffset": "0x3E66B",
+      "levelByte": 2,
+      "noCorpseOffset": "0x3E623",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 2,
+      "name": "Lizard Man",
+      "lootOffset": "0x37611",
+      "lootBytes": [35, 0, 25, 0],
+      "levelOffset": "0x3E66C",
+      "levelByte": 2,
+      "noCorpseOffset": "0x3E624",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 3,
+      "name": "Wolf",
+      "lootOffset": "0x37615",
+      "lootBytes": [0, 0, 0, 0],
+      "levelOffset": "0x3E66D",
+      "levelByte": 3,
+      "noCorpseOffset": "0x3E625",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 4,
+      "name": "Snow Wolf",
+      "lootOffset": "0x37619",
+      "lootBytes": [0, 0, 0, 0],
+      "levelOffset": "0x3E66E",
+      "levelByte": 4,
+      "noCorpseOffset": "0x3E626",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 5,
+      "name": "Orc",
+      "lootOffset": "0x3761D",
+      "lootBytes": [50, 15, 50, 5],
+      "levelOffset": "0x3E66F",
+      "levelByte": 4,
+      "noCorpseOffset": "0x3E627",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 6,
+      "name": "Skeleton",
+      "lootOffset": "0x37621",
+      "lootBytes": [10, 0, 25, 0],
+      "levelOffset": "0x3E670",
+      "levelByte": 5,
+      "noCorpseOffset": "0x3E628",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 7,
+      "name": "Minotaur",
+      "lootOffset": "0x37625",
+      "lootBytes": [50, 20, 25, 0],
+      "levelOffset": "0x3E671",
+      "levelByte": 6,
+      "noCorpseOffset": "0x3E629",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 8,
+      "name": "Spider",
+      "lootOffset": "0x37629",
+      "lootBytes": [20, 0, 0, 0],
+      "levelOffset": "0x3E672",
+      "levelByte": 6,
+      "noCorpseOffset": "0x3E62A",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 9,
+      "name": "Ghoul",
+      "lootOffset": "0x3762D",
+      "lootBytes": [60, 0, 5, 0],
+      "levelOffset": "0x3E673",
+      "levelByte": 7,
+      "noCorpseOffset": "0x3E62B",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 10,
+      "name": "Hell Hound",
+      "lootOffset": "0x37631",
+      "lootBytes": [0, 0, 0, 0],
+      "levelOffset": "0x3E674",
+      "levelByte": 8,
+      "noCorpseOffset": "0x3E62C",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 11,
+      "name": "Ghost",
+      "lootOffset": "0x37635",
+      "lootBytes": [0, 0, 0, 0],
+      "levelOffset": "0x3E675",
+      "levelByte": 9,
+      "noCorpseOffset": "0x3E62D",
+      "noCorpseByte": 1
+    },
+    {
+      "index": 12,
+      "name": "Zombie",
+      "lootOffset": "0x37639",
+      "lootBytes": [50, 0, 0, 0],
+      "levelOffset": "0x3E676",
+      "levelByte": 9,
+      "noCorpseOffset": "0x3E62E",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 13,
+      "name": "Troll",
+      "lootOffset": "0x3763D",
+      "lootBytes": [0, 0, 70, 20],
+      "levelOffset": "0x3E677",
+      "levelByte": 11,
+      "noCorpseOffset": "0x3E62F",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 14,
+      "name": "Wraith",
+      "lootOffset": "0x37641",
+      "lootBytes": [0, 0, 0, 0],
+      "levelOffset": "0x3E678",
+      "levelByte": 12,
+      "noCorpseOffset": "0x3E630",
+      "noCorpseByte": 1
+    },
+    {
+      "index": 15,
+      "name": "Homonculus",
+      "lootOffset": "0x37645",
+      "lootBytes": [20, 90, 0, 0],
+      "levelOffset": "0x3E679",
+      "levelByte": 13,
+      "noCorpseOffset": "0x3E631",
+      "noCorpseByte": 1
+    },
+    {
+      "index": 16,
+      "name": "Ice Golem",
+      "lootOffset": "0x37649",
+      "lootBytes": [90, 0, 0, 0],
+      "levelOffset": "0x3E67A",
+      "levelByte": 14,
+      "noCorpseOffset": "0x3E632",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 17,
+      "name": "Stone Golem",
+      "lootOffset": "0x3764D",
+      "lootBytes": [90, 0, 0, 0],
+      "levelOffset": "0x3E67B",
+      "levelByte": 15,
+      "noCorpseOffset": "0x3E633",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 18,
+      "name": "Iron Golem",
+      "lootOffset": "0x37651",
+      "lootBytes": [90, 0, 0, 0],
+      "levelOffset": "0x3E67C",
+      "levelByte": 16,
+      "noCorpseOffset": "0x3E634",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 19,
+      "name": "Fire Daemon",
+      "lootOffset": "0x37655",
+      "lootBytes": [70, 75, 50, 50],
+      "levelOffset": "0x3E67D",
+      "levelByte": 17,
+      "noCorpseOffset": "0x3E635",
+      "noCorpseByte": 1
+    },
+    {
+      "index": 20,
+      "name": "Medusa",
+      "lootOffset": "0x37659",
+      "lootBytes": [90, 60, 90, 0],
+      "levelOffset": "0x3E67E",
+      "levelByte": 18,
+      "noCorpseOffset": "0x3E636",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 21,
+      "name": "Vampire",
+      "lootOffset": "0x3765D",
+      "lootBytes": [95, 40, 50, 85],
+      "levelOffset": "0x3E67F",
+      "levelByte": 19,
+      "noCorpseOffset": "0x3E637",
+      "noCorpseByte": 0
+    },
+    {
+      "index": 22,
+      "name": "Lich",
+      "lootOffset": "0x37661",
+      "lootBytes": [90, 90, 90, 90],
+      "levelOffset": "0x3E680",
+      "levelByte": 20,
+      "noCorpseOffset": "0x3E638",
+      "noCorpseByte": 1
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "base": "60005bb50e265cf75553690e599da500e2b4b25c",
+  "runtimeFilesByteIdentical": 514,
+  "runtimeGitDiffEmpty": true,
+  "lootPrefixUnchanged": true,
+  "ref05Sections": 1,
+  "orderedSpecies": 6,
+  "authorTableGitBlobUnchanged": true,
+  "authorTableCheckoutNote": "CRLF no checkout Windows; blob versionado LF idêntico ao autor e nenhum campo alterado",
+  "localLinksChecked": 71,
+  "localAnchorsChecked": 9,
+  "otherWorktreesByteStatusIdentical": 72,
+  "externalWorktreeChanges": [
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-normalization-check",
+      "headUnchanged": true,
+      "addedStatusEntries": [
+        "?? data/",
+        "?? fonts/",
+        "?? index.html",
+        "?? js/",
+        "?? tools/"
+      ],
+      "removedStatusEntries": [],
+      "handling": "nenhuma escrita nesta worktree; arquivos novos observados durante a integracao preservados e nao incorporados"
+    }
+  ],
+  "authorizedBranchesAncestors": 4,
+  "proposalsKeptSeparate": 13,
+  "scope": "documentacao, evidencias e ferramenta de pesquisa autorizada",
+  "gameplayTestsExecuted": false,
+  "pagesPublished": false,
+  "changedFiles": [
+    "doc/LOOT.md",
+    "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+    "doc/evidencias/ref05-dados-originais/README.md",
+    "doc/evidencias/ref05-dados-originais/tabelas.json",
+    "doc/evidencias/ref05-drops-ghoul/README.md",
+    "doc/evidencias/ref05-drops-lobo/README.md",
+    "doc/evidencias/ref05-drops-orc/README.md",
+    "doc/evidencias/ref05-integracao-leitura/README.md",
+    "doc/evidencias/ref05-integracao-leitura/auditoria.json",
+    "doc/evidencias/ref05-integracao-leitura/reproducao.json",
+    "tools/check-ref05-creature-loot-source.cjs"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "integrationBase": "60005bb50e265cf75553690e599da500e2b4b25c",
+  "readOnly": true,
+  "gameOriginalExecuted": false,
+  "inputs": {
+    "exeVersion": "ARENA CD-ROM V1.07",
+    "exeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "exeBytes": 174429,
+    "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "unpackedBytes": 305520,
+    "unpackerSha256": "95bb7dd09516454e0703e62e2072621d421210096fbec2dc6345e4f4390231ec",
+    "unchangedAfterRead": true
+  },
+  "toolSha256": "cbc70bb391a60f74d52711c032a66077baffef269736a397ac3a76b50ae9494f",
+  "authorReportFile": "../ref05-dados-originais/tabelas.json",
+  "authorReportSha256": "8df0b002192b35705af9e900594cbde4e609d264bd9c3aa06506e71aaacb6e73",
+  "allAuthorFieldsReproduced": true,
+  "additionalLayoutControls": {
+    "lootPrefix": {
+      "offset": "0x37605",
+      "bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "firstNamedCreatureOffset": "0x37609"
+    },
+    "levels": {
+      "scaleStart": "0x3E63A",
+      "scaleCount": 24,
+      "scaleElementBytes": 2,
+      "scaleEndExclusive": "0x3E66A",
+      "lastScale": 270,
+      "precedingByteOffset": "0x3E669",
+      "precedingByte": 1,
+      "start": "0x3E66A",
+      "count": 24,
+      "endExclusive": "0x3E682"
+    },
+    "noCorpse": {
+      "start": "0x3E622",
+      "count": 24,
+      "endExclusive": "0x3E63A"
+    }
+  },
+  "controls": {
+    "items": {
+      "match": 20,
+      "total": 20
+    },
+    "goldModel": {
+      "match": 14,
+      "total": 15
+    },
+    "levelByte": {
+      "ratRecord": "0x3E66A",
+      "minimumGold": "byte",
+      "match": 15,
+      "total": 15,
+      "differences": []
+    },
+    "hp": {
+      "offset": "0x3E6B2",
+      "match": 13,
+      "total": 13
+    }
+  },
+  "guardTests": [
+    {
+      "case": "output aliases executable input",
+      "rejected": true,
+      "inputsUnchanged": true,
+      "scope": "Controlled text fixtures, never original files"
+    },
+    {
+      "case": "output in source directory",
+      "rejected": true,
+      "inputsUnchanged": true,
+      "scope": "Controlled text fixtures, never original files"
+    },
+    {
+      "case": "output aliases helper input",
+      "rejected": true,
+      "inputsUnchanged": true,
+      "scope": "Controlled text fixtures, never original files"
+    },
+    {
+      "case": "output hardlink to input",
+      "rejected": true,
+      "inputsUnchanged": true,
+      "scope": "Controlled text fixtures, never original files"
+    }
+  ],
+  "limits": [
+    "Same reviewed reader and cached OpenTESArena decompression tables; reproduction is not an independent implementation of the original game",
+    "Wiki values are embedded author transcriptions, not newly checked sources or gameplay observations",
+    "A.EXE1.06 comparative offsets and author PDF readings not independently repeated; aExeStrings.txt not found in consultation cache",
+    "Full original draw algorithm, level gates, body behavior and rewards outside these fields remain unconfirmed",
+    "No runtime, saves, balance or Pages changed"
+  ],
+  "toolHashEncoding": "arquivo da ferramenta normalizado em LF (conteúdo versionado)",
+  "authorReportHashEncoding": "bytes do checkout Windows (CRLF), preservado",
+  "authorReportGitContentSha256": "01b33763ae1a04cf6c09d878afa40cc0fb07038fdec7a97a18ee423f8cd7dd32"
+}

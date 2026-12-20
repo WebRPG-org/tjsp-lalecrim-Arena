@@ -14,7 +14,26 @@
 | **Testes manuais pendentes** | todos os recortes integrados, exceto a comparação de equipamentos: percurso público curto e roteiro de favoritos e adagas abaixo. As verificações técnicas destes recortes usaram perfis isolados e, quando registrado, toque emulado; não equivalem a teste físico dessas melhorias | seções "Percurso público curto" e "Roteiro público" |
 | **Decisões do responsável** | avaliação visual de cada proposta separada; manter ou renomear "Estocada pesada — adaga" (alternativa registrada: "Punhalada"); se a proposta de reorganização do menu avança; arco de pedra da porta inicial, que exigiria alterar o mapa; extensão de REF09 a outras identidades; estudos de surpresa e respawn no descanso (REF12); seleção da próxima janela de QUALIDADE-01 | documentos de cada item; [QUALIDADE_01.md](QUALIDADE_01.md) |
 
-## Pesquisas de drops — integração documental
+## REF05 — dados originais e seis espécies: integração vigente
+
+Base própria `origin/develop 60005bb50e265cf75553690e599da500e2b4b25c`, branch `feature/m02-ref05-evidencias-originais`. As quatro referências remotas foram conferidas e os diffs/anexos revisados antes dos merges; pesquisas anteriores preservadas.
+
+| Pesquisa | Branch `feature/…` | SHA autoral integrado | Merge na feature |
+| --- | --- | --- | --- |
+| Dados originais | `qualidade-ref05-dados-originais` | `f3cbe74308af30f1909489bf7e106315b4f2697c` | `40deff4` |
+| Ghoul | `qualidade-ref05-drops-ghoul` | `ff49d02d21e7116d3148b66d922c54dd1a036b81` | `aee1bf5` |
+| Lobo comum | `qualidade-ref05-drops-lobo` | `ebd1a8aeb12cf747ef209bdcf635dc0ebcae1b60` | `6175e26` |
+| Orc comum | `qualidade-ref05-drops-orc` | `e454165d358fcfc5b7aa271915f957f56bd99ae7` | `258c7d2` |
+
+**Conclusões vigentes:** [LOOT.md](LOOT.md#ref05--pesquisa-de-drops-por-espécie) tem uma seção REF05/comum e seis subseções na ordem rato → goblin → esqueleto → ghoul → lobo comum → orc comum. A leitura do ACD.EXE 1.07 CD-ROM, hash `40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d`, foi reproduzida em modo somente leitura. Todos os campos do relatório autoral coincidiram; original e auxiliar permaneceram intactos. Há registro reservado antes do rato em `0x37605`, nível começa em `0x3E66A`, goblin/ghoul/orc têm bytes de nível 2/7/4, e seus bytes de ouro 25/60/50 diferem dos percentuais publicados 19/24/25. São dados restritos a essa versão/hash, não probabilidades do projeto. Zeros de rato/lobo e flags de corpo não demonstram ausência universal de recompensas nem comportamento em gameplay.
+
+**Evidência e limites:** [reprodução delimitada](evidencias/ref05-integracao-leitura/README.md), controles de fronteira/alinhamento e quatro verificações negativas com fixtures de texto para a proteção da saída. O método usa o mesmo auxiliar do autor; controles de wiki são transcrições embutidas, sem nova consulta. A comparação A.EXE 1.06/UESP e PDFs não foi repetida e permanece atribuída ao autor (aExeStrings.txt ausente no cache consultado). Algoritmo completo, condições, itens específicos, materiais, livros e observação dos corpos continuam pendentes. As hipóteses superadas foram retiradas do texto vigente e preservadas no histórico/anexos, sem conclusões simultâneas contraditórias.
+
+**Escopo preservado:** somente documentação, evidências e a ferramenta de pesquisa autorizada. Conferência byte a byte dos 514 arquivos de runtime contra a base, além do diff Git. Nenhuma alteração em tabelas, chances, intervalos, categorias, itens, EXP/ouro, limite por origem, recibos, progressão, mapas, assets ou saves. Outras worktrees não foram editadas: 72 mantiveram HEAD/status; em `tmp/pages-normalization-check` surgiram cinco entradas não rastreadas, preservadas e não incorporadas, com HEAD inalterado. Detalhe na [auditoria](evidencias/ref05-integracao-leitura/auditoria.json). As 13 propostas visuais/estudos continuam separados; nenhuma outra branch incorporada. Não se executaram testes de jogo, balanceamento ou suíte completa.
+
+**Estado:** promoção técnica via feature → develop → branch de estabilização → main → sincronização de develop; não é aprovação manual nem publicação jogável. REF05, REF05-C, M02-BAL e M02 permanecem abertos; testes manuais adiados. O último registro de fonte pública continua `d976d655c233321d654b989bdb1aec4c8459406c`; não houve nova consulta/publicação Pages, tag ou release. A integração da pesquisa não autoriza alterações futuras nas recompensas.
+
+## Pesquisas de drops — primeira integração documental (histórico)
 
 As três entregas autorizadas foram incorporadas em `feature/m02-integracao-pesquisas-drops`, baseada em `origin/develop 60c7911b687d0ac71efc5f0fcbc2beee9f86708a`. SHAs remotos conferidos e iguais aos informados:
 
@@ -26,7 +45,7 @@ As três entregas autorizadas foram incorporadas em `feature/m02-integracao-pesq
 
 Merges `fb8ed8e`, `1a28847` e `b5b24e3`. Os conflitos eram inserções no mesmo final de `doc/LOOT.md`: resolução com um cabeçalho REF05, uma seção comum de mecânica/fontes e subseções **rato → goblin → esqueleto**, preservando as três bases/proveniências autorais e as limitações específicas. [Pesquisa consolidada](LOOT.md#ref05--pesquisa-de-drops-por-espécie). Promoção documental pelo Git Flow até develop/main; nenhuma outra branch de qualidade foi incorporada.
 
-**Revisão editorial:** fontes publicadas, hipóteses, descrições da reimplementação OpenTESArena, desconhecidos e adaptações atuais estão separados. O nível1 do goblin é inferido, não lido; a associação dos percentuais da UESP aos bytes e sua ocorrência efetiva não foi confirmada. A divergência entre primeiro registro do rato e índice1-based permanece aberta, incluindo versão/endereço-base/registro reservado. Campos vazios de rato/esqueleto continuam informação ausente, sem provar recompensa zero; a hipótese de corpo do esqueleto permanece sem validação. Foram mantidos os meios de verificação futura propostos pelos autores, **sem executá-los nem realizar nova pesquisa/leitura de executável**.
+**Revisão editorial da primeira rodada (main `530b915`):** ainda se inferia nível 1 para o goblin, discutia-se o início/indexação e não se conheciam os bytes de rato/esqueleto/corpo. **Essas hipóteses foram superadas pela leitura delimitada registrada acima**, para o hash consultado. A ocorrência real dos sorteios e dos corpos permanece sem confirmação. Naquela rodada não se leu o executável; a ausência de informação na wiki não foi tratada como zero. O histórico completo está no LOOT.md fixado em `530b915`, ligado pela síntese atual.
 
 **Conferências deste recorte:** diffs autorais restritos a LOOT.md; configurações atuais de rato1/goblin2/esqueleto4 e referência dos tesouros à tabela2 conferidas somente em leitura; cabeçalhos/ordem, links internos, nomes e SHAs revisados; os514arquivos de runtime permaneceram byte a byte iguais à base. Só mudam **doc/LOOT.md e este registro operacional**. Tabelas, chances/quantidades, categorias/itens, EXP/ouro, limite por origem, recibos, progressão, saves, mapas e assets não foram alterados. Worktrees existentes e propostas visuais separadas foram preservadas. Não se executaram testes de jogo, suíte completa, navegador ou balanceamento para esta consolidação documental.
 
