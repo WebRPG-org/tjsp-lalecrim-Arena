@@ -79,3 +79,46 @@ Implementação M01-13 e testes técnicos em LOOT_M01_13.md e evidencias/m01-13;
 ## Resolução M01-13
 
 Mantida a definição existente de loot individual de origem: limite de uma peça por inimigo, não por batalha. Resumo agregado não perde origem no recibo. Gate low-quality item, candidatos arma/armadura e raridade substitutiva explicitados em LOOT_M01_13.md. Coleta automática após vitória, sem pagamento paralelo nativo; EXP preservada uma vez. Reserva persistente para excedentes, sem perda silenciosa no limite. Chave de MQ01 mantém evento-fonte na cela, sem drop aleatório obrigatório; integração de fonte em tabela validada somente no laboratório. Raridade2% e4 variantes +1 são balanceamento provisório, não dados do original. Esta seção substitui indefinições históricas sobre momento/resolução/apresentação/capacidade.
+
+## REF05 — pesquisa de drops por espécie
+
+Registro único da pesquisa documental REF05, uma subseção por espécie. **Nenhuma tabela, chance, valor, item ou recompensa foi alterado por esta pesquisa**; `data/` e `js/` permanecem como estavam na base indicada em cada subseção. Ausência de evidência não prova ausência de drop. Percentuais só aparecem quando a fonte os informa.
+
+### Mecânica genérica de criaturas — base comum às subseções
+
+Fontes externas consultadas em 20/12/2026 (somente leitura, nada importado):
+
+- **UESP, [Arena:Monsters](https://en.uesp.net/wiki/Arena:Monsters)** (versão online da mesma página em `doc/wiki/Arena_Monsters…pdf`): cada criatura tem linha *Loot*. Não há legenda explicando a origem dos percentuais nem dependência de nível.
+- **UESP, [Arena Mod:Technical Reference](https://en.uesp.net/wiki/Arena_Mod:Technical_Reference)**, seções *Sort Order* e *Game Code*: "MONSTER LOOT TYPE: Gold, Magic Item or Potion, Base Weapon or Armor, Magic Weapon or Armor"; "Monster Loot Chance | 0x3B139 | BYTE (array) First 4 bytes are for Rat". O executável a que o offset se refere não é identificado na página.
+- **UESP, [Arena talk:Monsters](https://en.uesp.net/wiki/Arena_talk:Monsters)**, seção *Monster Loot Chance and no corpse* (Satribe, 05/03/2021): "In the game code there are four bytes for each monster", na ordem acima; os valores de ouro "peaking at 25%". Discussão de usuário, não documentação oficial.
+- **OpenTESArena** (reimplementação de código aberto baseada no executável), `main` em `db340fcd27dd3725d924606015a5923f7391a94b`: `data/exe/acdExeStrings.txt` (`CreatureLevels=0x3E669`, `CreatureLootChances=0x37605` no ACD.EXE descompactado); `src/Assets/ExeData.h` (`creatureLevels[24]`, `creatureLootChances[24] // Accessed by 1-based races`); `src/Entities/CreatureDefinitionLibrary.cpp` (`lootChancesIndex = creatureIndex + 1`); `src/Entities/ArenaEntityUtils.cpp` (`getCreatureGold`, `getCreatureHasMagicItem`, `getCreatureHasNonMagicWeaponOrArmor`, `getCreatureHasMagicWeaponOrArmor`, `getCreatureNonMagicWeaponOrArmor`, `getCreatureItemQualityThreshold`); `src/Entities/EntityChunkManager.cpp` e `src/Interface/GameWorldUiMVC.cpp` (itens gerados no inventário da criatura; ouro ao interagir pela primeira vez com o corpo).
+
+| Tipo | Conteúdo |
+| --- | --- |
+| **Fato confirmado** (convergência UESP + OpenTESArena) | O executável guarda, por espécie de criatura, quatro chances em bytes: ouro; item mágico ou poção; arma/armadura comum; arma/armadura mágica. A regra é **tabela por espécie**, aplicada por **algoritmo genérico** comum a todas as criaturas. |
+| **Fato segundo OpenTESArena** (código reconstruído; não conferido no executável pelo projeto) | Ouro: `1+rand(100) <= chance` e depois uma segunda rolagem `rand(101) >= chance`; quantidade `(1 + rand(10)) × (nível da espécie + 1)`, entregue ao revistar o corpo. Item mágico/poção só se nível > 2; arma/armadura mágica só se nível > 6; arma/armadura comum sem exigência de nível, com qualidade limitada por `nível + 1`, e comentário de que criaturas sem magia recebem apenas equipamento permitido ao Mago (adaga, cajado ou broquel). O nível usado é o da própria espécie (`CreatureLevels`), não da masmorra ou do jogador. |
+| **Interpretação** | Os pares da UESP batem com essa fórmula: goblin 2–20 = nível 1; ghoul 7–70 = nível 6; orc 4–40 = nível 3. A "low-quality item" da UESP corresponde ao terceiro byte (arma/armadura comum). O percentual publicado pela UESP é o **byte bruto**; segundo a dupla rolagem do OpenTESArena a ocorrência efetiva seria menor, mas isso **não foi confirmado** no original nem medido. |
+| **Divergência entre fontes** | UESP: "First 4 bytes are for Rat". OpenTESArena: índice da espécie **+ 1** ("1-based"). Uma das duas leituras desloca a tabela em uma espécie. Não resolvido. |
+| **Desconhecido** | Valores brutos dos 24 registros no ACD.EXE da instalação do projeto (versão 1.07 CD); nível de cada espécie; ausência de corpo por espécie (`CreatureHasNoCorpse`) para as espécies desta pesquisa. |
+| **Próximo meio concreto de verificação** | Com o leitor/descompactador já usado nas pesquisas de ACD.EXE (somente leitura), extrair 24×4 bytes em 0x37605 e 24 bytes em 0x3E669 e alinhar o índice pelos valores já publicados de goblin (19/25, 2–20), orc (25%, 4–40), ghoul (24%/5%, 7–70) e minotauro (25%, 6–60). O alinhamento que reproduzir todos resolve a divergência e fornece os bytes das espécies sem dados. Não exige partida nem estimativa estatística. |
+
+**Adaptação do projeto, para comparação:** `ArenaLoot.json` usa seis slots configurados por inimigo (LOOT.md) e sorteio único por categoria; não reproduz a dupla rolagem de ouro, a dependência de nível nem o corpo revistável. Essa é decisão de projeto já registrada, não divergência a corrigir nesta pesquisa.
+
+### Rato (`Enemies` 1)
+
+Base: `origin/develop` `8b76f85ecff0e09f7994e797b02268d8829c96f1`, branch `feature/qualidade-ref05-drops-rato`.
+
+| Tipo | Registro |
+| --- | --- |
+| **Fontes e localização** | `doc/wiki/Arena_Monsters…pdf` p.17 (já citada em LOOT_M01_13.md); [Arena:Monsters](https://en.uesp.net/wiki/Arena:Monsters), entrada *Rat*; [Arena:Rat](https://en.uesp.net/wiki/Arena:Rat); seção comum acima. |
+| **Fato confirmado** | UESP: Vida 1–6, dano 1–4, EXP Vida×5+35 (40–65), transmite doença. Linha *Loot* **vazia**, apenas com "(?)" que leva à categoria *Pages Missing Data*. A página individual tem o mesmo campo vazio. Sem nível informado. |
+| **Pode deixar loot?** | **Não confirmado.** Nenhuma fonte consultada afirma que pode nem que não pode. O "(?)" indica dado faltante, não zero. |
+| **Categorias confirmadas** | Nenhuma. Como toda criatura, o rato teria um registro de quatro bytes na tabela genérica, mas seus valores não estão publicados. |
+| **Ouro e quantidade** | Não confirmado. Se houver chance de ouro, a quantidade dependeria do nível da espécie pela fórmula do OpenTESArena; nível do rato desconhecido. |
+| **Equipamentos, materiais, livros, poções** | Não confirmados. Item mágico/poção exigiria nível > 2 e arma/armadura mágica nível > 6 (OpenTESArena); não se pode concluir sem o nível. |
+| **Condições** | Segundo OpenTESArena, dependem apenas do nível da espécie, não da masmorra, dificuldade ou localização. Não verificado para o rato. |
+| **Específica ou genérica** | Valores específicos da espécie dentro de tabela/algoritmo genéricos. |
+| **Interpretação** | O ponto de partida da tabela (UESP) é exatamente o registro do rato, o que torna essa leitura útil também para resolver a divergência de índice. Nenhuma probabilidade é inferida. |
+| **Adaptação atual do Arena** | `data/ArenaLoot.json`, inimigo 1: todas as chances 0 (ouro 0, poções 0, `gearChance` 0, raros 0), `difficulty: lowest`, `source: "Monsters p.17: loot unknown (?). Zero rewards is provisional."`; `Enemies.json` 1: `gold` 0, EXP 15. Já documentado em LOOT_M01_13.md e REVISAO_OURO_RARIDADE_M01_20.md como conservador, **não como prova de ausência**. |
+| **Divergência comprovada** | Nenhuma. A configuração vazia é compatível com o que se sabe, mas não comprovada. |
+| **Ponto para revisão futura** | Ler os bytes do rato no ACD.EXE (procedimento da seção comum). Se forem todos zero, a configuração atual passa a ter fonte; se houver ouro/arma comum, a decisão de adaptar fica para REF04/REF05-C, sem alteração automática. |
