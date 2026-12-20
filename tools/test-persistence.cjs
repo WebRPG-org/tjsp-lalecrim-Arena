@@ -2,7 +2,20 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const { TextDecoder } = require('node:util');
+const { execFileSync } = require('node:child_process');
 const { chromium } = require(process.env.ARENA_PLAYWRIGHT || 'playwright');
+const url = process.env.ARENA_URL || 'http://127.0.0.1:8765/';
+// Last commit before Arena_Persistence/MV_StateStore existed (5ee6781).
+const BEFORE_PERSISTENCE = '5d10e90';
+function historicFile(file) {
+    return execFileSync('git', ['show', BEFORE_PERSISTENCE + ':' + file], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
+}
+// MV samples the keyboard once per frame: release only after processed frames.
+async function press(page, key) {
+    const frame = await page.evaluate(() => Graphics.frameCount);
+    await page.keyboard.down(key);
+    try { await page.waitForFunction(f => Graphics.frameCount > f + 1, frame); } finally { await page.keyboard.up(key); }
+}
 (async () => {
     // Protect the editor's text contract separately from browser JavaScript.
     const bytes = fs.readFileSync('js/plugins.js');
@@ -20,16 +33,28 @@ const { chromium } = require(process.env.ARENA_PLAYWRIGHT || 'playwright');
     try {
         // Disposable browser profile: never touches personal saves/localStorage.
         const context = await browser.newContext({ viewport: { width: 1100, height: 800 } });
-        // Produce an actual save under the preceding plugin composition, then
-        // load it with the new plugins on the same isolated origin/profile.
-        const legacyPage = await context.newPage();
+        const errors = [];
+        function monitor(p) {
+            p.on('pageerror', e => errors.push(e.message));
+            p.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
+        }
+        // Produce an actual save with the complete preceding build (engine, plugins,
+        // data and images from Git), never the current files with an old plugin list.
+        const legacyPage = await context.newPage(); monitor(legacyPage);
         const oldPlugins = JSON.parse(fs.readFileSync('tools/fixtures/plugins-before-persistence.json', 'utf8'));
-        await legacyPage.route('**/js/plugins.js', route => route.fulfill({ contentType: 'application/javascript',
-            body: 'var $plugins = ' + JSON.stringify(oldPlugins) + ';' }));
-        await legacyPage.goto(process.env.ARENA_URL || 'http://127.0.0.1:8765/');
+        const historic = {}; vm.runInNewContext(historicFile('js/plugins.js').toString('utf8'), historic);
+        assert.deepEqual(JSON.parse(JSON.stringify(historic.$plugins)), oldPlugins);
+        const types = { html: 'text/html', js: 'application/javascript', json: 'application/json', css: 'text/css', png: 'image/png', ttf: 'font/ttf' };
+        await legacyPage.route(u => u.origin === new URL(url).origin, route => {
+            const file = decodeURIComponent(new URL(route.request().url()).pathname.slice(1)) || 'index.html';
+            let body;
+            try { body = historicFile(file); } catch (_) { return route.fulfill({ status: 404, body: '' }); }
+            return route.fulfill({ contentType: types[file.split('.').pop()] || 'application/octet-stream', body });
+        });
+        await legacyPage.goto(url);
         await legacyPage.waitForFunction(() => window.SceneManager && SceneManager._scene instanceof Scene_Title &&
             SceneManager._scene._commandWindow && SceneManager._scene._commandWindow.isOpenAndActive());
-        await legacyPage.keyboard.down('Enter'); await legacyPage.waitForTimeout(80); await legacyPage.keyboard.up('Enter');
+        await press(legacyPage, 'Enter');
         await legacyPage.waitForFunction(() => SceneManager._scene instanceof Scene_Map && SceneManager._scene.isActive() && !$gamePlayer.isTransferring());
         assert.equal(await legacyPage.evaluate(() => {
             if (typeof MVStateStore !== 'undefined' || $gameSystem._persistentState !== undefined) return false;
@@ -39,18 +64,32 @@ const { chromium } = require(process.env.ARENA_PLAYWRIGHT || 'playwright');
             $gameParty.gainItem($dataItems[2], 3);
             return DataManager.saveGame(3);
         }), true);
+        const legacyBytes = await legacyPage.evaluate(() => ({ file: localStorage.getItem('RPG File3'), global: localStorage.getItem('RPG Global') }));
+        assert.ok(legacyBytes.file && legacyBytes.global);
         await legacyPage.close();
-        const page = await context.newPage();
-        const errors = [];
-        page.on('pageerror', e => errors.push(e.message));
-        page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
-        await page.goto(process.env.ARENA_URL || 'http://127.0.0.1:8765/');
+        const page = await context.newPage(); monitor(page);
+        await page.goto(url);
         await page.waitForFunction(() => window.SceneManager && SceneManager._scene instanceof Scene_Title &&
             SceneManager._scene._commandWindow && SceneManager._scene._commandWindow.isOpenAndActive());
-        // The legacy save makes Continue the native default selection.
+        // MV_WebStorageNamespace deliberately imports no older keys. Copy the original
+        // bytes to the current slot, unedited: this covers the save format, not key migration.
+        assert.equal(await page.evaluate(h => {
+            localStorage.setItem(StorageManager.webStorageKey(3), h.file);
+            localStorage.setItem(StorageManager.webStorageKey(0), h.global);
+            return localStorage.getItem(StorageManager.webStorageKey(3)) === h.file && localStorage.getItem(StorageManager.webStorageKey(0)) === h.global;
+        }, legacyBytes), true, 'historical-build bytes copied unedited');
         // This is the laboratory regression; newGame is covered by test-character-creation.
-        await page.evaluate(() => SceneManager._scene._commandWindow.selectSymbol('arenaLab'));
-        await page.keyboard.down('Enter'); await page.waitForTimeout(80); await page.keyboard.up('Enter');
+        // Technical accesses moved from the title list to Arena_DebugHub.
+        await page.evaluate(() => SceneManager._scene._commandWindow.selectSymbol('arenaDebugHub'));
+        assert.equal(await page.evaluate(() => SceneManager._scene._commandWindow.currentSymbol()), 'arenaDebugHub');
+        await press(page, 'Enter');
+        await page.waitForFunction(() => SceneManager._scene._categories && SceneManager._scene._categories.active);
+        await page.evaluate(() => SceneManager._scene._categories.selectSymbol('character'));
+        await press(page, 'Enter');
+        await page.waitForFunction(() => SceneManager._scene._entries.active);
+        await page.evaluate(() => SceneManager._scene._entries.selectSymbol('arenaLab'));
+        assert.equal(await page.evaluate(() => SceneManager._scene._entries.currentSymbol()), 'arenaLab');
+        await press(page, 'Enter');
         await page.waitForFunction(() => SceneManager._scene instanceof Scene_Map && SceneManager._scene.isActive() && !$gamePlayer.isTransferring());
         const checks = await page.evaluate(() => {
             var checks = [];
@@ -124,16 +163,16 @@ const { chromium } = require(process.env.ARENA_PLAYWRIGHT || 'playwright');
             check(DataManager.saveGame(1) && DataManager.loadGame(1) && A.snapshot().quests.MQ01.completed &&
                 A.snapshot().quests.MQ01.stage === 40 && A.snapshot().quests.MQ01.objectives.reachGate,
                 'quest-stage-objectives-completion-roundtrip');
-            // A real native save container, stripped only of the new optional field,
-            // represents the laboratory format before these plugins existed.
-            check(DataManager.saveGame(2), 'legacy-fixture-save');
+            // SYNTHETIC: a current save stripped of the optional root. It covers defaults
+            // for an absent field only; the historical save is slot 3, checked below.
+            check(DataManager.saveGame(2), 'synthetic-absent-root-fixture-save');
             var legacy = JsonEx.parse(StorageManager.load(2));
             delete legacy.system._persistentState;
             StorageManager.save(2, JsonEx.stringify(legacy));
             check(DataManager.loadGame(2) && A.snapshot().quests.MQ01.stage === 0 &&
                 A.snapshot().character.raceId === null && A.identity().name === 'Teste de persistência' &&
-                $gameParty.numItems($dataItems[1]) === 0, 'legacy-save-without-root-migrates-without-awards');
-            // Missing fields in an existing namespace must be additive, preserving
+                $gameParty.numItems($dataItems[1]) === 0, 'synthetic-save-without-root-gets-defaults-without-awards');
+            // SYNTHETIC: missing fields in an existing namespace must be additive, preserving
             // receipts rather than resetting them or guessing old quest progress.
             A.recordChoice('legacy-choice', 'vigor', 10);
             DataManager.saveGame(2);
@@ -157,7 +196,7 @@ const { chromium } = require(process.env.ARENA_PLAYWRIGHT || 'playwright');
                 $gameActors.actor(1).hp === 42 && $gameActors.actor(1).isLearnedSkill(9) &&
                 $gameParty.numItems($dataItems[2]) === 3 && A.snapshot().character.raceId === null &&
                 A.snapshot().quests.MQ01.stage === 0 && $gameParty.numItems($dataItems[1]) === 0,
-                'actual-previous-plugin-composition-save-loads-native-data-and-new-defaults');
+                'actual-5d10e90-build-save-loads-native-data-and-new-defaults');
             DataManager.setupNewGame();
             check(A.snapshot().character.raceId === null && Object.keys(A.snapshot().progression.choices).length === 0 &&
                 $gameParty.numItems($dataItems[1]) === 0, 'second-new-game-isolated');
@@ -166,10 +205,12 @@ const { chromium } = require(process.env.ARENA_PLAYWRIGHT || 'playwright');
         assert.deepEqual(errors, []);
         const result = { browser: await browser.version(), engine: 'MV 1.6.1', checks,
             errors, isolation: 'Disposable Chrome context; native save slots 1/2/3 only inside it.',
-            legacyFixture: 'Slot 3 generated by the real preceding plugin composition (fixture from 5d10e90); slots 1/2 also cover absent/partial fields. No personal save used.',
+            legacyFixture: 'Slot 3: save generated during this test by the complete historical 5d10e90 build, not an archived file, bytes copied unedited to the namespaced key. Slot 2: synthetic absent/partial fields removed from a current save. No personal save used.',
+            historicalSave: { commit: execFileSync('git', ['rev-parse', BEFORE_PERSISTENCE], { encoding: 'utf8' }).trim(), generatedDuringRun: true, archivedFixture: false, fileSha256: require('crypto').createHash('sha256').update(legacyBytes.file).digest('hex'), globalSha256: require('crypto').createHash('sha256').update(legacyBytes.global).digest('hex'), copiedBytesVerified: true, scope: 'Content compatibility only; key copy is test preparation, not automatic runtime migration' },
             editor: 'Not tested this round; canonical file structure checked separately.', galaxyA56: 'Not tested' };
-        fs.mkdirSync('tmp', { recursive: true });
-        fs.writeFileSync('tmp/persistence-result.json', JSON.stringify(result, null, 2));
+        const out = process.env.ARENA_EVIDENCE_DIR || 'tmp';
+        fs.mkdirSync(out, { recursive: true });
+        fs.writeFileSync(out + '/persistence-result.json', JSON.stringify(result, null, 2));
         console.log(JSON.stringify(result, null, 2));
     } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });
