@@ -1,0 +1,1175 @@
+{
+  "base": "360dfb79fb9f5cf95650f458c58d02d0da07ed00",
+  "browser": "159.0.8154.110",
+  "checks": [
+    "Four bounded paths from normal entry and back with real doors/props; native source-local collision and old roofs retained; barrel/torch bases solid, supports passable; local routes for every classified wedge",
+    "Disposable normal slot19 save/load recreates missing static events and preserves position, actor/party/Arena state; synthetic old-shape fixture, not historical/personal save"
+  ],
+  "distances": [
+    {
+      "name": "suporte-leste",
+      "original": [
+        20,
+        83
+      ],
+      "steps": 469
+    },
+    {
+      "name": "suporte-leste",
+      "original": [
+        19,
+        83
+      ],
+      "steps": 3
+    },
+    {
+      "name": "suporte-leste",
+      "original": [
+        16,
+        81
+      ],
+      "steps": 15
+    },
+    {
+      "name": "corredor-oeste",
+      "original": [
+        9,
+        86
+      ],
+      "steps": 443
+    },
+    {
+      "name": "corredor-oeste",
+      "original": [
+        9,
+        87
+      ],
+      "steps": 3
+    },
+    {
+      "name": "corredor-oeste",
+      "original": [
+        9,
+        90
+      ],
+      "steps": 9
+    },
+    {
+      "name": "corredor-oeste",
+      "original": [
+        9,
+        93
+      ],
+      "steps": 9
+    },
+    {
+      "name": "nicho-oeste",
+      "original": [
+        3,
+        63
+      ],
+      "steps": 356
+    },
+    {
+      "name": "nicho-oeste",
+      "original": [
+        3,
+        61
+      ],
+      "steps": 12
+    },
+    {
+      "name": "poco-central",
+      "original": [
+        71,
+        72
+      ],
+      "steps": 865
+    },
+    {
+      "name": "poco-central",
+      "original": [
+        72,
+        72
+      ],
+      "steps": 3
+    },
+    {
+      "name": "poco-central",
+      "original": [
+        73,
+        74
+      ],
+      "steps": 9
+    },
+    {
+      "name": "poco-central",
+      "original": [
+        72,
+        76
+      ],
+      "steps": 9
+    }
+  ],
+  "diagonalProof": [
+    {
+      "original": [
+        81,
+        6
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        56,
+        23
+      ],
+      "target": [
+        55,
+        22
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        84,
+        7
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        47,
+        22
+      ],
+      "target": [
+        50,
+        23
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        68,
+        8
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        95,
+        25
+      ],
+      "target": [
+        94,
+        26
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        71,
+        8
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        86,
+        25
+      ],
+      "target": [
+        89,
+        26
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        82,
+        8
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        53,
+        25
+      ],
+      "target": [
+        56,
+        26
+      ],
+      "visited": 28
+    },
+    {
+      "original": [
+        94,
+        8
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        17,
+        25
+      ],
+      "target": [
+        16,
+        26
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        97,
+        8
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        8,
+        25
+      ],
+      "target": [
+        11,
+        26
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        84,
+        13
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        47,
+        44
+      ],
+      "target": [
+        50,
+        43
+      ],
+      "visited": 29
+    },
+    {
+      "original": [
+        94,
+        14
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        17,
+        47
+      ],
+      "target": [
+        16,
+        46
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        89,
+        15
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        32,
+        46
+      ],
+      "target": [
+        35,
+        47
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        64,
+        17
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        107,
+        52
+      ],
+      "target": [
+        106,
+        53
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        89,
+        17
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        32,
+        56
+      ],
+      "target": [
+        35,
+        55
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        93,
+        17
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        20,
+        56
+      ],
+      "target": [
+        19,
+        55
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        67,
+        21
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        98,
+        68
+      ],
+      "target": [
+        101,
+        67
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        65,
+        24
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        104,
+        73
+      ],
+      "target": [
+        103,
+        74
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        66,
+        33
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        101,
+        104
+      ],
+      "target": [
+        104,
+        103
+      ],
+      "visited": 39
+    },
+    {
+      "original": [
+        67,
+        37
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        98,
+        112
+      ],
+      "target": [
+        97,
+        113
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        85,
+        42
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        44,
+        127
+      ],
+      "target": [
+        47,
+        128
+      ],
+      "visited": 32
+    },
+    {
+      "original": [
+        86,
+        42
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        41,
+        127
+      ],
+      "target": [
+        40,
+        128
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        89,
+        43
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        32,
+        130
+      ],
+      "target": [
+        35,
+        131
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        93,
+        44
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        20,
+        137
+      ],
+      "target": [
+        19,
+        136
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        68,
+        45
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        95,
+        136
+      ],
+      "target": [
+        94,
+        137
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        71,
+        45
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        86,
+        136
+      ],
+      "target": [
+        89,
+        137
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        92,
+        47
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        23,
+        142
+      ],
+      "target": [
+        26,
+        143
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        78,
+        48
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        65,
+        149
+      ],
+      "target": [
+        68,
+        148
+      ],
+      "visited": 29
+    },
+    {
+      "original": [
+        86,
+        48
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        41,
+        149
+      ],
+      "target": [
+        40,
+        148
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        92,
+        49
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        23,
+        152
+      ],
+      "target": [
+        26,
+        151
+      ],
+      "visited": 26
+    },
+    {
+      "original": [
+        86,
+        50
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        41,
+        151
+      ],
+      "target": [
+        44,
+        152
+      ],
+      "visited": 25
+    },
+    {
+      "original": [
+        68,
+        51
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        95,
+        158
+      ],
+      "target": [
+        94,
+        157
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        76,
+        52
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        71,
+        161
+      ],
+      "target": [
+        74,
+        160
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        91,
+        53
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        26,
+        160
+      ],
+      "target": [
+        25,
+        161
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        75,
+        54
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        74,
+        163
+      ],
+      "target": [
+        73,
+        164
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        75,
+        55
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        74,
+        170
+      ],
+      "target": [
+        73,
+        169
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        78,
+        55
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        65,
+        166
+      ],
+      "target": [
+        68,
+        167
+      ],
+      "visited": 31
+    },
+    {
+      "original": [
+        81,
+        55
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        56,
+        166
+      ],
+      "target": [
+        55,
+        167
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        95,
+        55
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        14,
+        166
+      ],
+      "target": [
+        17,
+        167
+      ],
+      "visited": 16
+    },
+    {
+      "original": [
+        10,
+        71
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        269,
+        214
+      ],
+      "target": [
+        268,
+        215
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        4,
+        74
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        287,
+        227
+      ],
+      "target": [
+        290,
+        226
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        7,
+        77
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        278,
+        232
+      ],
+      "target": [
+        277,
+        233
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        13,
+        77
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        260,
+        236
+      ],
+      "target": [
+        263,
+        235
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        70,
+        77
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        89,
+        232
+      ],
+      "target": [
+        88,
+        233
+      ],
+      "visited": 9
+    },
+    {
+      "original": [
+        7,
+        79
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        278,
+        242
+      ],
+      "target": [
+        277,
+        241
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        13,
+        80
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        260,
+        241
+      ],
+      "target": [
+        263,
+        242
+      ],
+      "visited": 31
+    },
+    {
+      "original": [
+        19,
+        80
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        242,
+        241
+      ],
+      "target": [
+        241,
+        242
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        18,
+        85
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        245,
+        256
+      ],
+      "target": [
+        248,
+        257
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        70,
+        85
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        89,
+        260
+      ],
+      "target": [
+        88,
+        259
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        53,
+        86
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        140,
+        263
+      ],
+      "target": [
+        143,
+        262
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        58,
+        86
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        125,
+        263
+      ],
+      "target": [
+        124,
+        262
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        67,
+        86
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        98,
+        263
+      ],
+      "target": [
+        97,
+        262
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        35,
+        87
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        194,
+        266
+      ],
+      "target": [
+        193,
+        265
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        40,
+        87
+      ],
+      "ok": true,
+      "pair": "SW",
+      "start": [
+        179,
+        266
+      ],
+      "target": [
+        182,
+        265
+      ],
+      "visited": 38
+    },
+    {
+      "original": [
+        54,
+        89
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        137,
+        268
+      ],
+      "target": [
+        140,
+        269
+      ],
+      "visited": 31
+    },
+    {
+      "original": [
+        66,
+        89
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        101,
+        268
+      ],
+      "target": [
+        104,
+        269
+      ],
+      "visited": 32
+    },
+    {
+      "original": [
+        67,
+        89
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        98,
+        268
+      ],
+      "target": [
+        97,
+        269
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        19,
+        90
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        242,
+        275
+      ],
+      "target": [
+        241,
+        274
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        28,
+        90
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        215,
+        271
+      ],
+      "target": [
+        218,
+        272
+      ],
+      "visited": 31
+    },
+    {
+      "original": [
+        35,
+        90
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        194,
+        271
+      ],
+      "target": [
+        193,
+        272
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        40,
+        90
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        179,
+        271
+      ],
+      "target": [
+        182,
+        272
+      ],
+      "visited": 31
+    },
+    {
+      "original": [
+        51,
+        90
+      ],
+      "ok": true,
+      "pair": "NE",
+      "start": [
+        146,
+        271
+      ],
+      "target": [
+        145,
+        272
+      ],
+      "visited": 10
+    },
+    {
+      "original": [
+        51,
+        91
+      ],
+      "ok": true,
+      "pair": "SE",
+      "start": [
+        146,
+        278
+      ],
+      "target": [
+        145,
+        277
+      ],
+      "visited": 17
+    },
+    {
+      "original": [
+        47,
+        94
+      ],
+      "ok": true,
+      "pair": "NW",
+      "start": [
+        158,
+        283
+      ],
+      "target": [
+        161,
+        284
+      ],
+      "visited": 31
+    }
+  ],
+  "changedRegions": 236,
+  "sourceCells": {
+    "before": 3970,
+    "after": 4000,
+    "dry": 24,
+    "pit": 6,
+    "corner": 0
+  },
+  "newEvents": [
+    900,
+    901,
+    902,
+    922,
+    923
+  ],
+  "errors": [],
+  "limits": "Native accelerated walking with stationary/nonblocking hostiles in isolated RAM; doors/props unmodified. No combat repetition, full quest, balance or owner approval. Slot19 synthetic normal fixture isolated from personal saves. Original DOS traversal not observed.",
+  "executionNotes": [
+    "Initial center-to-center wedge probe incorrectly targeted occupied BAGAGE68,86; changed to actual accessible face tiles and retained the original diagonal.",
+    "RAM makeSaveContents guard correctly rejected direct save construction; fixture uses the existing explicit native-object snapshot/leaveLab procedure.",
+    "A transient filesystem write error occurred on Map017 during a rebuild attempt. Base bytes were confirmed unchanged; final rerun passed two byte-stable rebuilds."
+  ]
+}
