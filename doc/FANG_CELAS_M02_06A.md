@@ -1,6 +1,35 @@
 # Fang Lair — cobertura funcional e histórico do M02
 
+## Triagem geométrica vigente
+
+Fonte operacional única: [matriz](mapas/FANG_COBERTURA_M02.json), campos `levels[].geometryTriage` e `levels[0].passages.geometryCompletion`. Base `origin/develop 360dfb7`, feature `feature/m02-fang-geometria-restante`. Os testes manuais continuam adiados. **95encontros/19tesouros não certificam a geometria integral.** Nenhum teste ou auxiliar em recuperação pelo Claude foi alterado ou integrado.
+
+| Classificação | Resultado |
+| --- | --- |
+| Parede legitimamente sólida | Nove registros do nível1, incluindo18,77;67,43;92,38;73,80;22,88;23,88. Dez LOCK10 do nível2 estão em paredes comuns MAP1, não em portas tipoB: corrigido somente o estado documental; colisões preservadas |
+| Projeção sem perda funcional demonstrada |61diagonais mantidas, com ligação local entre faces acessíveis verificada na colisão nativa. Nenhuma diagonal foi aberta |
+| Área funcional ausente — corrigida |24células secas: sala X16–18/Y81–85 por BRACE19,83; corredor9,87–93 por BRACE9,87/9,90; nicho3,60–61. Seis células de poço72,72/73,72–76 recuperadas pela adaptação inferior existente. O ramo do nicho reutiliza2,61/2,62/3,62, sem cortar parede comum |
+| Evidência insuficiente — bloqueio conservador | Casos nominados67,4 (parede sobre poço), volumes87,21/88,21 e diagonais46,39/73,77 entre planos diferentes. Também foram identificados/endereçados na matriz os registros retidos: nível1 com396pegadas de volumes elevados,103poços abertos e559estruturas sobre FLOR12; nível2 com82pegadas de volumes elevados e34células secas em dois ramos X74–76/Y57–70 eY79–92. Alturas e trajetos de ida/volta não demonstrados: não foram liberados nem declarados opcionais. Coordenadas por intervalos MIF constam na mesma matriz |
+
+Corrigidas referências históricas:9,71 e18,80/18,90 são paredes, com diagonais próximas em10,71 e19,80/19,90;17,85 e18,83 são piso seco omitido. Os três suportes são `MAP1 0x9138`, transparentes sem colisão, não volumes elevados. O inventário residual continua com `complete=false`; a classificação como insuficiente não encerra a pendência.
+
+**Objetos:**44/44suportes representados. Reutilizados asset e IDs reservados900–902/`fang.brace.mif…`, após restabelecido o piso confirmado. BARREL.IMG/flat28 em3,60 recebeu o barril existente, evento922/`fang.prop.barrel.mif3.60`, base física de1tileMV e nenhuma recompensa. TORCHPST.DFA/flat24 em16,83 também reutiliza o suporte de tocha existente (evento923), com base física de1tile e sem nova mecânica. Os19props centro/sul anteriores foram preservados; nenhuma arte foi gerada ou refinada.
+
+**EQUIPMEN(50,84):** o INF instalado vincula flat8 a `ITEM3`. A interpretação de formato em [ArenaAnimUtils](https://github.com/afritz1/OpenTESArena/blob/master/OpenTESArena/src/Entities/ArenaAnimUtils.cpp#L763-L770), junto ao `MapGeneration.cpp` já consultado, sustenta sua função de recipiente. Interação e recompensa exatas no executável original continuam sem comprovação. Não é decoração por exclusão: a representação atual permanece sem coleta, sem inventar loot, tabela, fonte ou recibo. Os19tesouros cobrem o catálogo implementado, não todo possível recipiente do original.
+
+**Verificação focal:** [camadas/recursos](evidencias/fang-geometria/fonte.json), [Chrome/retomada/reconstrução](evidencias/fang-geometria/resultado.json) e [61ligações locais](evidencias/fang-geometria/diagonais.json). Quatro percursos de ida/volta desde a entrada normal, portas e props reais, colisões laterais, teto anterior preservado, suportes atravessáveis, barril sólido, dois rebuilds idênticos. Save/load no slot19 de perfil descartável recompôs os cinco eventos ausentes de uma fixture sintética, conservando posição, inventário, recursos, quest e recibos. Não é save histórico/pessoal. O laboratório RAM continuou recusando saves normais; a retomada usou cópia sintética de objetos nativos fora dele, conforme os focais anteriores. Patrulhas ficaram congeladas/não bloqueantes somente para isolar a circulação. Combates, sequência inteira de MQ02 e testes em manutenção não foram repetidos; suas evidências válidas foram reutilizadas.
+
+Uma tentativa inicial usou o centro ocupado da bagagem68,86 como extremo da rota e acusou bloqueio falso em67,86. A montagem experimental foi retirada; os pontos do teste foram corrigidos para as bordas acessíveis e a diagonal original mantida. Nas fotos, apenas o aviso de quest é ocultado para leitura do cenário. [Suporte19,83](evidencias/fang-geometria/suporte-19-83.png) · [corredor9,87](evidencias/fang-geometria/suporte-9-87.png) · [poço central](evidencias/fang-geometria/poco-central.png) · [nicho/barril](evidencias/fang-geometria/barril-nicho.png). Uma tentativa de reconstrução também encontrou erro transitório de escrita emMap017; a leitura confirmou o arquivo idêntico à base e a repetição completou dois rebuilds estáveis. Nenhuma alteração de dados/regras do segundo nível foi usada para contornar o erro.
+
+**Retomada e alcance:** Map013 passa de3970para4000células-fonte com piso parcial/integral. Somente regiões antes bloqueadas receberam piso; o barril ocupa local antes inacessível. Encontros, tesouros, portas, IDs existentes, enigmas, fragmento, retaliação e proteção ambiental permanecem intactos. Sincronização existente recompõe eventos estáticos ausentes no save. Não há regra geral nova de atravessar paredes, saltar ou escalar; teto e colisões laterais dos percursos inferiores foram preservados. Perspectiva aceita com ressalvas e M02-BAL não foram reabertos para polimento.
+
+**Acesso:** campanha normal → Rihad → Fang Lair já descoberta. Pela entrada MIF4,2, usar os ramos existentes para a sala por20,83, corredor por9,86, nicho por2,63/3,63 e poço71,72→72,76. Inspeção RAM pelo hub existente, Fang Lair · celas; nenhum novo laboratório. Esta geometria aguarda futura publicação autorizada; não foi publicada no Pages nesta entrega.
+
+**Pendências:** confirmar alturas/folgas e rotas de retorno dos conjuntos classificados como insuficientes; confirmar interação/recompensas de EQUIPMEN. **Fachada exterior não identificada nas fontes consultadas; confirmação visual no jogo original pendente.** Vagonetes e identidade do Servo mantêm suas dúvidas, sem novos assets/eventos. Testes manuais e M02-BAL pendentes; M02/QUALIDADE-01 não encerrados.
+
 ## Objetos das salas centro/sul — 01/12/2026
+
+Histórico da produção: os três suportes pendentes dessa entrega foram colocados pela triagem vigente acima.
 
 Produção autorizada enquanto os testes manuais permanecem adiados. **19 ocorrências representadas**, sem aumentar95encontros/19tesouros nem declarar Fang Lair/M02 concluídos. [Cadastro e22posições conferidas](arte/fang-props-v02/application.json) · [recursos originais/hashes](arte/fang-props-v02/sources.json) · [prompts e referências](arte/fang-props-v02/generation.json) · [exportações](arte/fang-props-v02/exports.json).
 
@@ -25,7 +54,9 @@ Inspeção sem partida pessoal: **Testes / Debug → Campanha e mapas → Fang L
 
 **Percurso principal implementado:** entrada/celas/chave/portal → segundo enigma → fragmento → visão/Servo de Tharn → conclusão 110 e retorno a Rihad. Map013 tem76/76 encontros e 13/13 tesouros; Map017 tem19/19 e 6/6: **95/95 e 19/19 integrados**. Isso não declara todos os volumes, alturas, objetos ou materiais finais concluídos. O responsável adiou o teste da ilha de lava e autorizou a revisão; não há aprovação manual presumida da travessia ou do conjunto da dungeon.
 
-### Geometria e objetos ainda por delimitar
+### Geometria e objetos ainda por delimitar — registro de01/12
+
+Estado histórico desta revisão; classificações e contagens vigentes na matriz e na triagem acima.
 
 O primeiro nível projeta o recorte100×99 em 304×301, com 3.970 células-fonte de piso parcial/integral; o segundo projeta40×46 em 124×142, com 690 células secas e 20 células-fonte da passagem condicional de lava. Os encontros/tesouros inventariados têm acesso técnico; esses totais não certificam cada célula dos níveis originais. A [matriz](mapas/FANG_COBERTURA_M02.json) mantém `geometry.complete=false` e registros `passages.unresolved`.
 
