@@ -1,0 +1,87 @@
+{
+  "mif": "39699021.MIF",
+  "mifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "inf": "STKEEP1.INF no GLOBAL.BSA instalado, bytes iguais à extração anterior",
+  "infSha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+  "references": [
+    "STKEEP1-decoded.txt @FLATS, ITEM4/TREASRE1 e ITEM6/TREASRE3",
+    "doc/evidencias/m02-stonekeep-cobertura/inventario.json optionalSources",
+    "OpenTESArena MapGeneration.cpp:242,323–326: tipo de pilha e allowsLootGeneration=true (interpretação auxiliar, não código do executável DOS)"
+  ],
+  "positions": [
+    {
+      "original": [
+        21,
+        4
+      ],
+      "map1": "0x800b",
+      "flor": "0x600",
+      "flat": 11,
+      "resource": "TREASRE3.IMG",
+      "item": 6,
+      "map015": [
+        207,
+        15
+      ],
+      "nature": "Pilhas ITEM4/ITEM6; contrato de tesouro já adotado para estas famílias. Não recipiente incerto, decoração, chave ou pergaminho."
+    },
+    {
+      "original": [
+        12,
+        5
+      ],
+      "map1": "0x800b",
+      "flor": "0x600",
+      "flat": 11,
+      "resource": "TREASRE3.IMG",
+      "item": 6,
+      "map015": [
+        234,
+        18
+      ],
+      "nature": "Pilhas ITEM4/ITEM6; contrato de tesouro já adotado para estas famílias. Não recipiente incerto, decoração, chave ou pergaminho."
+    },
+    {
+      "original": [
+        11,
+        13
+      ],
+      "map1": "0x8009",
+      "flor": "0x600",
+      "flat": 9,
+      "resource": "TREASRE1.IMG",
+      "item": 4,
+      "map015": [
+        237,
+        42
+      ],
+      "nature": "Pilhas ITEM4/ITEM6; contrato de tesouro já adotado para estas famílias. Não recipiente incerto, decoração, chave ou pergaminho."
+    },
+    {
+      "original": [
+        16,
+        13
+      ],
+      "map1": "0x800b",
+      "flor": "0x600",
+      "flat": 11,
+      "resource": "TREASRE3.IMG",
+      "item": 6,
+      "map015": [
+        222,
+        42
+      ],
+      "nature": "Pilhas ITEM4/ITEM6; contrato de tesouro já adotado para estas famílias. Não recipiente incerto, decoração, chave ou pergaminho."
+    }
+  ],
+  "adaptation": "Tabela atual de tesouro, reserva 2–8 ouro e sprite comum existentes; não reprodução da economia do original. Nenhuma observação DOS nova.",
+  "itemSemantics": {
+    "url": "https://github.com/afritz1/OpenTESArena/blob/master/OpenTESArena/src/Entities/ArenaAnimUtils.cpp#L763-L766",
+    "function": "isTreasurePileContainerIndex",
+    "confirmedRange": [
+      2,
+      6
+    ],
+    "role": "Corroboração pontual dos tipos ITEM4/6, em complemento ao MIF/INF instalado e ao MapGeneration.cpp já arquivado. Implementação auxiliar, não prova de observação DOS."
+  }
+}

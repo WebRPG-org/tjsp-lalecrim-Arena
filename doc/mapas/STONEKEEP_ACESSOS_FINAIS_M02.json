@@ -399,24 +399,7 @@
       "roofOpacityOutside": 192
     }
   ],
-  "reachableTreasuresNotInstantiated": [
-    [
-      21,
-      4
-    ],
-    [
-      12,
-      5
-    ],
-    [
-      11,
-      13
-    ],
-    [
-      16,
-      13
-    ]
-  ],
+  "reachableTreasuresNotInstantiated": [],
   "preserved": [
     {
       "original": [
@@ -459,5 +442,63 @@
       "flor": 3328
     }
   ],
-  "limits": "Correção de circulação apenas. 18 eventos de tesouro e seis refúgios existentes preservados; quatro posições originais de tesouro passam a ter acesso, mas não recebem novos eventos nesta entrega. Refúgio (50,60), outras alturas/diagonais e volumes aquáticos incertos continuam pendentes."
+  "limits": "Correção de circulação apenas. 18 eventos de tesouro e seis refúgios existentes preservados; quatro posições originais de tesouro passam a ter acesso, mas não recebem novos eventos nesta entrega. Refúgio (50,60), outras alturas/diagonais e volumes aquáticos incertos continuam pendentes.",
+  "a3Treasures": {
+    "before": 18,
+    "after": 22,
+    "status": "Eventos integrados e verificação focal aprovada tecnicamente; avaliação manual e M02-BAL adiados",
+    "sources": [
+      {
+        "original": [
+          21,
+          4
+        ],
+        "map015": [
+          207,
+          15
+        ],
+        "eventId": 837,
+        "id": "MQ02.stonekeep.treasure.21.4"
+      },
+      {
+        "original": [
+          12,
+          5
+        ],
+        "map015": [
+          234,
+          18
+        ],
+        "eventId": 838,
+        "id": "MQ02.stonekeep.treasure.12.5"
+      },
+      {
+        "original": [
+          11,
+          13
+        ],
+        "map015": [
+          237,
+          42
+        ],
+        "eventId": 839,
+        "id": "MQ02.stonekeep.treasure.11.13"
+      },
+      {
+        "original": [
+          16,
+          13
+        ],
+        "map015": [
+          222,
+          42
+        ],
+        "eventId": 840,
+        "id": "MQ02.stonekeep.treasure.16.13"
+      }
+    ],
+    "evidence": "doc/evidencias/stonekeep-a3-tesouros/fontes.json",
+    "preserved": "IDs 0–836, terreno,180 contatos/70 portas,quest,pergaminho; refúgio50,60 e chave opcional permanecem pendentes",
+    "result": "doc/evidencias/stonekeep-a3-tesouros/resultado.json"
+  }
 }
