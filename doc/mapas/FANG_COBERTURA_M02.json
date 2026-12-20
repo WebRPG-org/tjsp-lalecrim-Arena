@@ -8272,10 +8272,114 @@
                 74
               ]
             ],
-            "reason": "Source dry floor is confirmed; remaining components are separated from the existing dry network by raised/solid records. Need height/connection proof before projecting access."
+            "reason": "34 dry source cells remain pending in two branches. North17: localized northDryBranchReview distinguishes open lava and raised frontiers; no bidirectional native traversal/condition confirmed. South17 not re-evaluated in this delivery. Neither branch declared solid, dispensable or complete."
           }
         },
-        "classificationCompleteForInventoriedRecords": true
+        "classificationCompleteForInventoriedRecords": true,
+        "northDryBranchReview": {
+          "base": "678a5fc2154240b0ceaaa147e98f90be2c8bd2b4",
+          "scope": {
+            "level": 2,
+            "mifBounds": [
+              74,
+              76,
+              57,
+              70
+            ],
+            "coordinateSystem": "MIF X,Y base zero; MV center x=3+3*(92-X), y=3+3*(Y-53)",
+            "dryCells": 17
+          },
+          "classification": "insufficient-evidence",
+          "evidence": "doc/evidencias/fang-ramo-seco-norte/fonte.json",
+          "frontier": {
+            "cardinalEdges": 36,
+            "openLavaEdges": 17,
+            "raisedEdges": 18,
+            "ordinarySolidEdges": 1,
+            "ordinarySolidNeighbor": [
+              74,
+              56
+            ]
+          },
+          "confirmedGeometry": [
+            "All17 source dry cells have MAP1=0 or flat and FLOR3; current centers are region1",
+            "One-cell open lava separation at73,58 connects source shores72,58 and74,58; no MAP1 wall on that cell",
+            "Grounded 0x1021 records at75,71/75,72/75,73 join the branch at75,70 to existing dry floor74,73; no demonstrated lower tunnel there",
+            "No MAP2 in level2; FANG2 ceiling175/boxScale448 and reread ACD1.07 height arrays support the bounded height interpretation"
+          ],
+          "interpretedRaisedHeights": {
+            "reference": "Cached OpenTESArena MapGeneration.cpp, not observed DOS collision behavior",
+            "topUnits": [
+              33,
+              45,
+              58
+            ],
+            "baseClearanceUnits": [
+              0,
+              12,
+              25
+            ],
+            "headReferenceUnits": 61
+          },
+          "candidates": {
+            "raisedDry": {
+              "chain": [
+                [
+                  74,
+                  73
+                ],
+                [
+                  75,
+                  73
+                ],
+                [
+                  75,
+                  72
+                ],
+                [
+                  75,
+                  71
+                ],
+                [
+                  75,
+                  70
+                ]
+              ],
+              "conditionUnknown": "Native stepping/jump/climb onto 33-unit top and safe return; topological contact is not a flat walkable connection",
+              "boundedProposal": "After native traversal/condition is confirmed, represent only these three upper platform cells with an explicit local ascent/descent plus17 branch floors, retaining side volumes. No blanket underpass, jump or climb system authorized or implemented."
+            },
+            "lava": {
+              "chain": [
+                [
+                  72,
+                  58
+                ],
+                [
+                  73,
+                  58
+                ],
+                [
+                  74,
+                  58
+                ]
+              ],
+              "conditionUnknown": "Native lava bank ascent and return; shortcut73,58 is outside the currently authored protected route",
+              "boundedProposal": "Would require a separate local lava lane/bank treatment and explicit scope for environmental access. Do not silently extend the island protection route."
+            }
+          },
+          "observation": {
+            "nativeGameplayObserved": false,
+            "checkpointIdentified": false,
+            "scope": "Read-only save metadata/explicit Fang-name checks and available-window inventory only; numeric slot labels1-10 do not identify a Fang2 checkpoint. No native save loaded, edited or created.",
+            "limits": "No explicit Fang reference in the fields inspected does not prove the saves lack Fang Lair. No full campaign or general save-format investigation undertaken."
+          },
+          "evidenceStillNeeded": [
+            "Bidirectional first-person traversal74,73 ->75,73 ->75,72 ->75,71 ->75,70, recording whether ascent is automatic, a jump, or a climb; or equivalent native movement/clearance proof",
+            "If using lava instead, verify return from73,58 to74,58 at the lower plane and agree the limited lane without changing current island protection"
+          ],
+          "decision": "Unresolved. No runtime/generator/rows/encounters/treasures/quest/environmental-protection changes. All17 north cells remain pending; southern branch not re-evaluated.",
+          "manualEvaluation": "postponed; no approval inferred"
+        }
       }
     }
   ],
