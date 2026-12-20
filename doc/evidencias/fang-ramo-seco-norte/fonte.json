@@ -1,0 +1,1274 @@
+{
+  "scope": "Only level 2 MIF X74-76/Y57-70 and immediate access candidates; southern branch not investigated",
+  "mifSha256": "582f039f79a5c428d94a838a8c8ffc0124b35c742dacd41d911d6400e16b02e7",
+  "layers": {
+    "MAP1": "563d8cd7730815776d54b511882036623adb4600d34971a8fac4e3caa4752f5b",
+    "FLOR": "fea2b2c8260469c946919d1c98b13b116803a7bb4d51be8eb1e5106ecbfb8a7f"
+  },
+  "map2Present": false,
+  "decoder": {
+    "file": "tmp/original-review/decode-map.py",
+    "sha256": "37dccd2febd15b48b507cf2577b545177e04c93d452eff3cd5311bb17c372103",
+    "tableSha256": "616e99e2fca9b928654bfcfd9b5fd5ab40ec2b415f97040a9cdef677106634c5",
+    "method": "Existing decoder reused; only cache root/import adapted, algorithm unchanged"
+  },
+  "heightSource": {
+    "exeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "arraysOffset": "0x48594",
+    "mirrorOffset": "0x48604",
+    "mirrorEqual": true,
+    "heightsInterior": [
+      0,
+      12,
+      25,
+      37,
+      50,
+      62,
+      75,
+      87
+    ],
+    "thicknessesInterior": [
+      6,
+      13,
+      19,
+      25,
+      31,
+      38,
+      44,
+      50,
+      56,
+      63,
+      69,
+      75,
+      81,
+      88,
+      94,
+      100
+    ],
+    "readerSha256": "ea75454d6ea73511aa44b416546df78ca4e8edffe9c3fd08da7cd3a20a18cb4b",
+    "formatReferenceSha256": "6ed666a503ddce27e49c8c4aedf18ca522a88ee61c5337141ee18e771259e378"
+  },
+  "inf": {
+    "name": "FANG2.INF",
+    "ceilingHeightField": 175,
+    "boxScaleField": 448,
+    "decodedCacheSha256": "d3e583df3e0c53875fc441e6dd650a74b295e466ac0a494e3e28b352dadf506d",
+    "limit": "Reuses existing decoded INF cache, not an independently observed DOS volume"
+  },
+  "branchCells": [
+    {
+      "mif": [
+        74,
+        57
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        57,
+        15
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        74,
+        58
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        57,
+        18
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        75,
+        58
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        54,
+        18
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        58
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        18
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        59
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        21
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        60
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        24
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        61
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        27
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        62
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        30
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        63
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        33
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        64
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        36
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        65
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        39
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        66
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        42
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        67
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        45
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        68
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        48
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        69
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        51
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        75,
+        70
+      ],
+      "map1": "0x0000",
+      "flor": "0x0300",
+      "mvCenter": [
+        54,
+        54
+      ],
+      "currentRegion": 1
+    },
+    {
+      "mif": [
+        76,
+        70
+      ],
+      "map1": "0x8001",
+      "flor": "0x0300",
+      "mvCenter": [
+        51,
+        54
+      ],
+      "currentRegion": 1
+    }
+  ],
+  "boundaryCounts": {
+    "open-lava": 17,
+    "raised": 18,
+    "solid-normal-wall": 1
+  },
+  "boundaryEdges": [
+    {
+      "inside": [
+        74,
+        57
+      ],
+      "outside": {
+        "mif": [
+          73,
+          57
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          60,
+          15
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        74,
+        57
+      ],
+      "outside": {
+        "mif": [
+          75,
+          57
+        ],
+        "map1": "0x1021",
+        "flor": "0x0300",
+        "mvCenter": [
+          54,
+          15
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 0,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 0,
+        "thicknessUnits": 33,
+        "topUnits": 33
+      }
+    },
+    {
+      "inside": [
+        74,
+        57
+      ],
+      "outside": {
+        "mif": [
+          74,
+          56
+        ],
+        "map1": "0x1717",
+        "flor": "0x0300",
+        "mvCenter": [
+          57,
+          12
+        ],
+        "currentRegion": 1
+      },
+      "kind": "solid-normal-wall"
+    },
+    {
+      "inside": [
+        74,
+        58
+      ],
+      "outside": {
+        "mif": [
+          73,
+          58
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          60,
+          18
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        74,
+        58
+      ],
+      "outside": {
+        "mif": [
+          74,
+          59
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          57,
+          21
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        75,
+        58
+      ],
+      "outside": {
+        "mif": [
+          75,
+          57
+        ],
+        "map1": "0x1021",
+        "flor": "0x0300",
+        "mvCenter": [
+          54,
+          15
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 0,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 0,
+        "thicknessUnits": 33,
+        "topUnits": 33
+      }
+    },
+    {
+      "inside": [
+        75,
+        58
+      ],
+      "outside": {
+        "mif": [
+          75,
+          59
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          21
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        58
+      ],
+      "outside": {
+        "mif": [
+          77,
+          58
+        ],
+        "map1": "0x1221",
+        "flor": "0x0400",
+        "mvCenter": [
+          48,
+          18
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        58
+      ],
+      "outside": {
+        "mif": [
+          76,
+          57
+        ],
+        "map1": "0x1121",
+        "flor": "0x0400",
+        "mvCenter": [
+          51,
+          15
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 1,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 12,
+        "thicknessUnits": 33,
+        "topUnits": 45
+      }
+    },
+    {
+      "inside": [
+        76,
+        59
+      ],
+      "outside": {
+        "mif": [
+          75,
+          59
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          21
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        59
+      ],
+      "outside": {
+        "mif": [
+          77,
+          59
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          21
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        60
+      ],
+      "outside": {
+        "mif": [
+          75,
+          60
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          24
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        60
+      ],
+      "outside": {
+        "mif": [
+          77,
+          60
+        ],
+        "map1": "0x1221",
+        "flor": "0x0400",
+        "mvCenter": [
+          48,
+          24
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        61
+      ],
+      "outside": {
+        "mif": [
+          75,
+          61
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          27
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        61
+      ],
+      "outside": {
+        "mif": [
+          77,
+          61
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          27
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        62
+      ],
+      "outside": {
+        "mif": [
+          75,
+          62
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          30
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        62
+      ],
+      "outside": {
+        "mif": [
+          77,
+          62
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          30
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        63
+      ],
+      "outside": {
+        "mif": [
+          75,
+          63
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          33
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        63
+      ],
+      "outside": {
+        "mif": [
+          77,
+          63
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          33
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        64
+      ],
+      "outside": {
+        "mif": [
+          75,
+          64
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          36
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        64
+      ],
+      "outside": {
+        "mif": [
+          77,
+          64
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          36
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        65
+      ],
+      "outside": {
+        "mif": [
+          75,
+          65
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          39
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        65
+      ],
+      "outside": {
+        "mif": [
+          77,
+          65
+        ],
+        "map1": "0x1221",
+        "flor": "0x0400",
+        "mvCenter": [
+          48,
+          39
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        66
+      ],
+      "outside": {
+        "mif": [
+          75,
+          66
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          42
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        66
+      ],
+      "outside": {
+        "mif": [
+          77,
+          66
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          42
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        67
+      ],
+      "outside": {
+        "mif": [
+          75,
+          67
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          45
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        67
+      ],
+      "outside": {
+        "mif": [
+          77,
+          67
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          45
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        68
+      ],
+      "outside": {
+        "mif": [
+          75,
+          68
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          48
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        68
+      ],
+      "outside": {
+        "mif": [
+          77,
+          68
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          48
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        69
+      ],
+      "outside": {
+        "mif": [
+          75,
+          69
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          51
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        76,
+        69
+      ],
+      "outside": {
+        "mif": [
+          77,
+          69
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          51
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        75,
+        70
+      ],
+      "outside": {
+        "mif": [
+          74,
+          70
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          57,
+          54
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        75,
+        70
+      ],
+      "outside": {
+        "mif": [
+          75,
+          69
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          54,
+          51
+        ],
+        "currentRegion": 1
+      },
+      "kind": "open-lava"
+    },
+    {
+      "inside": [
+        75,
+        70
+      ],
+      "outside": {
+        "mif": [
+          75,
+          71
+        ],
+        "map1": "0x1021",
+        "flor": "0x0300",
+        "mvCenter": [
+          54,
+          57
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 0,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 0,
+        "thicknessUnits": 33,
+        "topUnits": 33
+      }
+    },
+    {
+      "inside": [
+        76,
+        70
+      ],
+      "outside": {
+        "mif": [
+          77,
+          70
+        ],
+        "map1": "0x1221",
+        "flor": "0x0300",
+        "mvCenter": [
+          48,
+          54
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 2,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 25,
+        "thicknessUnits": 33,
+        "topUnits": 58
+      }
+    },
+    {
+      "inside": [
+        76,
+        70
+      ],
+      "outside": {
+        "mif": [
+          76,
+          71
+        ],
+        "map1": "0x1121",
+        "flor": "0x0400",
+        "mvCenter": [
+          51,
+          57
+        ],
+        "currentRegion": 1
+      },
+      "kind": "raised",
+      "interpretedHeight": {
+        "heightIndex": 1,
+        "thicknessIndex": 2,
+        "baseOffsetUnits": 12,
+        "thicknessUnits": 33,
+        "topUnits": 45
+      }
+    }
+  ],
+  "heightInterpretations": {
+    "0x1021": {
+      "heightIndex": 0,
+      "thicknessIndex": 2,
+      "baseOffsetUnits": 0,
+      "thicknessUnits": 33,
+      "topUnits": 33
+    },
+    "0x1121": {
+      "heightIndex": 1,
+      "thicknessIndex": 2,
+      "baseOffsetUnits": 12,
+      "thicknessUnits": 33,
+      "topUnits": 45
+    },
+    "0x1221": {
+      "heightIndex": 2,
+      "thicknessIndex": 2,
+      "baseOffsetUnits": 25,
+      "thicknessUnits": 33,
+      "topUnits": 58
+    }
+  },
+  "candidates": {
+    "dryRaised": [
+      {
+        "mif": [
+          74,
+          73
+        ],
+        "map1": "0x0000",
+        "flor": "0x0300",
+        "mvCenter": [
+          57,
+          63
+        ],
+        "currentRegion": 4
+      },
+      {
+        "mif": [
+          75,
+          73
+        ],
+        "map1": "0x1021",
+        "flor": "0x0400",
+        "mvCenter": [
+          54,
+          63
+        ],
+        "currentRegion": 1
+      },
+      {
+        "mif": [
+          75,
+          72
+        ],
+        "map1": "0x1021",
+        "flor": "0x0300",
+        "mvCenter": [
+          54,
+          60
+        ],
+        "currentRegion": 1
+      },
+      {
+        "mif": [
+          75,
+          71
+        ],
+        "map1": "0x1021",
+        "flor": "0x0300",
+        "mvCenter": [
+          54,
+          57
+        ],
+        "currentRegion": 1
+      },
+      {
+        "mif": [
+          75,
+          70
+        ],
+        "map1": "0x0000",
+        "flor": "0x0300",
+        "mvCenter": [
+          54,
+          54
+        ],
+        "currentRegion": 1
+      }
+    ],
+    "lavaShortcut": [
+      {
+        "mif": [
+          72,
+          58
+        ],
+        "map1": "0x0000",
+        "flor": "0x0300",
+        "mvCenter": [
+          63,
+          18
+        ],
+        "currentRegion": 4
+      },
+      {
+        "mif": [
+          73,
+          58
+        ],
+        "map1": "0x0000",
+        "flor": "0x0E00",
+        "mvCenter": [
+          60,
+          18
+        ],
+        "currentRegion": 1
+      },
+      {
+        "mif": [
+          74,
+          58
+        ],
+        "map1": "0x0000",
+        "flor": "0x0300",
+        "mvCenter": [
+          57,
+          18
+        ],
+        "currentRegion": 1
+      }
+    ]
+  },
+  "certainty": {
+    "confirmed": "17 dry records, 36 cardinal boundary edges, raw layers and height arrays; three grounded 0x1021 boxes between current dry floor and branch; west edge is lava, not a normal solid wall",
+    "interpreted": "OpenTESArena maps height indices and ceiling box scale to offsets/thicknesses; top33/45/58 and under-clearance0/12/25, versus its head-height reference61. No clear standing lower tunnel at grounded 0x1021",
+    "notConfirmed": "Original stepping/jump/climb onto the 33-unit platform and back, lava bank ascent and exact intended route; no original gameplay observed"
+  },
+  "decision": "Keep all 17 cells pending; no generator/runtime change or generalized passage/climbing rule"
+}

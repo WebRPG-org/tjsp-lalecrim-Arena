@@ -1,5 +1,24 @@
 # Fang Lair — cobertura funcional e histórico do M02
 
+## Ramo seco norte do nível 2 — diagnóstico localizado
+
+Base develop `678a5fc`, feature `feature/m02-fang-ramo-seco-norte`. **Sem alteração da geometria jogável:** o ramo MIF X74–76/Y57–70 mantém suas **17 células pendentes**; o total agregado continua 34 em dois ramos. O ramo sul não foi reavaliado. Fonte operacional: [matriz](mapas/FANG_COBERTURA_M02.json), `levels[1].geometryTriage.northDryBranchReview`; [releitura e 36 fronteiras](evidencias/fang-ramo-seco-norte/fonte.json). Não é nova auditoria integral nem conclusão da dungeon.
+
+**Geometria comprovada nos dados:** MAP1/FLOR do segundo nível foram relidos do 42068779.MIF instalado e coincidem com o cache anterior; MAP2 ausente. As 17 células são piso seco com MAP1 vazio (ou BRAZIER em (76,70)). Nas 36 arestas de fronteira: 17 dão para lava aberta, 18 para volumes elevados e uma para parede comum — MIF(74,56), MAP1 `0x1717`, preservada. Portanto, “separado por volumes sólidos” era uma descrição incompleta: a oeste há lava, sem parede MAP1 sobre as arestas examinadas. Isso não demonstra por si só entrada ou retorno. Coordenadas MIF em base zero; centro no Map017: `x=3+3*(92−X), y=3+3*(Y−53)`.
+
+| Candidato localizado | O que os dados sustentam | O que falta comprovar |
+| --- | --- | --- |
+| Piso(74,73) → (75,73) → (75,72) → (75,71) → ramo(75,70) | O primeiro centro já é região 4; os três registros intermediários são `0x1021`. A interpretação das tabelas e do BOXScale 448 dá base 0 / espessura 33 / topo 33 unidades. São plataformas apoiadas no chão, sem túnel inferior comprovado | Como o original vence e desce esse desnível: passo automático, salto ou escalada; ida e volta até o piso do ramo. Não converter o contato topológico em corredor plano |
+| Margem(72,58) → lava(73,58) → ramo(74,58) | Uma célula de lava FLOR 14 com MAP1 vazio separa as margens. O guia descreve natação em lava/proteção e Passwall para a ilha, **sem identificar este desvio** | Subida e retorno pela margem deste ramo. A célula (73,58) não pertence ao percurso protegido atual; não foi acrescentada silenciosamente nem se modificou a proteção da ilha |
+
+**Alturas e limites da interpretação:** ACD.EXE 1.07/hash registrado na evidência; arrays `0x48594` e cópia `0x48604` iguais. Com FANG2.INF `CEILING 175 448`, os tipos `0x1021/0x1121/0x1221` dão bases 0/12/25, espessura 33 e topos 33/45/58. A referência cacheada do OpenTESArena (reimplementação) usa altura da cabeça 61; nenhuma dessas bases demonstra passagem inferior em pé. Esses cálculos descrevem volumes, **não confirmam a rotina de colisão, subida ou salto do DOS**. O Player Guide, PDF 44/impresso 36, descreve salto dependente de força/velocidade; PDF 27/30 cita habilidade de escalar, sem resolver esta fronteira específica.
+
+**Observação original:** conferidos apenas metadados dos saves e disponibilidade de janela. Os dez slots têm rótulos numéricos, sem checkpoint de Fang2 identificado nos campos consultados; isso não prova que os arquivos não contenham tal posição. Não houve carregamento/alteração de save, execução da campanha DOS ou captura de travessia. A investigação não foi prolongada para decodificação geral de saves nem uma campanha inteira.
+
+**Proposta delimitada, não implementada:** priorizar comprovar a subida/descida da cadeia seca acima. Se funcionar no original, representar esses três volumes pela circulação **superior** com acesso local e piso das 17 células, mantendo faces laterais e a parede (74,56). Se depender de salto/escalada ausente, decidir a adaptação antes de criar mecânica. O desvio pela lava fica como alternativa a delimitar; o traçado, os recursos e a proteção já vigentes da ilha permanecem intactos. Não há prova para declarar o ramo dispensável.
+
+**Verificação desta entrega:** [preservação e escopo](evidencias/fang-ramo-seco-norte/preservacao.json). Duas releituras localizadas reproduzíveis; runtime, rows, eventos, IDs e estados sem alteração. Não se repetiram rebuilds dos mapas, browser/campanha, persistência ou combate porque não houve correção funcional. Testes manuais e M02-BAL seguem pendentes; sem Pages, tag/release ou conclusão de Fang Lair/M02.
+
 ## Triagem geométrica vigente
 
 Fonte operacional única: [matriz](mapas/FANG_COBERTURA_M02.json), campos `levels[].geometryTriage` e `levels[0].passages.geometryCompletion`. Base `origin/develop 360dfb7`, feature `feature/m02-fang-geometria-restante`. Os testes manuais continuam adiados. **95encontros/19tesouros não certificam a geometria integral.** Nenhum teste ou auxiliar em recuperação pelo Claude foi alterado ou integrado.
