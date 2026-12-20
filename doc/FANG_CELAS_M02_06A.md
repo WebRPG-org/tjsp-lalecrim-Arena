@@ -1,5 +1,26 @@
 # Fang Lair — cobertura funcional e histórico do M02
 
+## Ramo seco sul do nível 2 — diagnóstico localizado
+
+Base develop `1e96206`, feature `feature/m02-fang-ramo-seco-sul`. **Acesso ainda não comprovado; nenhuma alteração funcional.** São **17 células** em MIF X74–76/Y79–92, todas ainda bloqueadas na projeção; o agregado permanece 34. A análise foi restrita ao sul e às aproximações necessárias. O diagnóstico norte integrado foi preservado, sem repetir sua pesquisa ou transportar sua conclusão. Fonte operacional: [matriz](mapas/FANG_COBERTURA_M02.json), `levels[1].geometryTriage.southDryBranchReview`; [células e fronteiras verificadas](evidencias/fang-ramo-seco-sul/fonte.json). As referências anteriores ao sul ainda não analisado descrevem o escopo daquelas entregas.
+
+**Fontes e graus de certeza:** MAP1/FLOR do segundo nível foram relidos do 42068779.MIF instalado e conferidos com o cache existente; MAP2 ausente. Piso FLOR 3/4 e MAP1 vazio, exceto BRAZIER em (76,79), confirmam os 17 registros secos, **não uma rota**. A releitura foi limitada às células/fronteiras do recorte; não é triagem geral. Tabelas de alturas já verificadas do ACD.EXE 1.07 foram reutilizadas sob o mesmo hash, sem nova pesquisa no executável. FANG2.INF decodificado e o leitor de formato do OpenTESArena permanecem fontes de interpretação: `CEILING 175/BOXScale 448` implica bases 0/12/25, espessura 33 e topos 33/45/58 para os tipos encontrados. A reimplementação não comprova a colisão/travessia do DOS. Player Guide e as notas locais sobre natação em lava continuam referências gerais; não identificam esta entrada ou sua volta.
+
+**Fronteiras:** 36 arestas cardinais, nenhuma dando diretamente para piso seco aberto, sendo 17 com lava aberta, 18 com volumes elevados e uma com parede comum — **MIF(74,93), MAP1 `0x1818`**, preservada. Centros do Map017: `x=3+3*(92−X), y=3+3*(Y−53)`.
+
+| Aproximação do sul | Geometria e adaptação existente | Evidência específica faltante |
+| --- | --- | --- |
+| (74,76) → (75,76) → (75,77) → (75,78) → ramo(75,79) | (74,76) e **(75,76) já são região 4**; o segundo está marcado `+`. Os três registros 75,76–78 são `0x1021`, com topo 33 pela interpretação de formato; só os dois últimos permanecem bloqueados. `+` produz piso de corte no gerador, sem representar uma transição real de altura | Continuidade sobre 75,77/78 e **descida para 75,79 com subida de retorno**. O patamar já projetado não demonstra passo automático, salto ou escalada na borda nem autoriza abrir todos os volumes iguais |
+| (73,79) → lava(74,79) → ramo(75,79) | A primeira margem já é piso acessível; 74,79 é FLOR 14/MAP1 vazio. Não há parede superior nesse voxel | Saída e retorno pela margem do ramo. Esta célula não pertence ao caminho protegido atual; não foi aberta nem se ampliou a proteção da ilha por associação |
+
+**Comparação com as regras vigentes:** passagens inferiores secas/lava são trajetos delimitados com planos e cobertura definidos. Os `0x1021` em questão têm base 0 na interpretação, não um túnel inferior com folga demonstrada. A presença do patamar já adaptado 75,76 é uma diferença local importante; continua faltando comprovar a borda e o retorno, em vez de estender automaticamente essa convenção de piso.
+
+**Proposta localizada, não implementada:** após comprovar a travessia original, aproveitar 75,76, representar somente as duas células superiores seguintes, a borda de descida/subida e o piso das 17 células, preservando paredes laterais, cobertura aplicável e 74,93. Se exigir salto/escalada ausente, apresentar a adaptação correspondente antes de criar sistema. A alternativa pela lava exigiria delimitação própria; o traçado e a proteção já vigentes da ilha ficam intactos. Nenhuma prova permite declarar o ramo dispensável.
+
+**Observação original:** não há checkpoint identificado/documentado para esta aproximação. O índice de nomes dos saves permanece igual ao da cópia de consulta anterior; rótulos numéricos não identificam posição ou nível. Isso não prova que os saves não contenham Fang Lair. Não foi carregado ou alterado save pessoal/original, nem iniciada campanha extensa para chegar ao trecho. Nenhuma travessia DOS é alegada.
+
+**Verificação:** [preservação e consistência](evidencias/fang-ramo-seco-sul/preservacao.json). Runtime, planta, estados, enigmas, encontros, fontes e proteção sem alteração. Não se executaram rebuilds, browser/campanha ou persistência sem mudança funcional. Testes manuais e M02-BAL continuam pendentes; sem Pages, tag/release ou fechamento do M02.
+
 ## Ramo seco norte do nível 2 — diagnóstico localizado
 
 Base develop `678a5fc`, feature `feature/m02-fang-ramo-seco-norte`. **Sem alteração da geometria jogável:** o ramo MIF X74–76/Y57–70 mantém suas **17 células pendentes**; o total agregado continua 34 em dois ramos. O ramo sul não foi reavaliado. Fonte operacional: [matriz](mapas/FANG_COBERTURA_M02.json), `levels[1].geometryTriage.northDryBranchReview`; [releitura e 36 fronteiras](evidencias/fang-ramo-seco-norte/fonte.json). Não é nova auditoria integral nem conclusão da dungeon.
