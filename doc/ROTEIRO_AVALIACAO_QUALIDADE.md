@@ -14,6 +14,18 @@
 | **Testes manuais pendentes** | todos os recortes integrados, exceto a comparação de equipamentos: percurso público curto e roteiro de favoritos e adagas abaixo. As verificações técnicas destes recortes usaram perfis isolados e, quando registrado, toque emulado; não equivalem a teste físico dessas melhorias | seções "Percurso público curto" e "Roteiro público" |
 | **Decisões do responsável** | avaliação visual de cada proposta separada; manter ou renomear "Estocada pesada — adaga" (alternativa registrada: "Punhalada"); se a proposta de reorganização do menu avança; arco de pedra da porta inicial, que exigiria alterar o mapa; extensão de REF09 a outras identidades; estudos de surpresa e respawn no descanso (REF12); seleção da próxima janela de QUALIDADE-01 | documentos de cada item; [QUALIDADE_01.md](QUALIDADE_01.md) |
 
+## Piloto opcional de Hammerfell — integração técnica, fora da campanha
+
+Autorizado somente para debug: `feature/opcional-hammerfell-dungeon-39`, remoto confirmado em `e80cc95a3a38c106b913a0a58e5f47a82be75630` (base autoral `60005bb`), incorporado na branch própria `feature/integracao-hammerfell-dungeon39` sobre develop `1c13726`. Promoção via feature → develop → branch de estabilização → main → sincronização de develop; não incorpora outras propostas.
+
+**Acesso:** título → Testes / Debug → Campanha e mapas → **Hammerfell · dungeon 39 opcional (RAM)**. Esc → Dungeon 39: pontos e RAM para inspecionar, guardar/carregar ou sair ao título. Slots normais bloqueados; saída/reinício descartam a sessão. Nenhuma entrada com debug desabilitado; nenhum vínculo com campanha/mapa mundial. Não é requisito de fechamento do M02.
+
+**Alcance:** Map026 (196×100), composição técnica 64×32 em escala 3×3, 14 portas, oito inimigos da amostra (ratos/goblins), sem tesouro, descanso ou respawn novo. “Dungeon 39” não é nome original. Dados, semente e composição usam fontes instaladas e interpretação do OpenTESArena; não foram observados no DOS. [Documento operacional](HAMMERFELL_DUNGEON39_PILOTO.md#revisão-técnica-da-integração).
+
+**Verificações focais:** reconstruções, preservação do runtime anterior e dos registros compartilhados, conectividade/portas, água/objetos, contato/vitória/retorno, RAM e recibos, save normal bloqueado, descarte, retomada de campanha em contexto descartável e perfil sem debug. A campanha usada é fixture controlada atual, não save histórico/pessoal. [Resultado](evidencias/hammerfell-dungeon39-integracao/resultado.json) e [auditoria](evidencias/hammerfell-dungeon39-integracao/auditoria.json); tentativa inicial interrompida por sincronização da automação registrada separadamente. Nenhuma mudança de regras/tabelas da campanha nem dos 200 ms/raio 4.
+
+**Pendências preservadas:** humanos sem assets, coluna/raízes/piso, escada provisória, possíveis passagens sob paredes sobre água; fidelidade, visual, navegação e balanceamento não aprovados. Testes manuais seguem adiados. Sem nova publicação Pages, tag/release, encerramento de M02 ou aceitação visual presumida.
+
 ## REF05 — dados originais e seis espécies: integração vigente
 
 Base própria `origin/develop 60005bb50e265cf75553690e599da500e2b4b25c`, branch `feature/m02-ref05-evidencias-originais`. As quatro referências remotas foram conferidas e os diffs/anexos revisados antes dos merges; pesquisas anteriores preservadas.

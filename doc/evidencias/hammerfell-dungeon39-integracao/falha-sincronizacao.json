@@ -1,0 +1,10 @@
+{
+  "base": "1c13726a593377f4f1487afcdbf1e0233234e304",
+  "result": "Interrompida antes da segunda entrada pelo hub",
+  "location": "test-hammerfell-dungeon39.cjs:156",
+  "error": "ready() timeout após pressionar Enter enquanto focusEntries() ainda aguardava entrada neutra",
+  "diagnosis": "Scene_ArenaDebugHub.arm desativa a lista até liberar as teclas; a segunda entrada sintética omitia a espera já proporcionada pela captura na primeira entrada. Sincronização da automação corrigida aguardando lista ativa e !_awaitNeutral; nenhum código de jogo alterado.",
+  "prefixCompleted": "reconstruções, conferências estáticas, campanha antes/depois, entrada, bloqueio de saves, 14 portas pelos dois lados, conectividade, RAM, contatos e vitórias, saída e retomada de campanha",
+  "notCompleted": "reinício/F5 e perfil com debug desabilitado",
+  "manualApproval": false
+}
