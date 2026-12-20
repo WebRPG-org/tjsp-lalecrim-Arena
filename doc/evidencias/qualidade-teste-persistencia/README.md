@@ -25,3 +25,9 @@ Seis execuções consecutivas da versão final passaram, com as mesmas 27 verifi
 **Limite:** comprova o conteúdo de um save do build 5d10e90. O jogo não importa sozinho chaves web anteriores ao namespace, conforme a documentação do plugin. Editor, NW.js e aparelho físico não foram testados.
 
 Reprodução: servir esta árvore em porta livre e executar, dentro do repositório, `ARENA_URL=http://127.0.0.1:<porta>/ node tools/test-persistence.cjs` (Playwright, Chrome e histórico Git com 5d10e90).
+
+## Verificação na integração
+
+Entrega incorporada em `feature/m02-integracao-quatro-testes`, baseada em develop `10ff9bb`, incluindo a geometria recente de Fang Lair. Este relatório e o resultado do autor permanecem como evidência histórica. Uma execução adicional sobre o resultado combinado passou, com servidor próprio e perfil descartável; resultado separado em [integração](../integracao-quatro-testes/persistencia.json). Diagnóstico, asserções e limitações foram revisados, sem alterar runtime ou propostas visuais. [Registro operacional e limites](../../ROTEIRO_AVALIACAO_QUALIDADE.md#manutenção-integrada-dos-quatro-testes--estado-posterior-à-geometria-de-fang-lair).
+
+O save anterior é gerado durante o teste pelo código histórico completo, não um arquivo arquivado de partida antiga. A cópia sem edição para a chave atual é preparação controlada de compatibilidade do conteúdo, sem migração automática prometida. Fixtures com campos removidos permanecem identificadas como sintéticas.

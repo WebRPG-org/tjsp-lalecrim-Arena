@@ -73,10 +73,11 @@ async function press(page, key) {
             SceneManager._scene._commandWindow && SceneManager._scene._commandWindow.isOpenAndActive());
         // MV_WebStorageNamespace deliberately imports no older keys. Copy the original
         // bytes to the current slot, unedited: this covers the save format, not key migration.
-        await page.evaluate(h => {
+        assert.equal(await page.evaluate(h => {
             localStorage.setItem(StorageManager.webStorageKey(3), h.file);
             localStorage.setItem(StorageManager.webStorageKey(0), h.global);
-        }, legacyBytes);
+            return localStorage.getItem(StorageManager.webStorageKey(3)) === h.file && localStorage.getItem(StorageManager.webStorageKey(0)) === h.global;
+        }, legacyBytes), true, 'historical-build bytes copied unedited');
         // This is the laboratory regression; newGame is covered by test-character-creation.
         // Technical accesses moved from the title list to Arena_DebugHub.
         await page.evaluate(() => SceneManager._scene._commandWindow.selectSymbol('arenaDebugHub'));
@@ -204,7 +205,8 @@ async function press(page, key) {
         assert.deepEqual(errors, []);
         const result = { browser: await browser.version(), engine: 'MV 1.6.1', checks,
             errors, isolation: 'Disposable Chrome context; native save slots 1/2/3 only inside it.',
-            legacyFixture: 'Slot 3: historical save produced by the complete 5d10e90 build, bytes copied unedited to the namespaced key. Slot 2: synthetic absent/partial fields removed from a current save. No personal save used.',
+            legacyFixture: 'Slot 3: save generated during this test by the complete historical 5d10e90 build, not an archived file, bytes copied unedited to the namespaced key. Slot 2: synthetic absent/partial fields removed from a current save. No personal save used.',
+            historicalSave: { commit: execFileSync('git', ['rev-parse', BEFORE_PERSISTENCE], { encoding: 'utf8' }).trim(), generatedDuringRun: true, archivedFixture: false, fileSha256: require('crypto').createHash('sha256').update(legacyBytes.file).digest('hex'), globalSha256: require('crypto').createHash('sha256').update(legacyBytes.global).digest('hex'), copiedBytesVerified: true, scope: 'Content compatibility only; key copy is test preparation, not automatic runtime migration' },
             editor: 'Not tested this round; canonical file structure checked separately.', galaxyA56: 'Not tested' };
         const out = process.env.ARENA_EVIDENCE_DIR || 'tmp';
         fs.mkdirSync(out, { recursive: true });

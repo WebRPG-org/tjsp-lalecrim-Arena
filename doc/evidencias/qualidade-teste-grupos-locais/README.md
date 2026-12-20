@@ -22,3 +22,7 @@ Contrato conferido: janela de 200 ms (12 quadros), raio de 4 tiles por caminho t
 **Limite:** as posições são controladas em RAM. Este teste não demonstra a aproximação natural na campanha, registrada à parte, nem aprova balanceamento.
 
 Reprodução: `node tools/test-local-groups.cjs` (Playwright e Chrome; cerca de 100 s).
+
+## Verificação na integração
+
+Entrega incorporada em `feature/m02-integracao-quatro-testes`, baseada em develop `10ff9bb`, incluindo a geometria recente de Fang Lair. Este relatório e o resultado do autor permanecem como evidência histórica. Uma execução adicional sobre o resultado combinado passou, com servidor próprio e perfil descartável; resultado separado em [integração](../integracao-quatro-testes/grupos-locais.json). Diagnóstico, asserções e limitações foram revisados, sem alterar runtime ou propostas visuais. [Registro operacional e limites](../../ROTEIRO_AVALIACAO_QUALIDADE.md#manutenção-integrada-dos-quatro-testes--estado-posterior-à-geometria-de-fang-lair).

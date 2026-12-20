@@ -1,0 +1,45 @@
+{
+  "url": "http://127.0.0.1:50511/",
+  "root": "C:\\Users\\hplea\\.codex\\worktrees\\m02-quatro-testes\\Arena",
+  "tree": "2798bab0f086e0d78fa2b9353269faa6a7a594a2",
+  "node": "v24.24.0",
+  "results": [
+    {
+      "name": "inventario",
+      "file": "test-inventory.cjs",
+      "exit": 0,
+      "durationMs": 31951,
+      "evidenceDirectory": "tmp/quatro-testes/resultados/inventario",
+      "summary": "PASS 18 inventory/equipment scenarios, native items/save/battle and actual mouse dragging",
+      "error": ""
+    },
+    {
+      "name": "habilidades",
+      "file": "test-abilities.cjs",
+      "exit": 0,
+      "durationMs": 11986,
+      "evidenceDirectory": "tmp/quatro-testes/resultados/habilidades",
+      "summary": "PASS 629 checks;192 native racial/equipment/level actions;books rollback/native menu/save-load;execution guards;no browser errors.",
+      "error": ""
+    },
+    {
+      "name": "persistencia",
+      "file": "test-persistence.cjs",
+      "exit": 0,
+      "durationMs": 7791,
+      "evidenceDirectory": "tmp/quatro-testes/resultados/persistencia",
+      "summary": "ve. No personal save used.\",\n  \"historicalSave\": {\n    \"commit\": \"5d10e9030508bf3aa003addabb6afd449f9de85e\",\n    \"generatedDuringRun\": true,\n    \"archivedFixture\": false,\n    \"fileSha256\": \"2d5434ee9ebae67c5a791ea19428970f94b6bfcf11a66482ed45274db6e0a2e1\",\n    \"globalSha256\": \"2aa6d7f3f8de78fdfee5424af350b4063849cfd5fe9b04da8dde850d3e81a063\",\n    \"copiedBytesVerified\": true,\n    \"scope\": \"Content compatibility only; key copy is test preparation, not automatic runtime migration\"\n  },\n  \"editor\": \"Not tested this round; canonical file structure checked separately.\",\n  \"galaxyA56\": \"Not tested\"\n}",
+      "error": ""
+    },
+    {
+      "name": "grupos-locais",
+      "file": "test-local-groups.cjs",
+      "exit": 0,
+      "durationMs": 97804,
+      "evidenceDirectory": "tmp/quatro-testes/resultados/grupos-locais",
+      "summary": "PASS local radius3\nPASS local radius4\nPASS local single\nPASS local two\nPASS local three\nPASS local chain\nPASS local idle\nPASS local blocked\nPASS local prune\nPASS local leave\nPASS local contact\nPASS local exclusive\nPASS native door false\nPASS native door true\nPASS local groups and horizontal layout",
+      "error": ""
+    }
+  ],
+  "limits": "One run of each requested test, sequential. Own private server; disposable browser contexts; no personal saves; no full suite/campaign or owner approval."
+}

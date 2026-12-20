@@ -18,3 +18,7 @@ Base: origin/develop 360dfb79. Branch: `feature/qualidade-teste-inventario`. Som
 Sete execuções consecutivas da versão final passaram, com 18 verificações cada ([resultado](resultado.json)). Nenhum caso foi removido ou afrouxado.
 
 Reprodução: servir esta árvore em porta livre e executar `ARENA_URL=http://127.0.0.1:<porta>/ node tools/test-inventory.cjs` (Playwright e Chrome, contexto descartável). Não equivale a aprovação manual ou visual; `test-inventory-touch.cjs` e `validate-inventory.cjs` não foram tratados aqui.
+
+## Verificação na integração
+
+Entrega incorporada em `feature/m02-integracao-quatro-testes`, baseada em develop `10ff9bb`, incluindo a geometria recente de Fang Lair. Este relatório e o resultado do autor permanecem como evidência histórica. Uma execução adicional sobre o resultado combinado passou, com servidor próprio e perfil descartável; resultado separado em [integração](../integracao-quatro-testes/inventario.json). Diagnóstico, asserções e limitações foram revisados, sem alterar runtime ou propostas visuais. [Registro operacional e limites](../../ROTEIRO_AVALIACAO_QUALIDADE.md#manutenção-integrada-dos-quatro-testes--estado-posterior-à-geometria-de-fang-lair).

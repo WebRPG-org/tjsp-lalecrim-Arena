@@ -1,0 +1,367 @@
+{
+  "base": "10ff9bb95d71ffcff3abaa16a086eb15c6ef6ced",
+  "integrationTree": "2798bab0f086e0d78fa2b9353269faa6a7a594a2",
+  "runtimeFiles": 514,
+  "runtimeChanged": [],
+  "scopedDiff": [
+    "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+    "doc/VALIDADORES_QUALIDADE.md",
+    "doc/evidencias/qualidade-teste-grupos-locais/README.md",
+    "doc/evidencias/qualidade-teste-grupos-locais/resultado.json",
+    "doc/evidencias/qualidade-teste-habilidades/README.md",
+    "doc/evidencias/qualidade-teste-habilidades/resultado.json",
+    "doc/evidencias/qualidade-teste-inventario/README.md",
+    "doc/evidencias/qualidade-teste-inventario/resultado.json",
+    "doc/evidencias/qualidade-teste-persistencia/README.md",
+    "doc/evidencias/qualidade-teste-persistencia/resultado.json",
+    "tools/test-abilities.cjs",
+    "tools/test-inventory.cjs",
+    "tools/test-local-groups.cjs",
+    "tools/test-persistence.cjs"
+  ],
+  "comparison": [
+    {
+      "test": "inventario",
+      "checks": 18,
+      "checksUnchangedFromAuthor": true,
+      "errors": []
+    },
+    {
+      "test": "habilidades",
+      "checks": 629,
+      "matrix": 192,
+      "checksUnchangedFromAuthor": true,
+      "errors": []
+    },
+    {
+      "test": "persistencia",
+      "checks": 27,
+      "checksUnchangedFromAuthor": true,
+      "errors": []
+    },
+    {
+      "test": "grupos-locais",
+      "cases": 16,
+      "checksUnchangedFromAuthor": true,
+      "errors": []
+    }
+  ],
+  "worktrees": [
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/consulta-habilidades/Arena",
+      "head": "4b6194fa68303bdf4c0fdda02849379a655792a5",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-fang-geometria/Arena",
+      "head": "159c9e2853b93398cb20cb02f40fd258465f0a4a",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-favoritos-adagas/Arena",
+      "head": "a2bf25259517d5a80e7d2d1939e38f4eecbf8931",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-favoritos-pages/Arena",
+      "head": "d976d655c233321d654b989bdb1aec4c8459406c",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-quality-pages/Arena",
+      "head": "205e472cae9f146af6514963b0601e26d232774b",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-validadores-pesquisa/Arena",
+      "head": "9bf262f2d410200f5e8f562cd8b3daf590fc74e6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-analise-menu/Arena",
+      "head": "e25e9a51cb69e57da6bacba558a35d82ccbd521c",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-aranha-geracoes/Arena",
+      "head": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-arma-maos/Arena",
+      "head": "98b6588dbcba7ca71b873ece249759fa6c2a2ea6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-avisos-quests/Arena",
+      "head": "be5cd5f52730eb154e8636b6fd609b92a4e44853",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-blocos-narrativos/Arena",
+      "head": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-composicao-narrativa/Arena",
+      "head": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-contraste-pisos-stonekeep/Arena",
+      "head": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-destaque-loot/Arena",
+      "head": "ebcca51b75c3b13decfbc29eb3691006893755e4",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-equipamentos/Arena",
+      "head": "992749c1fdd0fc4f9cc2395075caa59b647c7c0b",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-estado-operacional/Arena",
+      "head": "7227130be135b9d709f86b70322e6e4eea72d6ee",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-estocada-adaga/Arena",
+      "head": "bf4d794f4ca0a260159529067c046c7603e59a63",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-favoritos-atalhos/Arena",
+      "head": "d70072285114e1ab64b5852f6090b0242a55c70f",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-fundo-batalha-imperial/Arena",
+      "head": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-janela-desktop/Arena",
+      "head": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-paleta-menus/Arena",
+      "head": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-pesquisa-fang-lair/Arena",
+      "head": "791cf4ea1abc5e99fa91e735c13662d1ee253ca7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-porta-inicial-shift-gate/Arena",
+      "head": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-porta-lateral/Arena",
+      "head": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-prototipo-menu/Arena",
+      "head": "529350a274c5dedddb8ada58397c13951e985475",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-retratos-raciais/Arena",
+      "head": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-revisao-loot/Arena",
+      "head": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-tela-atributos/Arena",
+      "head": "ff3fece121ab4b85a2b91ec95aacf8da9e68dafd",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-grupos-locais/Arena",
+      "head": "a515162338ebf9182d4582873243749815090af7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-habilidades/Arena",
+      "head": "5066931076b760feebe203cc6415ea7cf45b4be3",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-inventario/Arena",
+      "head": "1bd0393c0c7e38f394bc4dbb6d19b71b096c7ef9",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-persistencia/Arena",
+      "head": "61464191d43ec6b0120466f39bc9faeb12285499",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-titulo-modernizacao/Arena",
+      "head": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-transicao-descanso/Arena",
+      "head": "2dd57bd4dc27c81628a3d0f1e81bf896554e9d93",
+      "modifiedFiles": 40,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-validadores/Arena",
+      "head": "d6e017209f111cdccef77e47b7c1f153eb38c1b4",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/roteiro-avaliacao-qualidade/Arena",
+      "head": "404818bd19bb6f26b210cf4c79cd4d0dc2c28d16",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rc1-infra",
+      "head": "62f91bc8e0ae01006bb5378a11d883c3c54547ef",
+      "modifiedFiles": 0,
+      "preserved": true
+    }
+  ],
+  "excluded": [
+    {
+      "ref": "origin/feature/qualidade-fundo-batalha-imperial",
+      "sha": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-contraste-pisos-stonekeep",
+      "sha": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-retratos-raciais",
+      "sha": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-porta-lateral",
+      "sha": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-porta-inicial-shift-gate",
+      "sha": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "sha": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-composicao-narrativa",
+      "sha": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-paleta-menus",
+      "sha": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-prototipo-menu",
+      "sha": "529350a274c5dedddb8ada58397c13951e985475",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-titulo-modernizacao",
+      "sha": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-blocos-narrativos",
+      "sha": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-revisao-loot",
+      "sha": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-janela-desktop",
+      "sha": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "ancestor": false
+    }
+  ],
+  "server": "Private 127.0.0.1 ephemeral port; static no-store; closed after the four sequential tests",
+  "personalSavesUsed": false,
+  "fullSuiteExecuted": false,
+  "normalCampaignPlaythroughExecuted": false,
+  "ownerManualTests": "Deferred, no inferred approval",
+  "pagesPublished": false,
+  "testedToolSha256": {
+    "tools/test-inventory.cjs": "9a04f64973dc774b69e0c21cb477ee0edd2cd7e29845c76def40daf0fff464db",
+    "tools/test-abilities.cjs": "7f49d4f0b54964cdb7aa75607689157c29486e1c897af40e3aa5ae523e78444f",
+    "tools/test-persistence.cjs": "45dddcbe493a0840148c73c3c1feab3bc380e3d57a7ba133fdc260499b09cfeb",
+    "tools/test-local-groups.cjs": "3642d678772c89a457cf7dfe7405728ad5b80249a7f015da764050dbbf70253d"
+  },
+  "sourceReferences": {
+    "inventory": "1bd0393c0c7e38f394bc4dbb6d19b71b096c7ef9",
+    "abilities": "5066931076b760feebe203cc6415ea7cf45b4be3",
+    "persistence": "61464191d43ec6b0120466f39bc9faeb12285499",
+    "groups": "a515162338ebf9182d4582873243749815090af7"
+  },
+  "testedSourceNote": "HEAD 2798bab plus the two reviewed test-only provenance/byte-copy checks; hashes identify exact executed tools. Subsequent changes are documentation/evidence only.",
+  "newEvidence": [
+    "auditoria.json",
+    "execucao.json",
+    "grupos-locais.json",
+    "habilidades.json",
+    "inventario.json",
+    "persistencia.json"
+  ]
+}

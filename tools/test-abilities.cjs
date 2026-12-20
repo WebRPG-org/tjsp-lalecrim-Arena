@@ -8,7 +8,7 @@ const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
   function monitor(p){p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()>=400)errors.push(r.url());});p.on('requestfailed',r=>errors.push(r.url()));}
   const url=process.env.ARENA_URL||'http://127.0.0.1:8766/';
   const old=await ctx.newPage();monitor(old);
-  // Save histórico real: toda a página anterior (motor, plugins, dados e imagens) vem do commit M01-08, sem misturar o build atual.
+  // Save gerado durante este teste pelo código histórico completo (não arquivo arquivado): toda a página anterior (motor, plugins, dados e imagens) vem do commit M01-08, sem misturar o build atual.
   const M01_08='2561830',types={html:'text/html',js:'application/javascript',json:'application/json',css:'text/css',png:'image/png',ttf:'font/ttf'};
   await old.route(u=>u.origin===new URL(url).origin,r=>{const file=decodeURIComponent(new URL(r.request().url()).pathname.slice(1))||'index.html';let body;try{body=execFileSync('git',['show',M01_08+':'+file],{maxBuffer:1<<28,stdio:['ignore','pipe','ignore']});}catch{return r.fulfill({status:404,body:''});}return r.fulfill({contentType:types[file.split('.').pop()]||'application/octet-stream',body});});
   await old.goto(url);await old.waitForFunction(()=>window.SceneManager&&SceneManager._scene instanceof Scene_Title&&SceneManager._scene._commandWindow.isOpenAndActive());
@@ -16,7 +16,7 @@ const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
   const page=await ctx.newPage();monitor(page);await page.goto(url);
   await page.waitForFunction(()=>window.ArenaAbilities&&SceneManager._scene instanceof Scene_Title&&SceneManager._scene._commandWindow.isOpenAndActive());
   // MV_WebStorageNamespace isola as chaves sem migração automática; copia os bytes originais para o slot atual, sem editar o conteúdo.
-  await page.evaluate(h=>{localStorage.setItem(StorageManager.webStorageKey(19),h.file);localStorage.setItem(StorageManager.webStorageKey(0),h.global);},historic);
+  assert.equal(await page.evaluate(h=>{localStorage.setItem(StorageManager.webStorageKey(19),h.file);localStorage.setItem(StorageManager.webStorageKey(0),h.global);return localStorage.getItem(StorageManager.webStorageKey(19))===h.file&&localStorage.getItem(StorageManager.webStorageKey(0))===h.global;},historic),true,'historical-build bytes copied unedited');
   const result=await page.evaluate(()=>{
    const checks=[],matrix=[];function eq(a,b,label){if(JSON.stringify(a)!==JSON.stringify(b))throw Error(label+': '+JSON.stringify(a)+' != '+JSON.stringify(b));checks.push(label);}
    eq(DataManager.loadGame(19),true,'actual M01-08 save accepted by current loader');eq([$gameActors.actor(1).isLearnedSkill(9),$gameParty.numItems($dataItems[5]),ArenaResources.snapshot().vigor.current],[true,2,31],'actual M01-08 save without new state');
@@ -102,7 +102,7 @@ const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
   await page.evaluate(()=>ArenaAbilityLab.equip(1));await key('Enter');
   assert.equal(await page.evaluate(()=>ArenaResources.snapshot().vigor.current),95);
   assert.match(await page.evaluate(()=>SceneManager._scene._message),/Arma, magia ou recurso indisponível/);
-  assert.deepEqual(errors,[]);fs.writeFileSync(out+'/resultado.json',JSON.stringify({browser:await browser.version(),composition:'M01-09/R01',checks:result.checks,matrix:result.matrix,ui:['native book menu','duplicate notice/no consumption','map6 event','selection/cancel','native action confirmation'],errors},null,2)+'\n');
+  assert.deepEqual(errors,[]);fs.writeFileSync(out+'/resultado.json',JSON.stringify({browser:await browser.version(),composition:'Integrated runtime; original M01-09/R01 functional contract',historicalSave:{commit:execFileSync('git',['rev-parse',M01_08],{encoding:'utf8'}).trim(),generatedDuringRun:true,archivedFixture:false,fileSha256:require('crypto').createHash('sha256').update(historic.file).digest('hex'),globalSha256:require('crypto').createHash('sha256').update(historic.global).digest('hex'),copiedBytesVerified:true,scope:'Content compatibility only; namespace-key copy is test preparation, not automatic runtime migration'},checks:result.checks,matrix:result.matrix,ui:['native book menu','duplicate notice/no consumption','map6 event','selection/cancel','native action confirmation'],errors},null,2)+'\n');
   console.log('PASS '+result.checks.length+' checks;'+result.matrix.length+' native racial/equipment/level actions;books rollback/native menu/save-load;execution guards;no browser errors.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
