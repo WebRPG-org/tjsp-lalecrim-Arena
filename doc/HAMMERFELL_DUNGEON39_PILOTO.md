@@ -29,10 +29,10 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 
 | Elemento | Situação | Detalhe |
 | --- | --- | --- |
-| Planta 64×32, um nível | Confirmado e implementado | 1008 células abertas, todas conectadas; cada célula vira 3×3 tiles. X espelhado, como em Stonekeep |
-| 14 portas | Confirmado e implementado | 9 DOOR5 giratórias e 5 corrediças com textura de parede; nenhuma trancada na fonte |
-| Entrada/saída | Confirmado e implementado | Único voxel de subida; sai para o título, pois não há destino no mapa mundial |
-| 6 braseiros | Confirmado e implementado | Base sólida de um tile, contrato já usado em Fang Lair |
+| Planta 64×32, um nível | Reconstruído e implementado | 1008 células abertas, todas conectadas; cada célula vira 3×3 tiles. X espelhado, como em Stonekeep |
+| 14 portas | Registros dos blocos implementados | 9 DOOR5 giratórias e 5 corrediças com textura de parede; nenhuma trancada na fonte |
+| Entrada/saída | Reconstruída e implementada | Único voxel de subida; sai para o título, pois não há destino no mapa mundial |
+| 6 braseiros | Registros dos blocos implementados | Base sólida de um tile, contrato já usado em Fang Lair |
 | Água | Adaptado | 115 células abertas com a natação atual; desnível e margem originais não representados |
 | Paredes e piso | Adaptado | Pedra do M01 e cascalho de Fang Lair, sem arte nova. As duas variações de DWR01 usam um só material |
 | Portas DOOR5 | Adaptado | Porta metálica de Fang Lair |
@@ -49,7 +49,7 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 
 ## Encontros: amostra, não distribuição canônica
 
-Os blocos não têm criaturas fixas. No original, encontros surgem ao acaso perto do jogador: chance de 15 em 100 por tentativa explorando e 20 em 100 descansando, pela tabela 7 de ACD.EXE.
+Os blocos selecionados não fornecem essas criaturas como posições fixas. A leitura registrada do ACD.EXE contém os valores 15 e 20 nos campos que a reimplementação associa às tentativas de encontro explorando e descansando; a interpretação do processo usa a tabela 7. Isso não é observação da frequência ou do comportamento no DOS.
 
 O piloto faz **um sorteio para cada um dos dez pontos TARG** dos blocos, com a semente da dungeon e personagem de nível 1. Usar esses pontos como posição do jogador é escolha do piloto; TARG é destino de missão no original. Resultado: dois sorteios de ratos e dois de goblins, dois indivíduos cada, totalizando **8 inimigos**. Seis sorteios humanos ficaram pendentes.
 
@@ -67,7 +67,7 @@ Salvamento normal bloqueado durante toda a sessão. F5 ou sair descarta tudo.
 ## Manutenção e verificação
 
 - `node tools/build-hammerfell-dungeon39.cjs` gera Map026, ArenaHammerfellDungeon39.json e a entrada de MapInfos. Interrompe se o ID estiver ocupado, se um voxel não for previsto ou se alguma área ficar desconectada.
-- `node tools/test-hammerfell-dungeon39.cjs` usa servidor próprio em porta livre e perfil descartável. [Resultado](evidencias/hammerfell-dungeon39/resultado.json).
+- `node tools/test-hammerfell-dungeon39.cjs` usa servidor próprio em porta efêmera e contexto Chrome descartável; não toca a porta canônica 8774. `ARENA_TEST_BASE` permite conferir a integração contra seu develop de origem; `ARENA_EVIDENCE_DIR` separa as evidências. [Resultado autoral](evidencias/hammerfell-dungeon39/resultado.json), preservado.
 
 ![Visão geral](evidencias/hammerfell-dungeon39/00-visao-geral.png)
 
@@ -84,3 +84,15 @@ Salvamento normal bloqueado durante toda a sessão. F5 ou sair descarta tudo.
 O gerador lê modelos de eventos de Map013 e Map015. Se eles mudarem, reconstruir e repetir o teste. Testes antigos que fixam o registro de plugins em um commit podem acusar a nova entrada.
 
 Levar o local à campanha exige decisões próprias: destino e nome no mapa mundial, saída, persistência, encontros, recompensas e assets pendentes.
+
+## Revisão técnica da integração
+
+Branch própria `feature/integracao-hammerfell-dungeon39`, base `origin/develop 1c13726a593377f4f1487afcdbf1e0233234e304`. Remoto autoral confirmado em `e80cc95a3a38c106b913a0a58e5f47a82be75630`; somente essa entrega foi incorporada. Map026 estava livre; não houve renumeração. Os registros anteriores de MapInfos e plugins.js foram preservados em conteúdo, ordem, status e parâmetros, com uma entrada nova em cada arquivo. Os modelos de Map013/Map015 continuam somente leitura.
+
+Os seis hashes dos insumos/entradas arquivados e o slot CITYDATA sem nome em (275,80) foram reconferidos somente em leitura. Semente/composição e interpretação do processo procedural permanecem apoiadas no código da reimplementação e no snapshot autoral; não se repetiu a extração nem houve execução ou observação do DOS. Não apresentar a planta resultante, a escada gerada ou os encontros finitos como distribuição canônica observada.
+
+Revisados os hooks: adaptadores de encontros só respondem pela área técnica no Map026 com a sessão de Continuation ativa; fora dela delegam ao cadastro anterior. Portas/natação são registradas só no ID novo. HUD/marcadores/comando RAM só aparecem na sessão ativa. A entrada reutiliza o DebugHub e respeita `enabled`; não registra destino, viagem, quest ou desbloqueio. A sessão usa a proteção de slots/StorageManager existente em Continuation; saída e F5 descartam seus estados.
+
+[Verificações da integração](evidencias/hammerfell-dungeon39-integracao/resultado.json), [auditoria de escopo](evidencias/hammerfell-dungeon39-integracao/auditoria.json) e [conferência dos insumos](evidencias/hammerfell-dungeon39-integracao/fontes.json). O teste foi ampliado com uma **fixture controlada de campanha no formato atual**, salva e retomada pelo menu antes/depois do piloto, F5/reentrada, RAM após vitórias e perfil com debug desabilitado. Não é save histórico nem pessoal. A primeira tentativa teve [falha de sincronização da automação](evidencias/hammerfell-dungeon39-integracao/falha-sincronizacao.json), corrigida aguardando o foco da lista; nenhum hook do jogo foi alterado para fazer o teste passar. A evidência autoral continua separada.
+
+**Estado:** integração técnica pelo Git Flow, exclusivamente para inspeção no debug. Não entrou na campanha, no mapa mundial ou nos requisitos do M02. Permanecem as seis ocorrências humanas sem assets, placeholders de coluna/raízes/piso, escada provisória, 23 candidatos de água sob parede e avaliações de fidelidade, navegação, visual e balanceamento. Nenhuma espécie foi substituída, passagem aberta por suposição, arte gerada ou recompensa nova acrescentada. Testes manuais adiados; sem Pages, tag/release ou aprovação de conclusão.

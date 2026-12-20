@@ -2,7 +2,7 @@
 // Own server on a free port and a disposable browser profile; never touches port 8774.
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),cp=require('node:child_process'),assert=require('node:assert/strict');
 const {chromium}=require(process.env.ARENA_PLAYWRIGHT||'playwright');
-const R=path.resolve(__dirname,'..'),OUT=process.env.ARENA_EVIDENCE_DIR||path.join(R,'doc/evidencias/hammerfell-dungeon39'),BASE='60005bb50e265cf75553690e599da500e2b4b25c',MAP=26;
+const R=path.resolve(__dirname,'..'),OUT=process.env.ARENA_EVIDENCE_DIR||path.join(R,'doc/evidencias/hammerfell-dungeon39'),BASE=process.env.ARENA_TEST_BASE||'60005bb50e265cf75553690e599da500e2b4b25c',MAP=26;
 const raw=f=>fs.readFileSync(path.join(R,f)),read=f=>JSON.parse(raw(f)),git=(...a)=>cp.execFileSync('git',a,{cwd:R,maxBuffer:60e6,encoding:'utf8'}),old=f=>JSON.parse(git('show',BASE+':'+f)),checks=[];
 const FILES=['data/Map026.json','data/ArenaHammerfellDungeon39.json','data/MapInfos.json'];
 
@@ -47,12 +47,32 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
   const arrow={2:'ArrowDown',4:'ArrowLeft',6:'ArrowRight',8:'ArrowUp'},walk=async d=>{await key(arrow[d]);await p.waitForFunction(()=>!$gamePlayer.isMoving());};
 
   await p.goto('http://127.0.0.1:'+server.address().port+'/');await title();
-  await p.evaluate(()=>{StorageManager.save(7,'marcador-sintetico');});const stored=await storage();
+  // Controlled current-format campaign fixture, not an archived historical save.
+  const campaignReady=()=>p.waitForFunction(()=>SceneManager._scene instanceof Scene_Map&&SceneManager._sceneStarted&&!SceneManager.isSceneChanging()&&$gameMap.mapId()===8&&!$gamePlayer.isTransferring()&&$gamePlayer.canMove());
+  const campaignState=()=>p.evaluate(()=>({persistent:ArenaPersistence.snapshot(),loot:ArenaLoot.snapshot(),narrative:ArenaNarrative.state(),map:$gameMap.mapId(),position:[$gamePlayer.x,$gamePlayer.y,$gamePlayer.direction()],items:$gameParty._items,weapons:$gameParty._weapons,armors:$gameParty._armors,gold:$gameParty.gold(),actor:{level:$gameActors.actor(1).level,hp:$gameActors.actor(1).hp,mp:$gameActors.actor(1).mp,exp:$gameActors.actor(1).currentExp()},switches:$gameSelfSwitches._data}));
+  await p.evaluate(()=>{
+   DataManager.setupNewGame();ArenaCharacterCreation.confirmCurrent({name:'Campanha isolada D39',raceId:'breton',genderId:'female'});
+   MVStateStore.replace('arenaNarrative',{mode:'campaign',phase:'dungeon',section:0,word:0,history:[]});ArenaQuests.begin();
+   $gameParty.gainGold(37);$gameParty.gainItem($dataItems[2],2);
+   $gamePlayer.reserveTransfer($arenaDungeon.mapId,$arenaDungeon.start[0],$arenaDungeon.start[1],2,0);SceneManager.goto(Scene_Map);
+  });await campaignReady();
+  const campaign=await campaignState();assert.equal(await p.evaluate(()=>{if(ArenaContinuation.labActive()||ArenaHammerfellDungeon39.active())return false;$gameSystem.onBeforeSave();return DataManager.saveGame(7);}),true);
+  assert.equal(await p.evaluate(()=>ArenaCampaignConfig.forMap(26).ok||ArenaCampaignConfig.encounters('optional.hammerfell39').ok),false);
+  await p.evaluate(()=>{SceneManager.clearStack();SceneManager.goto(Scene_Title);});await title();
+  async function resumeCampaign(){
+   await p.evaluate(()=>SceneManager._scene._commandWindow.selectSymbol('continue'));await key('Enter');
+   await p.waitForFunction(()=>SceneManager._scene instanceof Scene_Load&&SceneManager._scene._listWindow&&SceneManager._scene._listWindow.isOpenAndActive());
+   await p.evaluate(()=>SceneManager._scene._listWindow.select(6));await key('Enter');await campaignReady();
+   assert.deepEqual(await campaignState(),campaign);assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()||ArenaHammerfellDungeon39.active()),false);
+  }
+  await resumeCampaign();await p.evaluate(()=>{SceneManager.clearStack();SceneManager.goto(Scene_Title);});await title();
+  const stored=await storage();checks.push('campanha controlada atual: salvar e retomar slot isolado antes do piloto; adaptadores inativos fora dele');
   await p.evaluate(()=>SceneManager._scene._commandWindow.selectSymbol('arenaDebugHub'));await key('Enter');
   await p.waitForFunction(()=>SceneManager._scene._entries&&SceneManager._scene._categories&&SceneManager._scene._active);await frames(30);
   await p.evaluate(()=>{const s=SceneManager._scene;s._categories.select(2);s.changeCategory();s.focusEntries();const i=s._entries._list.findIndex(e=>e.symbol==='arenaHammerfellDungeon39');if(i<0)throw Error('entrada ausente no hub');s._entries.select(i);});
   await shot('01-acesso-debug');await key('Enter');await ready();assert.deepEqual(await pos(),[config.entry.x,config.entry.y]);await shot('02-entrada');
-  assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()&&!$gameSystem.isSaveEnabled()&&!DataManager.saveGame(1)&&!StorageManager.save(1,'x')),true);
+  assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()&&!$gameSystem.isSaveEnabled()&&!DataManager.saveGame(1)&&!DataManager.saveGameWithoutRescue(1)&&!DataManager.saveGlobalInfo([])&&!StorageManager.save(1,'x')&&!DataManager.loadGame(7)),true);
+  assert.equal(await storage(),stored);
   const progress=()=>p.evaluate(()=>JSON.stringify([ArenaPersistence.snapshot().quests,$gameParty._items,$gameParty._weapons,$gameParty._armors,$gameParty.gold()])),before=await progress();
   checks.push('entrada pelo Debug Hub com teclado; salvamento normal bloqueado');
 
@@ -121,12 +141,39 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
    await ready();assert.equal(await p.evaluate(ids=>ids.every(id=>ArenaPersistence.snapshot().enemies[id].defeated),origins),true);assert.equal(await p.evaluate(id=>$gameMap.event(id)._erased,e.eventId),true);}
   assert.equal(await p.evaluate(()=>JSON.stringify(ArenaPersistence.snapshot().quests)),JSON.stringify(JSON.parse(before)[0]));
   checks.push('contato e vitória de rato e goblin; derrota registrada só na sessão; quests iguais');
+  const victoryState=()=>p.evaluate(()=>JSON.stringify({enemies:ArenaPersistence.snapshot().enemies,loot:ArenaLoot.snapshot(),gold:$gameParty.gold(),items:$gameParty._items})),victory=await victoryState();
+  assert.equal(await p.evaluate(()=>ArenaHammerfellDungeon39.store()),true);await p.evaluate(()=>$gameParty.gainGold(11));
+  assert.equal(await p.evaluate(()=>ArenaHammerfellDungeon39.load()),true);await ready();assert.equal(await victoryState(),victory);
+  checks.push('RAM após vitória preserva derrotas e recibos de loot sem nova concessão');
 
   // Exit: cancel keeps exploring, confirm discards the session. Stored slots stay byte-identical.
   await lock(true);await place(config.entry.x,config.entry.y-1,8);await key('Enter');await p.waitForFunction(()=>$gameMessage.isChoice()&&SceneManager._scene._messageWindow._choiceWindow.active);await frames(20);await shot('13-saida');await key('Escape');await ready();
   await lock(true);await place(config.entry.x,config.entry.y-1,8);await key('Enter');await p.waitForFunction(()=>$gameMessage.isChoice()&&SceneManager._scene._messageWindow._choiceWindow.active);await frames(20);await key('ArrowDown');await key('Enter');await title();
   assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()),false);assert.equal(await storage(),stored);assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);
   checks.push('saída com cancelamento; armazenamento do navegador idêntico; sem erro de página ou recurso ausente');
-  fs.writeFileSync(path.join(OUT,'resultado.json'),JSON.stringify({base:BASE,browser:browser.version(),checks,limits:'Automação não equivale à avaliação visual, de navegação ou de balanceamento do responsável.'},null,2)+'\n');console.log(checks.join('\n'));
+  await resumeCampaign();assert.equal(await storage(),stored);
+  checks.push('retomada da mesma campanha após sair: posição, identidade, recursos, inventário, quests e loot preservados; bytes persistentes iguais');
+  await p.evaluate(()=>{SceneManager.clearStack();SceneManager.goto(Scene_Title);});await title();
+  // Re-enter through the same hub; defeated specimens and RAM memory must be discarded.
+  await p.evaluate(()=>SceneManager._scene._commandWindow.selectSymbol('arenaDebugHub'));await key('Enter');
+  await p.waitForFunction(()=>SceneManager._scene._entries&&SceneManager._scene._categories&&SceneManager._scene._active);await frames(30);
+  await p.evaluate(()=>{const s=SceneManager._scene;s._categories.select(2);s.changeCategory();s.focusEntries();s._entries.select(s._entries._list.findIndex(e=>e.symbol==='arenaHammerfellDungeon39'));});await p.waitForFunction(()=>SceneManager._scene._entries?.isOpenAndActive()&&!SceneManager._scene._awaitNeutral);await key('Enter');await ready();
+  assert.equal(await progress(),before);assert.equal(await p.evaluate(()=>ArenaContinuation.memoryLoad()),false);
+  assert.equal(await p.evaluate(()=>$arenaHammerfellDungeon39.encounters.entries.every(e=>!$gameMap.event(e.eventId)._erased)),true);
+  assert.equal(await p.evaluate(()=>ArenaHammerfellDungeon39.store()),true);await p.evaluate(()=>$gameParty.gainGold(100));
+  await p.reload();await title();assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()||ArenaHammerfellDungeon39.load()),false);assert.equal(await storage(),stored);
+  await resumeCampaign();assert.equal(await storage(),stored);checks.push('reinício do piloto recria oito encontros e descarta RAM/ganhos; F5 descarta sessão; campanha retoma sem alteração');
+  // Player profile: intercept only its existing debug setting, no disk mutation.
+  const publicContext=await browser.newContext({viewport:{width:1100,height:850}}),publicPage=await publicContext.newPage();
+  publicPage.on('pageerror',e=>errors.push(e.message));publicPage.on('response',r=>{if(r.status()>=400&&!r.url().includes('__arena_dev')&&!r.url().endsWith('favicon.ico'))missing.push(r.url());});
+  await publicPage.route('**/data/ArenaDebugHub.json',async route=>{const data=JSON.parse(raw('data/ArenaDebugHub.json'));data.enabled=false;await route.fulfill({json:data});});
+  await publicPage.goto('http://127.0.0.1:'+server.address().port+'/');
+  await publicPage.waitForFunction(()=>SceneManager._scene instanceof Scene_Title&&SceneManager._scene._commandWindow&&SceneManager._scene._commandWindow.isOpenAndActive());
+  assert.deepEqual(await publicPage.evaluate(()=>SceneManager._scene._commandWindow._list.map(e=>e.symbol)),read('data/ArenaDebugHub.json').normalTitleSymbols);
+  assert.equal(await publicPage.evaluate(()=>!ArenaDebugHub.enabled()&&!ArenaHammerfellDungeon39.start()&&!ArenaContinuation.labActive()&&!SceneManager._scene._commandWindow._handlers.arenaHammerfellDungeon39),true);
+  await publicContext.close();assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);checks.push('debug desabilitado: título só com comandos normais, nenhum acesso ao piloto; nenhum erro ou recurso ausente');
+  fs.writeFileSync(path.join(OUT,'resultado.json'),JSON.stringify({base:BASE,browser:browser.version(),checks,errors,missing,fixture:{kind:'Controlled current-format campaign fixture',historicalSave:false,personalSavesUsed:false},isolation:{server:'127.0.0.1 ephemeral test port',browserContext:'disposable',persistentStorageBeforeAfterEqual:true},limits:'Automação não equivale à avaliação visual, de navegação ou de balanceamento do responsável.'},null,2)+'\n');console.log(checks.join('\n'));
+ }catch(e){
+  fs.writeFileSync(path.join(OUT,'falha.json'),JSON.stringify({base:BASE,checks,error:String(e),scope:'Automação focal interrompida; não equivale a aprovação completa'},null,2)+'\n');throw e;
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1);});
