@@ -363,5 +363,12 @@
     "habilidades.json",
     "inventario.json",
     "persistencia.json"
-  ]
+  ],
+  "finalToolSha256": {
+    "tools/test-inventory.cjs": "9a04f64973dc774b69e0c21cb477ee0edd2cd7e29845c76def40daf0fff464db",
+    "tools/test-abilities.cjs": "5acc5ce331a5d7dcf7f10e2db6b3c4a0222627a63933294e46fc76dbb1171835",
+    "tools/test-persistence.cjs": "be9a3272ce2a6801d32959c1301e90723373c374402fcb6ad450301ca4c60f6b",
+    "tools/test-local-groups.cjs": "3642d678772c89a457cf7dfe7405728ad5b80249a7f015da764050dbbf70253d"
+  },
+  "lineEndingNote": "Two edited tools and four appended READMEs normalized CRLF to LF after execution; checked equal ignoring CRLF only. No executable statement changed, no repeat justified."
 }
