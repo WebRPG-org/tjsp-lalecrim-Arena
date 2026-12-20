@@ -122,3 +122,22 @@ Base: `origin/develop` `8b76f85ecff0e09f7994e797b02268d8829c96f1`, branch `featu
 | **Adaptação atual do Arena** | `data/ArenaLoot.json`, inimigo 1: todas as chances 0 (ouro 0, poções 0, `gearChance` 0, raros 0), `difficulty: lowest`, `source: "Monsters p.17: loot unknown (?). Zero rewards is provisional."`; `Enemies.json` 1: `gold` 0, EXP 15. Já documentado em LOOT_M01_13.md e REVISAO_OURO_RARIDADE_M01_20.md como conservador, **não como prova de ausência**. |
 | **Divergência comprovada** | Nenhuma. A configuração vazia é compatível com o que se sabe, mas não comprovada. |
 | **Ponto para revisão futura** | Ler os bytes do rato no ACD.EXE (procedimento da seção comum). Se forem todos zero, a configuração atual passa a ter fonte; se houver ouro/arma comum, a decisão de adaptar fica para REF04/REF05-C, sem alteração automática. |
+
+### Goblin (`Enemies` 2)
+
+Base: `origin/develop` `8b76f85ecff0e09f7994e797b02268d8829c96f1`, branch `feature/qualidade-ref05-drops-goblin`. Consultas em 20/12/2026.
+
+| Tipo | Registro |
+| --- | --- |
+| **Fontes e localização** | `doc/wiki/Arena_Monsters…pdf` p.6 (já citada em LOOT_M01_13.md); [Arena:Monsters](https://en.uesp.net/wiki/Arena:Monsters), entrada *Goblin*; [Arena:Goblin](https://en.uesp.net/wiki/Arena:Goblin), campo *Loot*; OpenTESArena `db340fc`, `ArenaEntityUtils.cpp` (`getCreatureGold`, `getCreatureHasMagicItem`, `getCreatureNonMagicWeaponOrArmor`, `getCreatureItemQualityThreshold`) e `EntityChunkManager.cpp`. |
+| **Fato confirmado** | UESP: Vida 1–8, dano 1–5, EXP Vida×5+60 (65–100). *Loot*: "19% chance of 2 - 20 gold" e "25% chance of a low-quality item". Sem dependência de nível, local ou dificuldade mencionada; sem livros, poções, materiais ou item específico citados. |
+| **Pode deixar loot?** | **Sim**, segundo a UESP. |
+| **Categorias confirmadas** | Ouro; "low-quality item". Item mágico/poção e arma/armadura mágica: **não informados** pela UESP (não equivale a zero). |
+| **Ouro e quantidade** | 19% e 2–20 conforme UESP. Distribuição dentro do intervalo não informada pela UESP. |
+| **Equipamentos, materiais, livros, poções** | Apenas "low-quality item", sem tipo. Nenhum livro, poção ou material sustentado. |
+| **Interpretação** (apoiada no OpenTESArena, não conferida no executável pelo projeto) | 2–20 corresponde a `(1..10) × (nível+1)` com **nível 1**: ouro em múltiplos de 2. "Low-quality item" corresponde ao byte de arma/armadura comum (25), com qualidade limitada a `nível+1 = 2`; segundo comentário do código, criaturas sem magia só recebem itens permitidos ao Mago (adaga, cajado ou broquel). Com nível 1, item mágico/poção (exige nível > 2) e arma/armadura mágica (exige nível > 6) **não seriam sorteados**, qualquer que seja o byte. O 19% é o byte bruto; pela dupla rolagem do OpenTESArena a ocorrência efetiva seria menor. Nada disso foi medido. |
+| **Condições** | Valores da espécie em tabela/algoritmo genéricos; segundo OpenTESArena dependem só do nível fixo da espécie, não da masmorra. |
+| **Específica ou genérica** | Chances específicas do goblin; geração dos itens por algoritmo genérico de criaturas. |
+| **Adaptação atual do Arena** | `data/ArenaLoot.json`, inimigo 2: ouro 19%/2–20 (sorteio único, qualquer inteiro); `gearChance` 25% → Adaga (`Weapons` 1) ou Couraça de couro (`Armors` 1); poções 8% (Cura/Restaurar poder/Vigor, pesos 3/1/2); livro 1% (Cura ou Dardo de fogo); variantes raras retiradas; `source: "Monsters p.6: gold19%/2-20, low-quality item25%; remaining conversions provisional."`. `ArenaQuests.json` usa `treasureTableEnemyId: 2`: os tesouros reutilizam esta tabela. |
+| **Divergência comprovada** | Nenhuma contra a fonte confirmada: 19%/2–20 e 25% de item batem com a UESP. Poções 8% e livro 1% já estão registrados como adaptação do projeto, não como dado original. |
+| **Pontos para revisão futura** | (1) Poção e livro não têm sustentação na fonte e, pela regra de nível do OpenTESArena, não ocorreriam no goblin original; decidir em REF04/REF05-C se continuam como adaptação. (2) Couraça de couro não está entre adaga/cajado/broquel do comentário do OpenTESArena; não confirmado no original. (3) Ouro em qualquer inteiro versus múltiplos de 2: diferença menor, só com confirmação. (4) Qualquer ajuste nesta tabela também muda os tesouros que a usam por referência. Nenhuma mudança proposta sem confirmação dos bytes (verificação no ACD.EXE descrita na seção comum). |
