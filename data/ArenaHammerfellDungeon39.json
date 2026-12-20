@@ -1,0 +1,1508 @@
+{
+ "schemaVersion": 1,
+ "mapId": 26,
+ "tilesetId": 7,
+ "areaId": "optional.hammerfell39",
+ "title": "Hammerfell · dungeon 39",
+ "entry": {
+  "id": "hammerfell39.arrival",
+  "mapId": 26,
+  "x": 66,
+  "y": 36,
+  "direction": 2
+ },
+ "points": [
+  {
+   "name": "Entrada / escada",
+   "position": [
+    66,
+    36
+   ]
+  },
+  {
+   "name": "Salão da água, norte",
+   "position": [
+    87,
+    12
+   ]
+  },
+  {
+   "name": "Canal oeste",
+   "position": [
+    18,
+    18
+   ]
+  },
+  {
+   "name": "Porta metálica central",
+   "position": [
+    114,
+    33
+   ]
+  },
+  {
+   "name": "Passagem corrediça, sul",
+   "position": [
+    60,
+    72
+   ]
+  },
+  {
+   "name": "Coluna, sudoeste",
+   "position": [
+    33,
+    90
+   ]
+  },
+  {
+   "name": "Ala nordeste",
+   "position": [
+    165,
+    9
+   ]
+  },
+  {
+   "name": "Extremo sudeste",
+   "position": [
+    186,
+    93
+   ]
+  }
+ ],
+ "source": {
+  "snapshot": "doc/mapas/HAMMERFELL_DUNGEON39_SOURCE.json",
+  "seed": "0xF5FFDD7F",
+  "blocks": [
+   "brush8b",
+   "brush7b"
+  ]
+ },
+ "coordinates": {
+  "original": "MIF base zero",
+  "formula": "x=3+3*(63-originalX), y=3+3*originalY"
+ },
+ "doors": [
+  {
+   "id": "hammerfell39.door.mif19.2",
+   "sourceOriginal": [
+    19,
+    2
+   ],
+   "view": [
+    44,
+    2
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "east-west",
+   "lockValue": null,
+   "center": [
+    135,
+    9
+   ],
+   "eventIds": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "visualEventId": 11,
+   "footprint": [
+    134,
+    8,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif61.3",
+   "sourceOriginal": [
+    61,
+    3
+   ],
+   "view": [
+    2,
+    3
+   ],
+   "raw": "0xb07c",
+   "motion": "sliding",
+   "texture": "DWR01.SET#1",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    9,
+    12
+   ],
+   "eventIds": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "visualEventId": 20,
+   "footprint": [
+    8,
+    11,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif4.4",
+   "sourceOriginal": [
+    4,
+    4
+   ],
+   "view": [
+    59,
+    4
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    180,
+    15
+   ],
+   "eventIds": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "visualEventId": 29,
+   "footprint": [
+    179,
+    14,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif13.8",
+   "sourceOriginal": [
+    13,
+    8
+   ],
+   "view": [
+    50,
+    8
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    153,
+    27
+   ],
+   "eventIds": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "visualEventId": 38,
+   "footprint": [
+    152,
+    26,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif26.9",
+   "sourceOriginal": [
+    26,
+    9
+   ],
+   "view": [
+    37,
+    9
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    114,
+    30
+   ],
+   "eventIds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "visualEventId": 47,
+   "footprint": [
+    113,
+    29,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif4.15",
+   "sourceOriginal": [
+    4,
+    15
+   ],
+   "view": [
+    59,
+    15
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    180,
+    48
+   ],
+   "eventIds": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "visualEventId": 56,
+   "footprint": [
+    179,
+    47,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif28.16",
+   "sourceOriginal": [
+    28,
+    16
+   ],
+   "view": [
+    35,
+    16
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "east-west",
+   "lockValue": null,
+   "center": [
+    108,
+    51
+   ],
+   "eventIds": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "visualEventId": 65,
+   "footprint": [
+    107,
+    50,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif2.21",
+   "sourceOriginal": [
+    2,
+    21
+   ],
+   "view": [
+    61,
+    21
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "east-west",
+   "lockValue": null,
+   "center": [
+    186,
+    66
+   ],
+   "eventIds": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+   ],
+   "visualEventId": 74,
+   "footprint": [
+    185,
+    65,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif55.22",
+   "sourceOriginal": [
+    55,
+    22
+   ],
+   "view": [
+    8,
+    22
+   ],
+   "raw": "0xb07b",
+   "motion": "sliding",
+   "texture": "DWR01.SET#0",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    27,
+    69
+   ],
+   "eventIds": [
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "visualEventId": 83,
+   "footprint": [
+    26,
+    68,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif45.23",
+   "sourceOriginal": [
+    45,
+    23
+   ],
+   "view": [
+    18,
+    23
+   ],
+   "raw": "0xb07c",
+   "motion": "sliding",
+   "texture": "DWR01.SET#1",
+   "axis": "east-west",
+   "lockValue": null,
+   "center": [
+    57,
+    72
+   ],
+   "eventIds": [
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+   ],
+   "visualEventId": 92,
+   "footprint": [
+    56,
+    71,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif23.25",
+   "sourceOriginal": [
+    23,
+    25
+   ],
+   "view": [
+    40,
+    25
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "east-west",
+   "lockValue": null,
+   "center": [
+    123,
+    78
+   ],
+   "eventIds": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102
+   ],
+   "visualEventId": 101,
+   "footprint": [
+    122,
+    77,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif3.26",
+   "sourceOriginal": [
+    3,
+    26
+   ],
+   "view": [
+    60,
+    26
+   ],
+   "raw": "0xb014",
+   "motion": "swinging",
+   "texture": "DOOR5.IMG",
+   "axis": "east-west",
+   "lockValue": null,
+   "center": [
+    183,
+    81
+   ],
+   "eventIds": [
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+   ],
+   "visualEventId": 110,
+   "footprint": [
+    182,
+    80,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif44.26",
+   "sourceOriginal": [
+    44,
+    26
+   ],
+   "view": [
+    19,
+    26
+   ],
+   "raw": "0xb07c",
+   "motion": "sliding",
+   "texture": "DWR01.SET#1",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    60,
+    81
+   ],
+   "eventIds": [
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+   ],
+   "visualEventId": 119,
+   "footprint": [
+    59,
+    80,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "hammerfell39.door.mif7.28",
+   "sourceOriginal": [
+    7,
+    28
+   ],
+   "view": [
+    56,
+    28
+   ],
+   "raw": "0xb07b",
+   "motion": "sliding",
+   "texture": "DWR01.SET#0",
+   "axis": "north-south",
+   "lockValue": null,
+   "center": [
+    171,
+    87
+   ],
+   "eventIds": [
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129
+   ],
+   "visualEventId": 128,
+   "footprint": [
+    170,
+    86,
+    3,
+    3
+   ]
+  }
+ ],
+ "doorAnimationFrames": 24,
+ "swimming": {
+  "enabled": true,
+  "regionId": 5,
+  "autotileKind": 0,
+  "depth": 32,
+  "offsetY": 8
+ },
+ "props": [
+  {
+   "id": "hammerfell39.prop.mif55.1",
+   "eventId": 130,
+   "original": [
+    55,
+    1
+   ],
+   "origin": [
+    27,
+    6
+   ],
+   "resource": "ROOTS2.IMG",
+   "collision": "passable",
+   "asset": null
+  },
+  {
+   "id": "hammerfell39.prop.mif59.4",
+   "eventId": 131,
+   "original": [
+    59,
+    4
+   ],
+   "origin": [
+    15,
+    15
+   ],
+   "resource": "BRAZIER.DFA",
+   "collision": "solid",
+   "asset": "!$Arena_Fang_brazier_V02"
+  },
+  {
+   "id": "hammerfell39.prop.mif2.10",
+   "eventId": 132,
+   "original": [
+    2,
+    10
+   ],
+   "origin": [
+    186,
+    33
+   ],
+   "resource": "ROOTS1.IMG",
+   "collision": "passable",
+   "asset": null
+  },
+  {
+   "id": "hammerfell39.prop.mif17.12",
+   "eventId": 133,
+   "original": [
+    17,
+    12
+   ],
+   "origin": [
+    141,
+    39
+   ],
+   "resource": "BRAZIER.DFA",
+   "collision": "solid",
+   "asset": "!$Arena_Fang_brazier_V02"
+  },
+  {
+   "id": "hammerfell39.prop.mif39.13",
+   "eventId": 134,
+   "original": [
+    39,
+    13
+   ],
+   "origin": [
+    75,
+    42
+   ],
+   "resource": "BRAZIER.DFA",
+   "collision": "solid",
+   "asset": "!$Arena_Fang_brazier_V02"
+  },
+  {
+   "id": "hammerfell39.prop.mif62.13",
+   "eventId": 135,
+   "original": [
+    62,
+    13
+   ],
+   "origin": [
+    6,
+    42
+   ],
+   "resource": "ROOTS2.IMG",
+   "collision": "passable",
+   "asset": null
+  },
+  {
+   "id": "hammerfell39.prop.mif49.14",
+   "eventId": 136,
+   "original": [
+    49,
+    14
+   ],
+   "origin": [
+    45,
+    45
+   ],
+   "resource": "BRAZIER.DFA",
+   "collision": "solid",
+   "asset": "!$Arena_Fang_brazier_V02"
+  },
+  {
+   "id": "hammerfell39.prop.mif8.27",
+   "eventId": 137,
+   "original": [
+    8,
+    27
+   ],
+   "origin": [
+    168,
+    84
+   ],
+   "resource": "BRAZIER.DFA",
+   "collision": "solid",
+   "asset": "!$Arena_Fang_brazier_V02"
+  },
+  {
+   "id": "hammerfell39.prop.mif15.27",
+   "eventId": 138,
+   "original": [
+    15,
+    27
+   ],
+   "origin": [
+    147,
+    84
+   ],
+   "resource": "ROOTS1.IMG",
+   "collision": "passable",
+   "asset": null
+  },
+  {
+   "id": "hammerfell39.prop.mif58.28",
+   "eventId": 139,
+   "original": [
+    58,
+    28
+   ],
+   "origin": [
+    18,
+    87
+   ],
+   "resource": "BRAZIER.DFA",
+   "collision": "solid",
+   "asset": "!$Arena_Fang_brazier_V02"
+  },
+  {
+   "id": "hammerfell39.prop.mif54.29",
+   "eventId": 140,
+   "original": [
+    54,
+    29
+   ],
+   "origin": [
+    30,
+    90
+   ],
+   "resource": "NCOLUMN1.IMG",
+   "collision": "solid",
+   "asset": null
+  }
+ ],
+ "placeholders": [
+  {
+   "eventId": 130,
+   "label": "RAÍZES"
+  },
+  {
+   "eventId": 132,
+   "label": "RAÍZES"
+  },
+  {
+   "eventId": 135,
+   "label": "RAÍZES"
+  },
+  {
+   "eventId": 138,
+   "label": "RAÍZES"
+  },
+  {
+   "eventId": 140,
+   "label": "COLUNA"
+  }
+ ],
+ "encounters": {
+  "schemaVersion": 1,
+  "mapId": 26,
+  "areaId": "optional.hammerfell39",
+  "completionQuestId": "optional.hammerfell39.none",
+  "mapVisuals": {
+   "1": {
+    "file": "$Arena_rat_walk_r02",
+    "cell": [
+     64,
+     64
+    ],
+    "ground": 62,
+    "groundByDirection": {
+     "8": 52
+    },
+    "animationWait": 10
+   },
+   "2": {
+    "file": "$Arena_goblin_walk_r02",
+    "cell": [
+     64,
+     64
+    ],
+    "ground": 62,
+    "animationWait": 10
+   }
+  },
+  "entries": [
+   {
+    "id": "hammerfell39.sample.2.1",
+    "eventId": 141,
+    "enemyId": 2,
+    "troopId": 2,
+    "origin": [
+     186,
+     87
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     2,
+     28
+    ],
+    "sampleRoll": 2
+   },
+   {
+    "id": "hammerfell39.sample.2.2",
+    "eventId": 142,
+    "enemyId": 2,
+    "troopId": 2,
+    "origin": [
+     186,
+     84
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     2,
+     27
+    ],
+    "sampleRoll": 2
+   },
+   {
+    "id": "hammerfell39.sample.7.1",
+    "eventId": 143,
+    "enemyId": 1,
+    "troopId": 1,
+    "origin": [
+     33,
+     87
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     53,
+     28
+    ],
+    "sampleRoll": 7
+   },
+   {
+    "id": "hammerfell39.sample.7.2",
+    "eventId": 144,
+    "enemyId": 1,
+    "troopId": 1,
+    "origin": [
+     33,
+     75
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     53,
+     24
+    ],
+    "sampleRoll": 7
+   },
+   {
+    "id": "hammerfell39.sample.9.1",
+    "eventId": 145,
+    "enemyId": 2,
+    "troopId": 2,
+    "origin": [
+     9,
+     27
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     61,
+     8
+    ],
+    "sampleRoll": 9
+   },
+   {
+    "id": "hammerfell39.sample.9.2",
+    "eventId": 146,
+    "enemyId": 2,
+    "troopId": 2,
+    "origin": [
+     15,
+     33
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     59,
+     10
+    ],
+    "sampleRoll": 9
+   },
+   {
+    "id": "hammerfell39.sample.10.1",
+    "eventId": 147,
+    "enemyId": 1,
+    "troopId": 1,
+    "origin": [
+     21,
+     9
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     57,
+     2
+    ],
+    "sampleRoll": 10
+   },
+   {
+    "id": "hammerfell39.sample.10.2",
+    "eventId": 148,
+    "enemyId": 1,
+    "troopId": 1,
+    "origin": [
+     21,
+     27
+    ],
+    "radius": 2,
+    "regions": [
+     4
+    ],
+    "interval": 90,
+    "scale": 1,
+    "questSpecific": false,
+    "sourceOriginal": [
+     57,
+     8
+    ],
+    "sampleRoll": 10
+   }
+  ]
+ },
+ "sample": {
+  "canonical": false,
+  "method": "PRNG e tabela 7 do original; semente da dungeon; um sorteio por ponto TARG; nível 1 do personagem técnico",
+  "seed": "0xF5FFDD7F",
+  "playerLevelZeroBased": 0,
+  "originalChancePercent": {
+   "exploring": 15,
+   "resting": 20
+  },
+  "rolls": [
+   {
+    "index": 1,
+    "reference": [
+     6,
+     24
+    ],
+    "encounterLevel": 1,
+    "tableRow": 2,
+    "original": {
+     "count": 1,
+     "id": 25,
+     "level": 2,
+     "name": "Spellsword (humano)"
+    },
+    "spawns": [
+     [
+      8,
+      24
+     ]
+    ],
+    "status": "pendente de asset"
+   },
+   {
+    "index": 2,
+    "reference": [
+     2,
+     29
+    ],
+    "encounterLevel": 2,
+    "tableRow": 3,
+    "original": {
+     "count": 2,
+     "id": 2,
+     "level": 0,
+     "name": "Goblin"
+    },
+    "spawns": [
+     [
+      2,
+      28
+     ],
+     [
+      2,
+      27
+     ]
+    ],
+    "status": "implementado"
+   },
+   {
+    "index": 3,
+    "reference": [
+     26,
+     4
+    ],
+    "encounterLevel": 1,
+    "tableRow": 2,
+    "original": {
+     "count": 1,
+     "id": 25,
+     "level": 2,
+     "name": "Spellsword (humano)"
+    },
+    "spawns": [
+     [
+      26,
+      6
+     ]
+    ],
+    "status": "pendente de asset"
+   },
+   {
+    "index": 4,
+    "reference": [
+     26,
+     16
+    ],
+    "encounterLevel": 1,
+    "tableRow": 2,
+    "original": {
+     "count": 1,
+     "id": 25,
+     "level": 2,
+     "name": "Spellsword (humano)"
+    },
+    "spawns": [
+     [
+      26,
+      14
+     ]
+    ],
+    "status": "pendente de asset"
+   },
+   {
+    "index": 5,
+    "reference": [
+     27,
+     27
+    ],
+    "encounterLevel": 1,
+    "tableRow": 2,
+    "original": {
+     "count": 1,
+     "id": 25,
+     "level": 2,
+     "name": "Spellsword (humano)"
+    },
+    "spawns": [
+     [
+      28,
+      25
+     ]
+    ],
+    "status": "pendente de asset"
+   },
+   {
+    "index": 6,
+    "reference": [
+     34,
+     24
+    ],
+    "encounterLevel": 1,
+    "tableRow": 2,
+    "original": {
+     "count": 1,
+     "id": 25,
+     "level": 2,
+     "name": "Spellsword (humano)"
+    },
+    "spawns": [
+     [
+      34,
+      25
+     ]
+    ],
+    "status": "pendente de asset"
+   },
+   {
+    "index": 7,
+    "reference": [
+     50,
+     28
+    ],
+    "encounterLevel": 1,
+    "tableRow": 0,
+    "original": {
+     "count": 2,
+     "id": 1,
+     "level": 0,
+     "name": "Rat"
+    },
+    "spawns": [
+     [
+      53,
+      28
+     ],
+     [
+      53,
+      24
+     ]
+    ],
+    "status": "implementado"
+   },
+   {
+    "index": 8,
+    "reference": [
+     60,
+     27
+    ],
+    "encounterLevel": 0,
+    "tableRow": 4,
+    "original": {
+     "count": 1,
+     "id": 24,
+     "level": 2,
+     "name": "Mage (humano)"
+    },
+    "spawns": [
+     [
+      59,
+      28
+     ]
+    ],
+    "status": "pendente de asset"
+   },
+   {
+    "index": 9,
+    "reference": [
+     59,
+     11
+    ],
+    "encounterLevel": 2,
+    "tableRow": 5,
+    "original": {
+     "count": 2,
+     "id": 2,
+     "level": 0,
+     "name": "Goblin"
+    },
+    "spawns": [
+     [
+      61,
+      8
+     ],
+     [
+      59,
+      10
+     ]
+    ],
+    "status": "implementado"
+   },
+   {
+    "index": 10,
+    "reference": [
+     60,
+     5
+    ],
+    "encounterLevel": 1,
+    "tableRow": 0,
+    "original": {
+     "count": 2,
+     "id": 1,
+     "level": 0,
+     "name": "Rat"
+    },
+    "spawns": [
+     [
+      57,
+      2
+     ],
+     [
+      57,
+      8
+     ]
+    ],
+    "status": "implementado"
+   }
+  ]
+ },
+ "treasures": [],
+ "restPoints": [],
+ "pending": {
+  "floorHatch": {
+   "resource": "RFLOORC.SET#2",
+   "cells": [
+    [
+     49,
+     2
+    ],
+    [
+     52,
+     2
+    ],
+    [
+     26,
+     7
+    ],
+    [
+     29,
+     7
+    ],
+    [
+     19,
+     8
+    ],
+    [
+     26,
+     8
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     58,
+     11
+    ],
+    [
+     61,
+     12
+    ],
+    [
+     59,
+     13
+    ],
+    [
+     49,
+     14
+    ],
+    [
+     24,
+     15
+    ],
+    [
+     49,
+     15
+    ],
+    [
+     13,
+     16
+    ],
+    [
+     30,
+     17
+    ],
+    [
+     39,
+     17
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     22,
+     19
+    ],
+    [
+     42,
+     19
+    ],
+    [
+     51,
+     19
+    ],
+    [
+     36,
+     20
+    ],
+    [
+     40,
+     20
+    ],
+    [
+     51,
+     21
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     26,
+     25
+    ],
+    [
+     7,
+     26
+    ],
+    [
+     8,
+     26
+    ],
+    [
+     28,
+     26
+    ],
+    [
+     21,
+     30
+    ]
+   ]
+  },
+  "coveredWater": {
+   "note": "Parede MAP1 sobre FLOR aquático; passagem não comprovada, mantida sólida.",
+   "cells": [
+    [
+     58,
+     3
+    ],
+    [
+     47,
+     8
+    ],
+    [
+     54,
+     8
+    ],
+    [
+     47,
+     9
+    ],
+    [
+     54,
+     11
+    ],
+    [
+     54,
+     12
+    ],
+    [
+     54,
+     13
+    ],
+    [
+     54,
+     14
+    ],
+    [
+     54,
+     15
+    ],
+    [
+     47,
+     16
+    ],
+    [
+     54,
+     16
+    ],
+    [
+     47,
+     17
+    ],
+    [
+     54,
+     17
+    ],
+    [
+     54,
+     18
+    ],
+    [
+     47,
+     22
+    ],
+    [
+     59,
+     22
+    ],
+    [
+     59,
+     23
+    ],
+    [
+     34,
+     29
+    ],
+    [
+     35,
+     29
+    ],
+    [
+     36,
+     29
+    ],
+    [
+     37,
+     29
+    ],
+    [
+     38,
+     29
+    ],
+    [
+     39,
+     29
+    ]
+   ]
+  }
+ },
+ "coverage": {
+  "openCells": 1008,
+  "openTiles": 9072,
+  "doors": 14,
+  "props": 11,
+  "encounters": 8,
+  "sampleRolls": 10
+ }
+}

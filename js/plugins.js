@@ -72,5 +72,6 @@ var $plugins =
 {"name":"Arena_RihadDecor","status":true,"description":"Bases físicas e placas de Rihad; retomada segura.","parameters":{}},
 {"name":"Arena_ArchitectureLab","status":true,"description":"Protótipo RAM de paredes e entradas em quatro orientações; campanha preservada.","parameters":{}},
 {"name":"Arena_FangLava","status":true,"description":"Poção e acesso persistente à ilha de lava; seis tesouros e dois ghouls.","parameters":{}},
-{"name":"Arena_FangLavaStudy","status":true,"description":"Cópia RAM da geometria da ilha; sem regra de risco ou integração de campanha.","parameters":{}}
+{"name":"Arena_FangLavaStudy","status":true,"description":"Cópia RAM da geometria da ilha; sem regra de risco ou integração de campanha.","parameters":{}},
+{"name":"Arena_HammerfellDungeon39","status":true,"description":"Piloto opcional em RAM: dungeon 39 de Hammerfell, fora da campanha.","parameters":{}}
 ];
