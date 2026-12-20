@@ -1,5 +1,17 @@
 # Manutenção de dois validadores desatualizados
 
+## Integração técnica verificada
+
+Entrega `d6e017209f111cdccef77e47b7c1f153eb38c1b4` incorporada com a consolidação operacional `7227130` e a pesquisa Fang Lair `791cf4e` em `feature/m02-integracao-validadores-pesquisa`, baseada em `origin/develop f0c6f751150e829e802e96358afb961e2e4cc19c`. Merges revisados `170277e`, `eb3d2cc`, `946e9de`. Promoção pelo Git Flow até develop/main, sem mudança jogável, tag/release ou novo Pages. O wrapper `validate-narrative.cjs` permanece inalterado e usa o auxiliar R02 atualizado.
+
+**Aprovado nesta integração:** os dois validadores passaram sobre o resultado combinado ([resultado](evidencias/integracao-validadores-pesquisa/validadores.json)):16identidades/18inimigos,126casos de paginação,32plugins canônicos,17folhas de caminhada/14imagens e guardas de assets, motor, regras e contatos do Gate. Conferidas as contagens atuais dos atlas, a exceção `weaponLayer` e os registros acrescentados por entregas já integradas. As bases históricas/auditadas das asserções foram mantidas, sem repin para acomodar esta integração.
+
+**Falhas esperadas:**25mutações inválidas foram detectadas pelas asserções correspondentes, sem caso perdido ([mutações](evidencias/integracao-validadores-pesquisa/mutacoes.json)). Execução somente na worktree isolada, com runtime inicialmente limpo; o teste restaurou cada arquivo em `finally`. A verificação externa confirmou os514arquivos de runtime byte a byte e restaurou também o relatório histórico anterior ([restauração](evidencias/integracao-validadores-pesquisa/restauracao.json)). Nenhuma falha inesperada ocorreu nos dois validadores; os erros históricos em `Antes` abaixo preservam o estado anterior à manutenção.
+
+**Pesquisa reutilizada:** a checagem de dados de Fang Lair reproduziu o resultado existente ([resultado](evidencias/integracao-validadores-pesquisa/pesquisa.json)), sem observação no DOSBox nem inferir fachada exterior, vagonete ou espécie do Servo. [Auditoria de escopo/worktrees e propostas separadas](evidencias/integracao-validadores-pesquisa/auditoria.json).
+
+**Não executado:** suíte completa, demais focais de gameplay, percurso Chrome e testes manuais/físicos. Nenhuma cobertura desses testes ou aprovação visual é presumida. O jogo público continua na fonte `d976d655c233321d654b989bdb1aec4c8459406c`; os commits posteriores de documentação/ferramentas não mudam seu runtime. M02/QUALIDADE-01 continuam abertos. Detalhes da manutenção original e suas evidências seguem abaixo.
+
 Estado: **validadores recuperados para o estado atual**. Isto não aprova a suíte inteira nem substitui testes manuais.
 
 Base: `origin/develop` em `f0c6f75`, branch `feature/qualidade-validadores`. Nenhuma outra branch remota altera estes arquivos.
@@ -20,7 +32,7 @@ Os dois validadores misturam dois tipos de verificação:
 1. **Contratos vigentes:** quadros, limites do atlas, apoios das armas, arma recolhida em conjuração e item, seções e imagens da narrativa, paginação, contatos do Gate, folhas de caminhada.
 2. **Guardas de escopo da entrega:** "o arquivo X não mudou desde o commit Y". Foram escritas para provar que M01-10 (base `a61977b`/`8137dac`) e M01-18 (base `0a0106e`) não mexeram em outros sistemas.
 
-Todas as falhas eram do tipo 2. Entregas integradas posteriores ampliaram os mesmos arquivos de forma legítima. Nenhuma falha veio de um contrato vigente quebrado, e **nenhum defeito funcional foi encontrado**.
+As falhas reproduzidas decorreram de expectativas históricas desatualizadas: guardas de escopo e contratos anteriores à expansão do elenco/atlas. As expectativas atuais foram conferidas contra as entregas integradas. **Nenhum defeito de runtime foi identificado por estas verificações**, que não equivalem à suíte completa ou a uma avaliação funcional integral.
 
 | Validador | Expectativa antiga | Estado atual comprovado | Atualização |
 | --- | --- | --- | --- |
@@ -37,7 +49,7 @@ Todas as falhas eram do tipo 2. Entregas integradas posteriores ampliaram os mes
 | narrativa | Map008 com 241 eventos | 281: os refúgios 241–280 (`ArenaRecovery`) | os eventos 236–240 continuam sendo os contatos do Gate, e só eles têm essa nota |
 | narrativa | `MapInfos` idêntico | mapas novos acrescentados | toda entrada antiga continua idêntica (o nome do mapa 8 já era normalizado) |
 
-As guardas presas a `f0c6f75` têm o mesmo papel das originais: qualquer mudança futura nesses arquivos faz o validador falhar. Para atualizar essa base, é preciso revisar o diff e registrar a nova base aqui. Nenhuma asserção foi removida ou ignorada.
+As guardas presas a `f0c6f75` têm o mesmo papel das originais: qualquer mudança futura nesses arquivos faz o validador falhar. Para atualizar essa base, é preciso revisar o diff e registrar a nova base aqui. As verificações de contratos foram mantidas; as guardas históricas foram atualizadas de forma explícita conforme a tabela, sem ignorar falhas para obter aprovação.
 
 ## Depois
 

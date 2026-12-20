@@ -1,0 +1,7 @@
+{
+  "exit": 0,
+  "stdout": "PASS fang reference research {\"raw\":[576,320],\"voxel\":[4,2],\"mv\":[288,9],\"northFace\":\"MAP1 0x1515 = MSU (LEVELUP) at (4,1)\"} torchpst.dfa@8,2 torchpst.dfa@4,7 torchpst.dfa@7,7 equipmen.img@2,4\n",
+  "stderr": "",
+  "existingResultMatched": true,
+  "scope": "Rechecked existing original data/local extractions only; no new visual research, DOSBox observation or runtime change."
+}

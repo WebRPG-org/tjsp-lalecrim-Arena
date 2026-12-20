@@ -1,0 +1,22 @@
+{
+  "base": "f0c6f751150e829e802e96358afb961e2e4cc19c",
+  "tree": "946e9dea5e154932f4babaadad25032a3eff198c",
+  "node": "v24.24.0",
+  "results": [
+    {
+      "file": "tools/validate-battle-motion.cjs",
+      "exit": 0,
+      "durationMs": 589,
+      "stdout": "PASS16 identities/18 enemies, documented frame counts/atlas bounds, approved R02 bytes/profiles preserved, variable timings, separate grips, stowed cast/item, canonical16 baseline/14 preserved, equipment extensions audited; engine unchanged since 8137dac, rules at audited baseline.\n",
+      "stderr": ""
+    },
+    {
+      "file": "tools/validate-narrative.cjs",
+      "exit": 0,
+      "durationMs": 8136,
+      "stdout": "PASS 126 pagination cases;32 canonical plugin records preserved in order; engine/resources/races/loot tables/approved battle assets preserved;17 walk sheets;14 narrative images; native Gate area and original topology\n",
+      "stderr": ""
+    }
+  ],
+  "limits": "Only these two validators; no full suite or manual/gameplay approval."
+}
