@@ -1,0 +1,47 @@
+{
+  "base": "678a5fc2154240b0ceaaa147e98f90be2c8bd2b4",
+  "branch": "feature/m02-fang-ramo-seco-norte",
+  "runtimeFilesByteIdentical": 517,
+  "runtimeDiffEmpty": true,
+  "sourceReadbacks": 2,
+  "sourceOutputIdentical": true,
+  "matrixChangesOnly": [
+    "levels[1].geometryTriage.northDryBranchReview",
+    "levels[1].geometryTriage.remainingSourceInventory.omittedDryPatches.reason"
+  ],
+  "allPreviousMatrixGeometryEventsContentPreserved": true,
+  "previousTotalDryPending": 34,
+  "currentTotalDryPending": 34,
+  "northDryPending": 17,
+  "northBoundaryEdges": 36,
+  "otherBranchInvestigated": false,
+  "otherWorktreesUnchanged": 77,
+  "visualProposalsKeptSeparate": 13,
+  "originalGameplayObserved": false,
+  "nativeSavesLoadedOrChanged": false,
+  "mapRebuildsRun": 0,
+  "browserOrCampaignTestsRun": false,
+  "reasonNoFunctionalTests": "No runtime/geometry/state changes; this delivery is a localized evidence diagnosis",
+  "manualTests": "postponed",
+  "balance": "M02-BAL pending",
+  "pagesPublished": false,
+  "resumptionValidation": {
+    "recordedSourceEvidenceReused": true,
+    "sourceReadbacksRepeated": false,
+    "sourceScriptSyntaxChecked": true,
+    "boundaryEdgesRecomputedFromRecordedCells": 36,
+    "heightArithmeticMatchesRecordedTables": true,
+    "localNewSectionLinksChecked": 3,
+    "runtimeFilesByteIdentical": 517,
+    "onlyReviewMetadataAddedToMatrix": true,
+    "otherWorktreesHeadStatusIdentical": 77,
+    "otherObservedWorktreeChanges": [],
+    "columnBranch": {
+      "name": "feature/opcional-hammerfell39-coluna",
+      "sha": "3c5ea8cb154aa9d55369db51eb9f97316621fb8a",
+      "worktreeStatus": "",
+      "incorporated": false
+    },
+    "visualProposalsStillSeparate": 13
+  }
+}
