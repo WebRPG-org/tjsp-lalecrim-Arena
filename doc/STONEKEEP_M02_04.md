@@ -1,5 +1,22 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Quatro tesouros de A3 — integração focal
+
+Base develop `212014a`, branch `feature/m02-stonekeep-a3-tesouros`. Testes manuais continuam adiados, sem aprovação presumida. A releitura do MIF instalado e o vínculo de STKEEP1.INF confirmam três pilhas ITEM6/TREASRE3 e uma ITEM4/TREASRE1: não foram usadas fontes incertas, a chave opcional ou o pergaminho. [Dados e hashes](evidencias/stonekeep-a3-tesouros/fontes.json).
+
+| MIF base zero | Recurso / tipo | Map015 (X,Y) | Evento | ID lógico (prefixo `MQ02.stonekeep.treasure.`) |
+| --- | --- | --- | --- | --- |
+|21,4 |TREASRE3.IMG / ITEM6 |207,15 |837 |21.4 |
+|12,5 |TREASRE3.IMG / ITEM6 |234,18 |838 |12.5 |
+|11,13 |TREASRE1.IMG / ITEM4 |237,42 |839 |11.13 |
+|16,13 |TREASRE3.IMG / ITEM6 |222,42 |840 |16.13 |
+
+Transformação preservada: `MV X=3+3*(89-MIF X), MV Y=3+3*MIF Y`. O gerador anexa os quatro eventos **depois** dos tesouros/refúgios anteriores: eventos0–836, inclusive tesouros813–830 e refúgios831–836, permanecem iguais. Total **18→22/22 fontes inventariadas**; `provisionsPending.treasures=[]`. [Matriz de acessos atualizada](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json). Os 180 contatos alcançáveis,70 portas, água, terreno, quest e recibos mantêm seus contratos. Acessos de A3 reutilizam as passagens inferiores já integradas, sem abrir novos volumes.
+
+Usam o sprite comum de tesouro e o componente de coleta atuais. Adaptação mantida: tabela compartilhada vigente, pelo menos um retorno, reserva variável de2–8moedas quando a rolagem vier vazia; não são recompensas históricas específicas dessas quatro pilhas. O recibo `container/<ID lógico>` apaga a fonte ao coletar, carregar ou reentrar; respawn de inimigos não apaga recibos. O hook existente de carregamento acrescenta os eventos ausentes a saves anteriores, sem mudar formato/namespace ou arquivos pessoais. Os assets e as tabelas não foram alterados.
+
+**Verificação focal aprovada tecnicamente:** acesso/interação das quatro fontes por caminhada nativa acelerada, teclado e um clique; reserva controlada nos extremos2/8; repetição de comandos/recibos sem concessão; salvar/carregar antes/depois de cada coleta; caminhada de retorno, reentrada e respawn controlado de inimigos sem restaurar tesouros; save nativo produzido pelo build anterior completo e duas reconstruções estáveis. [Resultado](evidencias/stonekeep-a3-tesouros/resultado.json) · [Escopo preservado](evidencias/stonekeep-a3-tesouros/escopo.json) · [Preparação e falhas do teste](evidencias/stonekeep-a3-tesouros/tentativas.json). Chrome159.0.8154.110, servidor próprio e perfil descartável; saves16–19 só nesse perfil. O save anterior foi gerado nesta execução pelo build212014a, não é arquivo arquivado de partida antiga. O grafo global180/70 foi reutilizado, com terreno/eventos anteriores idênticos; apenas os caminhos necessários às novas fontes foram percorridos na execução final. Nenhuma suíte completa ou aprovação de variedade/equilíbrio é inferida. **M02-BAL e avaliação manual permanecem pendentes.** O refúgio MIF(50,60), a função da chave de ferro opcional, a porta relatada sem localização e as alturas/diagonais ainda incertas permanecem fora do recorte. Sem Pages, tag/release ou conclusão de Stonekeep/M02.
+
 ## Acessos finais A3/C3 — 13/12/2026
 
 Implementação `3018b99`, na feature `feature/m02-stonekeep-acessos-a3-c3`; promoção pelo Git Flow após as verificações abaixo. Sem Pages, tag/release ou incorporação da branch paralela de equipamentos nesta entrega.
@@ -66,7 +83,7 @@ A auditoria abre cada porta a partir de um lado já alcançável e respeita as f
 
 ### Provisões, saves e verificação
 
-Os **18 eventos de tesouro existentes** (contagem conferida nos arquivos, corrigindo o resumo histórico de 17) correspondem aos ITEM2–8 de STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. Usam a tabela aprovada de tesouros e a reserva de 2–8 moedas quando a rolagem vier vazia. O recibo é individual por coordenada. Os baús usam a interação de tesouro existente, sem fechadura específica de baú. As quatro posições de A3 (21,4),(12,5),(11,13),(16,13) agora têm acesso geométrico, mas **continuam sem eventos de coleta**: são 22 posições inventariadas, 18 eventos funcionais. Esta correção não adiciona loot nem desloca IDs de refúgios. A chave de ferro de MIF (40,30) continua opcional e seu vínculo com uma fechadura específica segue sem confirmação.
+Os **22 eventos de tesouro existentes** correspondem às22 posições ITEM2–8 inventariadas em STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. A base anterior tinha18 eventos; os quatro de A3 foram anexados como837–840, sem deslocar fontes ou refúgios anteriores. Usam a tabela vigente e a reserva de2–8moedas quando a rolagem vier vazia, com recibo individual por coordenada. Baús conservam a interação existente, sem fechadura específica. [Delta de A3](#quatro-tesouros-de-a3--integração-focal). A chave de ferro MIF(40,30) continua opcional, sem vínculo específico de fechadura confirmado.
 
 Seis plataformas secas acessíveis do tipo 0x1808 usam o descanso autorizado. MIF (50,60) é o sétimo candidato e aguarda comprovação de acesso. Recuperação ocorre por interação e preserva derrotas, quest e recibos. Balanceamento de provisões e encontros fica para depois do teste integrado.
 

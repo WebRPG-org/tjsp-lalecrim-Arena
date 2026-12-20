@@ -1,0 +1,268 @@
+{
+  "base": "212014a622492d407ec52cb11027322b222888cb",
+  "browser": "159.0.8154.110",
+  "url": "http://127.0.0.1:52189/",
+  "before": 18,
+  "after": 22,
+  "additions": [
+    {
+      "id": "MQ02.stonekeep.treasure.21.4",
+      "eventId": 837,
+      "x": 207,
+      "y": 15,
+      "sourceOriginal": [
+        21,
+        4
+      ],
+      "sourceFlat": "TREASRE3.IMG"
+    },
+    {
+      "id": "MQ02.stonekeep.treasure.12.5",
+      "eventId": 838,
+      "x": 234,
+      "y": 18,
+      "sourceOriginal": [
+        12,
+        5
+      ],
+      "sourceFlat": "TREASRE3.IMG"
+    },
+    {
+      "id": "MQ02.stonekeep.treasure.11.13",
+      "eventId": 839,
+      "x": 237,
+      "y": 42,
+      "sourceOriginal": [
+        11,
+        13
+      ],
+      "sourceFlat": "TREASRE1.IMG"
+    },
+    {
+      "id": "MQ02.stonekeep.treasure.16.13",
+      "eventId": 840,
+      "x": 222,
+      "y": 42,
+      "sourceOriginal": [
+        16,
+        13
+      ],
+      "sourceFlat": "TREASRE3.IMG"
+    }
+  ],
+  "checks": [
+    "Previous complete build save: old source remains erased; new events hydrated; native state/receipts preserved without save-format or namespace change.",
+    "Each source walked to and activated; guaranteed fallback endpoints 2/8, command/receipt repetition, before/after native save-load, return walk, reentry and enemy respawn do not restore treasures."
+  ],
+  "graph": {
+    "reused": "stonekeep-acessos-finais-v01/depois.json:180 contacts/70 doors; unchanged geometry and prior events verified structurally",
+    "positions": [
+      {
+        "position": [
+          207,
+          15
+        ],
+        "reachable": true
+      },
+      {
+        "position": [
+          234,
+          18
+        ],
+        "reachable": true
+      },
+      {
+        "position": [
+          237,
+          42
+        ],
+        "reachable": true
+      },
+      {
+        "position": [
+          222,
+          42
+        ],
+        "reachable": true
+      }
+    ],
+    "opened": [
+      "stonekeep.access.door.mif39.44",
+      "stonekeep.b3.door.mif29.42",
+      "stonekeep.b3.door.mif21.42",
+      "stonekeep.b3.door.mif18.31"
+    ]
+  },
+  "walks": [
+    {
+      "start": [
+        153,
+        15
+      ],
+      "end": [
+        207,
+        15
+      ],
+      "steps": 376,
+      "swimming": 114,
+      "through": false,
+      "opened": [
+        "stonekeep.access.door.mif39.44",
+        "stonekeep.b3.door.mif29.42",
+        "stonekeep.b3.door.mif21.42",
+        "stonekeep.b3.door.mif18.31"
+      ]
+    },
+    {
+      "start": [
+        207,
+        15
+      ],
+      "end": [
+        234,
+        18
+      ],
+      "steps": 34,
+      "swimming": 0,
+      "through": false,
+      "opened": []
+    },
+    {
+      "start": [
+        234,
+        18
+      ],
+      "end": [
+        237,
+        42
+      ],
+      "steps": 27,
+      "swimming": 6,
+      "through": false,
+      "opened": []
+    },
+    {
+      "start": [
+        237,
+        42
+      ],
+      "end": [
+        222,
+        42
+      ],
+      "steps": 77,
+      "swimming": 6,
+      "through": false,
+      "opened": []
+    },
+    {
+      "start": [
+        222,
+        42
+      ],
+      "end": [
+        153,
+        15
+      ],
+      "steps": 396,
+      "swimming": 114,
+      "through": false,
+      "opened": []
+    }
+  ],
+  "collections": [
+    {
+      "id": "MQ02.stonekeep.treasure.21.4",
+      "eventId": 837,
+      "received": [
+        {
+          "kind": "gold",
+          "quantity": 2,
+          "category": "gold",
+          "rare": false,
+          "origin": "MQ02.stonekeep.treasure.21.4"
+        }
+      ],
+      "method": "native keyboard",
+      "saveBeforeAfter": true,
+      "repeatedCommandsUnchanged": true
+    },
+    {
+      "id": "MQ02.stonekeep.treasure.12.5",
+      "eventId": 838,
+      "received": [
+        {
+          "kind": "gold",
+          "quantity": 8,
+          "category": "gold",
+          "rare": false,
+          "origin": "MQ02.stonekeep.treasure.12.5"
+        }
+      ],
+      "method": "native click",
+      "saveBeforeAfter": true,
+      "repeatedCommandsUnchanged": true
+    },
+    {
+      "id": "MQ02.stonekeep.treasure.11.13",
+      "eventId": 839,
+      "received": [
+        {
+          "kind": "gold",
+          "quantity": 2,
+          "category": "gold",
+          "rare": false,
+          "origin": "MQ02.stonekeep.treasure.11.13"
+        }
+      ],
+      "method": "native keyboard",
+      "saveBeforeAfter": true,
+      "repeatedCommandsUnchanged": true
+    },
+    {
+      "id": "MQ02.stonekeep.treasure.16.13",
+      "eventId": 840,
+      "received": [
+        {
+          "kind": "gold",
+          "quantity": 8,
+          "category": "gold",
+          "rare": false,
+          "origin": "MQ02.stonekeep.treasure.16.13"
+        }
+      ],
+      "method": "native keyboard",
+      "saveBeforeAfter": true,
+      "repeatedCommandsUnchanged": true
+    }
+  ],
+  "respawn": {
+    "id": "stonekeep.passage.skeleton.01",
+    "before": {
+      "areaId": "stonekeep",
+      "questSpecific": false,
+      "defeated": true,
+      "generation": 0
+    },
+    "after": {
+      "areaId": "stonekeep",
+      "questSpecific": false,
+      "defeated": false,
+      "generation": 1
+    }
+  },
+  "historicalBuildSave": {
+    "sourceCommit": "212014a622492d407ec52cb11027322b222888cb",
+    "generatedDuringRun": true,
+    "archivedFile": false,
+    "compressedSaveSha256": "c2535be6fff6103b02b9196033814d3c92ab048c2a4ab5392be9586fa532323b",
+    "directSameNamespace": true
+  },
+  "reconstruction": {
+    "runs": 2,
+    "stableFiles": 514
+  },
+  "errors": [],
+  "missing": [],
+  "limits": "Controlled campaign fixture and freshly generated previous-build save; no archived/personal saves. Patrols paused; focal paths open only necessary doors from reachable sides with native APIs; walks accelerated using native movement. Full graph evidence reused, not a new whole-dungeon audit. Loot RNG endpoints forced only in the test, not a balance/variety assessment. Respawn uses explicit area-complete fixture. No full campaign or owner manual approval."
+}
