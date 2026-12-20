@@ -1,0 +1,23 @@
+{
+  "attempts": [
+    {
+      "result": "fixture-preparation failure",
+      "detail": "Initial campaign fixture lacked MQ01 cell receipt/continuation ledger; ready timeout. Corrected only test setup to native compatible quest/continuation state."
+    },
+    {
+      "result": "input synchronization assertion",
+      "detail": "No receipt observed immediately after input; strengthened readiness/message/receipt waits. No production diagnosis or gameplay change inferred."
+    },
+    {
+      "result": "focal harness synchronization",
+      "detail": "After necessary door transition, native events needed refresh before inspecting final through flags. Added refresh only to test helper, as in existing coverage helper."
+    },
+    {
+      "result": "native click synchronization",
+      "detail": "Second source stayed uncollected after zero-duration automated mouse down/up. Canvas-to-map coordinates now asserted and press held 120ms across MV updates; the corrected native click passed in the final run. No gameplay code changed."
+    }
+  ],
+  "repetitionReason": "Reruns restricted to this new focal test after the reported harness failures; no complete suite or existing unrelated tests repeated.",
+  "ownerTests": "Deferred; no inferred approval",
+  "runtimeFixForTests": false
+}
