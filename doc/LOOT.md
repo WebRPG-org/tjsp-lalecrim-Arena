@@ -141,3 +141,21 @@ Base: `origin/develop` `8b76f85ecff0e09f7994e797b02268d8829c96f1`, branch `featu
 | **Adaptação atual do Arena** | `data/ArenaLoot.json`, inimigo 2: ouro 19%/2–20 (sorteio único, qualquer inteiro); `gearChance` 25% → Adaga (`Weapons` 1) ou Couraça de couro (`Armors` 1); poções 8% (Cura/Restaurar poder/Vigor, pesos 3/1/2); livro 1% (Cura ou Dardo de fogo); variantes raras retiradas; `source: "Monsters p.6: gold19%/2-20, low-quality item25%; remaining conversions provisional."`. `ArenaQuests.json` usa `treasureTableEnemyId: 2`: os tesouros reutilizam esta tabela. |
 | **Divergência comprovada** | Nenhuma contra a fonte confirmada: 19%/2–20 e 25% de item batem com a UESP. Poções 8% e livro 1% já estão registrados como adaptação do projeto, não como dado original. |
 | **Pontos para revisão futura** | (1) Poção e livro não têm sustentação na fonte e, pela regra de nível do OpenTESArena, não ocorreriam no goblin original; decidir em REF04/REF05-C se continuam como adaptação. (2) Couraça de couro não está entre adaga/cajado/broquel do comentário do OpenTESArena; não confirmado no original. (3) Ouro em qualquer inteiro versus múltiplos de 2: diferença menor, só com confirmação. (4) Qualquer ajuste nesta tabela também muda os tesouros que a usam por referência. Nenhuma mudança proposta sem confirmação dos bytes (verificação no ACD.EXE descrita na seção comum). |
+
+### Esqueleto (`Enemies` 4)
+
+Base: `origin/develop` `8b76f85ecff0e09f7994e797b02268d8829c96f1`, branch `feature/qualidade-ref05-drops-esqueleto`. Consultas em 20/12/2026.
+
+| Tipo | Registro |
+| --- | --- |
+| **Fontes e localização** | `doc/wiki/Arena_Monsters…pdf` pp.17–18 (já citada em SKELETON_M02.md); [Arena:Monsters](https://en.uesp.net/wiki/Arena:Monsters), entrada *Skeleton*; [Arena:Skeleton](https://en.uesp.net/wiki/Arena:Skeleton); [Arena talk:Monsters](https://en.uesp.net/wiki/Arena_talk:Monsters), seções *Skeleton*, *Conflicting In Game Data* e *Monster Loot Chance and no corpse*; Player's Guide PDF88/impresso 80 já citado em SKELETON_M02.md; seção comum (branch do rato). |
+| **Fato confirmado** | UESP: Vida 25–45, dano 2–16, EXP Vida×15+250 (625–925), metade do dano de adagas, espadas, machados e arcos. Linha *Loot* **vazia**, apenas "(?)" para *Pages Missing Data*; página individual idêntica. Discussão da UESP trata só de EXP (média observada 856,5 em 23 vitórias, Kalevala 2011) e não de loot. Sem nível informado. |
+| **Pode deixar loot?** | **Não confirmado.** Nenhuma fonte consultada afirma nem nega. |
+| **Corpo** | A nota do Codex Scientia citada na discussão lista quem "vaporize after being killed" (fantasmas, wraith, homunculus, firedaemon, vampiro, lich); **o esqueleto não aparece**. Interpretação: provavelmente deixa corpo revistável, mas a tabela `CreatureHasNoCorpse` não foi lida. Não confirmado. |
+| **Categorias, ouro e quantidade** | Não confirmados. Haveria um registro de quatro bytes na tabela genérica, de valor não publicado. A quantidade de ouro dependeria do nível da espécie, desconhecido. |
+| **Equipamentos, materiais, livros, poções** | Não confirmados. A espada do sprite **não** foi usada como evidência de drop. |
+| **Condições** | Segundo OpenTESArena, só o nível fixo da espécie (item mágico/poção > 2; arma/armadura mágica > 6). EXP alta não permite deduzir o nível. |
+| **Específica ou genérica** | Valores específicos da espécie em tabela/algoritmo genéricos. |
+| **Adaptação atual do Arena** | `data/ArenaLoot.json`, inimigo 4: todas as chances 0, `difficulty: "campaign exemplar; item/gold loot unknown, deliberately empty"`; `Enemies.json` 4: `gold` 0, EXP 50 (adaptação, não a fórmula original). SKELETON_M02.md já registra o vazio como decisão provisória por loot desconhecido. Esqueletos aparecem em vários encontros de Stonekeep, então uma mudança futura afetaria a economia da dungeon. |
+| **Divergência comprovada** | Nenhuma. |
+| **Ponto para revisão futura** | Ler o registro do esqueleto em 0x37605, seu nível em 0x3E669 e `CreatureHasNoCorpse` no ACD.EXE, com o alinhamento de índice descrito na seção comum. Até lá, manter o vazio como provisório e não como ausência comprovada. |
