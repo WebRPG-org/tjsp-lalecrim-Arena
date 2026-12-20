@@ -1,0 +1,505 @@
+{
+  "base": "8b76f85ecff0e09f7994e797b02268d8829c96f1",
+  "runtimeFilesVerifiedByteForByte": 514,
+  "runtimeChanges": [],
+  "mapDataEventsConfigUnchanged": true,
+  "treasuresA3NotReimplemented": true,
+  "refugesBefore": 6,
+  "refugesAfter": 6,
+  "encounters": 180,
+  "doors": 70,
+  "treasures": 22,
+  "toolSha256": "38169b6401d9d9d05385cc55e02bccbd8b4e7b5e996a2fa8718b105e07b1179a",
+  "worktrees": [
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena",
+      "head": "5e340caa1f2ab7ed593ac2bbf0abbd3f957b7b91",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/consulta-habilidades/Arena",
+      "head": "4b6194fa68303bdf4c0fdda02849379a655792a5",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-fang-geometria/Arena",
+      "head": "159c9e2853b93398cb20cb02f40fd258465f0a4a",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-favoritos-adagas/Arena",
+      "head": "a2bf25259517d5a80e7d2d1939e38f4eecbf8931",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-favoritos-pages/Arena",
+      "head": "d976d655c233321d654b989bdb1aec4c8459406c",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-quality-pages/Arena",
+      "head": "205e472cae9f146af6514963b0601e26d232774b",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-quatro-testes/Arena",
+      "head": "10a6df84f3bc603465a04024b09c0e8a40da924f",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/m02-validadores-pesquisa/Arena",
+      "head": "9bf262f2d410200f5e8f562cd8b3daf590fc74e6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-analise-menu/Arena",
+      "head": "e25e9a51cb69e57da6bacba558a35d82ccbd521c",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-aranha-geracoes/Arena",
+      "head": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-arma-maos/Arena",
+      "head": "98b6588dbcba7ca71b873ece249759fa6c2a2ea6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-avisos-quests/Arena",
+      "head": "be5cd5f52730eb154e8636b6fd609b92a4e44853",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-blocos-narrativos/Arena",
+      "head": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-composicao-narrativa/Arena",
+      "head": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-contraste-pisos-stonekeep/Arena",
+      "head": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-destaque-loot/Arena",
+      "head": "ebcca51b75c3b13decfbc29eb3691006893755e4",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-equipamentos/Arena",
+      "head": "992749c1fdd0fc4f9cc2395075caa59b647c7c0b",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-estado-operacional/Arena",
+      "head": "7227130be135b9d709f86b70322e6e4eea72d6ee",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-estocada-adaga/Arena",
+      "head": "bf4d794f4ca0a260159529067c046c7603e59a63",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-favoritos-atalhos/Arena",
+      "head": "d70072285114e1ab64b5852f6090b0242a55c70f",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-fundo-batalha-imperial/Arena",
+      "head": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-janela-desktop/Arena",
+      "head": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-paleta-menus/Arena",
+      "head": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-pesquisa-fang-lair/Arena",
+      "head": "791cf4ea1abc5e99fa91e735c13662d1ee253ca7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-porta-inicial-shift-gate/Arena",
+      "head": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-porta-lateral/Arena",
+      "head": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-prototipo-menu/Arena",
+      "head": "529350a274c5dedddb8ada58397c13951e985475",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-retratos-raciais/Arena",
+      "head": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-revisao-loot/Arena",
+      "head": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-tela-atributos/Arena",
+      "head": "ff3fece121ab4b85a2b91ec95aacf8da9e68dafd",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-grupos-locais/Arena",
+      "head": "a515162338ebf9182d4582873243749815090af7",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-habilidades/Arena",
+      "head": "5066931076b760feebe203cc6415ea7cf45b4be3",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-inventario/Arena",
+      "head": "1bd0393c0c7e38f394bc4dbb6d19b71b096c7ef9",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-teste-persistencia/Arena",
+      "head": "61464191d43ec6b0120466f39bc9faeb12285499",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-titulo-modernizacao/Arena",
+      "head": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-transicao-descanso/Arena",
+      "head": "2dd57bd4dc27c81628a3d0f1e81bf896554e9d93",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/qualidade-validadores/Arena",
+      "head": "d6e017209f111cdccef77e47b7c1f153eb38c1b4",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "C:/Users/hplea/.codex/worktrees/roteiro-avaliacao-qualidade/Arena",
+      "head": "404818bd19bb6f26b210cf4c79cd4d0dc2c28d16",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/m01-delivery-source",
+      "head": "e407a69193e168c6c1a160ab5809b1781b4a6478",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/m02-tilesets/fang-stage",
+      "head": "fd2b382cb79b24d24ae6cdbcc5988adc38198f87",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-fang-ilha-7798d59",
+      "head": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-fang-oeste-d4f1d40",
+      "head": "d4f1d400f5e2d9a2f5f106900e5cc0eb1ab1fce1",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-fang-primeiro-d783e99",
+      "head": "d783e99ad8b4fb50968da8d3a1acb3153fee5ea9",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-gate-level2",
+      "head": "42e36b0ecf7dc391179ea55449b89fa626d1e9ef",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-hammerfell-d04cc5a",
+      "head": "d04cc5a8a65ca18796dd196dfd097faf4e4aaf7d",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-inn-0d8f209",
+      "head": "0d8f2095257ca5e5f4ffd2cbdb3f140d493b61a3",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-m02-cenario-2c53bd0",
+      "head": "2c53bd0dc55a5f7e67a0587618ff0060766b3700",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-mq02-0bbc74c",
+      "head": "0bbc74ccb2889bf33ced31dcca13e92742e3964c",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-mq02-assets-01f9915",
+      "head": "01f9915657329d47c922a1d1c78583bb625d3698",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-mq02-package-check",
+      "head": "f78de8d3e4c138c9eacf00c622e1721940b79781",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-normalization-check",
+      "head": "e407a69193e168c6c1a160ab5809b1781b4a6478",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-npc-dialogues-a38f390",
+      "head": "a38f39082fb0a0f535c495ffd3158128b9079891",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-policy-rc1-check",
+      "head": "e407a69193e168c6c1a160ab5809b1781b4a6478",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rc1-infra",
+      "head": "78505cc481e74eb0f262e23ca0b5cc84656a81f9",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-architecture-93adf9a",
+      "head": "93adf9a730a258e17604a19b7b79f67a2198bb8d",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-decor-bcf3d3c",
+      "head": "bcf3d3c63d1b0536860af1a4c5b52d02ddd82411",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-decor-fcd6601",
+      "head": "fcd66011e448637d5f10ea9a5008b0802da0d672",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-directions-3234adc",
+      "head": "3234adc4b06b9ea7d90a23d7c6bb0e1bf9b790d4",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-ec6ad3c",
+      "head": "ec6ad3c3aec7a69937f1d23605b592b5f8599d51",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-fonte-3070ee2",
+      "head": "3070ee2c078d1515c2b8c4e1202b02a8fbc24063",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-fonte-3070ee2-lf-recipe",
+      "head": "3070ee2c078d1515c2b8c4e1202b02a8fbc24063",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-interiors-1339e2a",
+      "head": "1339e2aa07a9b04282509e84b97c43c7c7c1f30d",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-lateral-3741159",
+      "head": "37411592b0cdd1f34f874e5d89ad6cf93e9019c0",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-progression",
+      "head": "2f3686e9bb3a4b039216e8a3b3711ef6554f5a44",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-rihad-short-64f727b",
+      "head": "64f727b258c2f7c0aa1ae733659afad9137f0ada",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena/tmp/pages-world-7597fd7",
+      "head": "7597fd7de672132c866947a961ea335b5e874264",
+      "modifiedFiles": 0,
+      "preserved": true
+    },
+    {
+      "path": "D:/RPG Maker MV/Projects/Arena-worktrees/m02-stonekeep-a3-tesouros",
+      "head": "42f9e83e3ef713fd535a3f05da5b9328f9c4ba07",
+      "modifiedFiles": 0,
+      "preserved": true
+    }
+  ],
+  "excluded": [
+    {
+      "ref": "origin/feature/qualidade-fundo-batalha-imperial",
+      "sha": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-contraste-pisos-stonekeep",
+      "sha": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-retratos-raciais",
+      "sha": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-porta-lateral",
+      "sha": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-porta-inicial-shift-gate",
+      "sha": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "sha": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-composicao-narrativa",
+      "sha": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-paleta-menus",
+      "sha": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-prototipo-menu",
+      "sha": "529350a274c5dedddb8ada58397c13951e985475",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-titulo-modernizacao",
+      "sha": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-blocos-narrativos",
+      "sha": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-revisao-loot",
+      "sha": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "ancestor": false
+    },
+    {
+      "ref": "origin/feature/qualidade-janela-desktop",
+      "sha": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "ancestor": false
+    }
+  ],
+  "scope": "Bounded source/geometry diagnosis only, no runtime writes, native browser or DOS traversal, rest/save/load or rebuild; no new state requires migration",
+  "ownerManualTests": "Deferred without inferred approval",
+  "m02Bal": "Pending",
+  "pagesPublished": false,
+  "parallelRemoteBranchesSeen": [
+    {
+      "ref": "origin/feature/qualidade-ref05-drops-rato",
+      "sha": "e3d5d51d4256a8a5b71dc7ad7bd4fa0dfb55355b",
+      "integrated": false
+    },
+    {
+      "ref": "origin/feature/qualidade-ref05-drops-goblin",
+      "sha": "4359d30d4c903b3763a78af9d7b167f0a5ea8fe0",
+      "integrated": false
+    },
+    {
+      "ref": "origin/feature/qualidade-ref05-drops-esqueleto",
+      "sha": "15911f42919275f092506b421710e02baf4079e6",
+      "integrated": false
+    }
+  ]
+}
