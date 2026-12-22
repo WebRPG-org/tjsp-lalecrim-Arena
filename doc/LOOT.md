@@ -61,6 +61,8 @@ Aplicar a linguagem visual de INTERFACE.md: ícones, descrições e quantidades 
 
 A coleta é automática. Conceder os resultados uma única vez e informar o conteúdo recebido, ocultando slots vazios. O momento exato do cálculo, a apresentação por inimigo ou consolidada por batalha e o tratamento de eventual limite de inventário serão detalhados na feature. A interface deve respeitar as regras de acesso rápido sem presumir uma modalidade de coleta.
 
+**Direção futura confirmada, ainda não implementada:** [HUM-F04–06 e decisões abertas](HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído) planejam loot no corpo, coleta parcial, persistência entre mapas/saves e remoção no reset com proteção de itens de quest. Isso exige tarefa própria para substituir a coleta automática e validar concessão, saldo, recibos, compatibilidade e reset. Corpo originalmente sem loot e mecanismo de preservação dos itens de quest continuam indefinidos. **Coleta, tabelas, chances, quantidades e recompensas atuais permanecem intactas.** Não foi atribuído marco ou autorizado implementar por esta integração.
+
 Ao implementar, garantir que reabrir a interface ou repetir uma interação não recalcule indevidamente o mesmo loot nem conceda a mesma recompensa mais de uma vez.
 
 ## Critérios de aceitação

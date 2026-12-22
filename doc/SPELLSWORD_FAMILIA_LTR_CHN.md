@@ -2,9 +2,11 @@
 
 22/12/2026. Branch `feature/opcional-hammerfell39-mage-pesquisa`, base `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Documento independente, restrito ao Spellsword do piloto da dungeon 39. Nenhuma imagem, prancha, dado do jogo, ficha ou asset foi criado ou alterado.
 
-**Conclusão:** a amostra CHN representa uma **variante possível**. Não há evidência de incompatibilidade. Pela leitura do código, o Spellsword sempre aparece em couro ou em malha, e o couro é o caso padrão. O grau de certeza é alto quanto à regra e nulo quanto à frequência em jogo, que não foi observada.
+**Conclusão:** a amostra CHN representa uma **variante possível**. Não há evidência de incompatibilidade. No caminho de criação analisado estaticamente, o Spellsword recebe couro ou malha; couro é o valor inicial. O grau de certeza é alto quanto à interpretação dessa regra, sem frequência observada em jogo. Não extrapolar para caminhos não examinados ou apresentar CHN como exclusiva.
 
 Este documento orienta uma decisão posterior. **Não autoriza corrigir, substituir ou regenerar a v02.** A escolha de manter a v02 em malha, já registrada na branch do Spellsword, não é reaberta aqui.
+
+**Consolidação:** Spellsword v02 está na branch separada `feature/opcional-hammerfell39-spellsword-v02`, commit `c653c9d63dc43d55e3611b937e3ecf05e2c1f27e`, candidata e aguardando avaliação visual. Ela não foi incorporada nesta integração, e seus arquivos permaneceram intactos. LTR continua apenas possibilidade para planejamento posterior. Os anexos desta pesquisa foram revistos quanto à consistência; não se reproduziu a leitura do executável nesta tarefa nem se observou uma partida original.
 
 ## Evidências dos arquivos originais
 
@@ -70,10 +72,10 @@ A wiki local é compatível com a regra: o conjunto inimigo pode ser de malha ou
 
 ## Diferenças em relação à conferência anterior
 
-A branch `feature/opcional-hammerfell39-spellsword-amostra` (commits `95894c3` e `17f5a1b`) foi lida e não foi alterada. A regra geral coincide. Diferenças:
+A conferência autoral registra a consulta à branch `feature/opcional-hammerfell39-spellsword-amostra` (commits históricos citados `95894c3` e `17f5a1b`), sem alterá-la. Essa proveniência foi preservada, sem incorporar a branch de amostras nesta integração. A regra geral coincide. Diferenças:
 
-- Ela deixou em aberto se o nível usado seria 2 ou 1. Neste caminho, o valor comparado é 2; não foi encontrada subtração.
-- As faixas de 11–21% e 79–89% não devem ser citadas como fato. O limite 11 dependeria de um valor 1, que esta leitura não sustenta.
+- Ela deixou em aberto se o nível usado seria 2 ou 1. Neste caminho, a leitura registrada sustenta o valor comparado 2; não foi encontrada subtração.
+- As faixas de 11–21% e 79–89% ficam **superadas como conclusão vigente** pela condição `rand % 100 <= 20` para malha, demais restos para couro, neste caminho. O limite 11 dependia de um valor 1 que a leitura atual não sustenta. Nem a condição nem a contagem de restos é frequência medida ou confirmação da distribuição do PRNG em gameplay.
 - O significado dos códigos de material, antes inferido, foi confirmado pelas listas de nomes.
 - O endereço `0x4f10` daquele registro é um deslocamento no segmento de dados; no arquivo, corresponde a `0x40910`.
 

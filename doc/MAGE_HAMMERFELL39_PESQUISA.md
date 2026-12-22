@@ -4,13 +4,17 @@
 
 **Conclusão:** o Mage do piloto usa a família de sprites **MAG** (manto e capuz). A conclusão vem dos dados e da leitura estática do código do ACD.EXE, não só do OpenTESArena. Não houve observação no jogo original. A [ficha-base](arte/mage-v01/FICHA_BASE.md) e os [prompts](arte/mage-v01/prompts.json) estão prontos para uma primeira amostra de combate.
 
+**Consolidação documental:** esta pesquisa e os complementos de [ataque/conjuração](MAGE_ESTADOS_ATAQUE_CONJURACAO.md), [dano/derrota](HUMANOS_DANO_DERROTA_ORIGINAL.md) e [LTR/CHN](SPELLSWORD_FAMILIA_LTR_CHN.md) foram reunidos sem implementar adaptações. Os registros são resultados do autor sobre o ACD.EXE descompactado de hash `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`; a revisão de integração conferiu consistência entre documentos/anexos, sem reproduzir a leitura do executável nem observar gameplay. A associação MAG, a escolha de ataque por arma e a ligação do corpo pelos INF são interpretações estáticas sustentadas pelos dados registrados, não observações em DOS. A preparação da amostra não constitui autorização de geração nesta entrega.
+
 ## Divisão de responsabilidades
 
 | Quem | Faz |
 | --- | --- |
-| Codex | Imagens, variantes e animações; integração das entregas; consolidação desta divisão nas diretivas centrais |
-| Claude | Lógica, pesquisa e documentação |
-| Responsável | Avaliação visual e decisões de escopo |
+| Codex | Produção de imagens, variantes, animações e integração |
+| Claude | Lógica, pesquisa e documentação em tarefas isoladas |
+| Responsável | Aprovação visual, validação manual e decisões de escopo |
+
+Divisão consolidada na [diretiva operacional](DESENVOLVIMENTO_E_VERSIONAMENTO.md#divisão-de-responsabilidades--diretriz-confirmada). As decisões dadas diretamente ao Claude foram confirmadas pelo responsável como suas; são direcionamento válido, não autorização de implementar nesta integração documental.
 
 Imagem gerada **não pode ser substituída por desenho procedural**. Foi esse o motivo da reprovação da v01 do Spellsword.
 
@@ -56,13 +60,13 @@ Leitura das instruções do ACD.EXE, sem executá-lo. O significado de cada roti
 
 GLOBAL.BSA contém exatamente 18 arquivos, 84 quadros. O prefixo é gênero (0 masculino, 1 feminino) seguido da direção.
 
-| Estado | Arquivos | Quadros | Conteúdo observado |
+| Recurso visual (não comportamento observado em jogo) | Arquivos | Quadros | Conteúdo decodificado registrado pelo autor |
 | --- | --- | --- | --- |
 | Caminhada | `01–05MAGWLK`, `11–15MAGWLK` | 6 por direção | Frente, diagonal frontal, perfil, diagonal traseira e costas. **Mãos vazias** em todos |
 | Ataque sem arma | `01MAGATT`, `11MAGATT` | 3 | Gesto de braços |
 | Ataque com lâmina | `01MAGSWD`, `11MAGSWD` | 3 | Lâmina curta e fina, desenhada no próprio quadro |
 | Ataque com cajado | `01MAGSTF`, `11MAGSTF` | 3 | Vara longa, reta, escura, sem ponteira ou gema |
-| Conjuração | `01MAGSPL`, `11MAGSPL` | 3 | Brilho verde nas mãos, depois explosão amarela e laranja |
+| Recurso denominado SPL, uso em jogo não encontrado | `01MAGSPL`, `11MAGSPL` | 3 | Brilho verde nas mãos, depois explosão amarela e laranja; presença do arquivo não comprova sua execução |
 
 Não há em MAG arquivo de espera, dano, morte, arco ou ataque visto de outras direções.
 
@@ -84,7 +88,7 @@ Consulta ao OpenTESArena, commit `db340fcd27dd`.
 
 - **Escolha da família:** o OpenTESArena usa a armadura **permitida** à classe. A leitura do executável indica a armadura **equipada**. Para o Mage o resultado é o mesmo, porque ele não recebe armadura.
 - **Espera:** usa o quadro 0 da caminhada.
-- **Morte:** usa `DEADBODY.IMG`, corpo único para todos os humanos. O arquivo existe no GLOBAL.BSA; o vínculo não foi localizado no executável.
+- **Morte:** usa `DEADBODY.IMG`, corpo único para todos os humanos. **Atualização pelo complemento:** a ligação no original foi localizada pelo `*ITEM 2` dos INF e pelo caminho DS:C936, não por uma ocorrência do nome no executável. A limitação anterior de vínculo não localizado fica preservada no histórico `5d7a847`; deixou de ser a conclusão vigente. [Dados e leitura estática](HUMANOS_DANO_DERROTA_ORIGINAL.md#como-dsc936-chega-a-deadbodyimg).
 - **Direções restantes:** espelhamento das cinco existentes.
 - **Sorteio da arma:** uniforme entre as permitidas, o que daria metade cajado e metade adaga. O executável contém a lista; a probabilidade não foi reconferida passo a passo.
 
@@ -94,7 +98,7 @@ Da wiki local: humanos inimigos podem ter qualquer raça e aparecem sempre como 
 
 Nenhum ponto deste documento foi observado em uma partida no DOS.
 
-1. **Quando o original usa `MAGSPL`.** O nome está no executável, mas a rotina de ataque só alcança `MAGSWD` e `MAGSTF`. Não foi localizada referência direta ao terceiro.
+1. **Quando o original usa `MAGSPL`.** [Complemento vigente](MAGE_ESTADOS_ATAQUE_CONJURACAO.md): nenhum uso encontrado no caminho analisado. A arma escolhe `MAGSWD` (adaga), `MAGSTF` (cajado) ou o genérico `MAGATT` (sem arma); a conjuração foi interpretada no quadro 0 com efeito separado. Isso não prova impossibilidade de outro uso de `MAGSPL`; endereçamento indireto e ausência de observação em DOS continuam como limites.
 2. Aparência, frequência das variantes e comportamento de um Mage inimigo em jogo.
 3. Quais magias este Mage de nível 2 lança. Fora do escopo.
 4. Pequenas marcas na gola masculina: podem ser fecho ou ruído de compressão.
@@ -102,7 +106,7 @@ Nenhum ponto deste documento foi observado em uma partida no DOS.
 
 ## Achado sobre o Spellsword
 
-A rotina `0x26D19` indica que a família depende da armadura **equipada**, o que pode afetar o Spellsword. O assunto foi separado desta pesquisa e tem conferência em documento próprio. Nada do Spellsword foi alterado aqui.
+A [conferência LTR/CHN](SPELLSWORD_FAMILIA_LTR_CHN.md) atualiza a identificação inicial: a rotina `0x26D19` usa armadura **equipada**; couro é o ponto de partida e malha é uma variante possível, sem exclusividade CHN. No caminho do piloto, o valor bruto 2 leva à condição `rand % 100 <= 20`, não à hipótese antiga de nível 1. As estimativas 11–21%/79–89% foram superadas pela descrição dessa condição, sem medir frequência no jogo. A v02 permanece intacta, fora do runtime e aguardando avaliação visual; nenhuma LTR foi produzida ou autorizada nesta tarefa.
 
 ## Reaproveitamento
 
@@ -113,7 +117,7 @@ Nenhum asset ativo representa este inimigo. Thelen Kaarn é um NPC individual, d
 **Uma única imagem inicial:** Mage masculino (0MAG), espera de combate voltada à esquerda, com cajado. A pose de mapa está preparada, mas só deve ser gerada depois da avaliação da primeira.
 
 - **Variante feminina:** possibilidade futura, dependente de decisão do responsável. Não está autorizada nem planejada.
-- Masculino: é o caso mais comum pela condição lida no código, e o de silhueta mais reconhecível. A escolha é interpretação.
+- Masculino: escolhido pela silhueta da referência. A condição registrada é `rand % 100 < 25` para feminino; não foi medida a frequência real de nenhuma variante. A escolha da amostra é interpretação artística.
 - Cajado: arma permitida e desenhada na própria família. Mostrá-lo em repouso é interpretação, pois a caminhada original tem mãos vazias.
 - Formato, critérios e referências por papel: [ficha-base](arte/mage-v01/FICHA_BASE.md). Prompts: [prompts.json](arte/mage-v01/prompts.json).
 
@@ -121,8 +125,8 @@ Nenhum asset ativo representa este inimigo. Thelen Kaarn é um NPC individual, d
 
 `python tools/check-mage-hammerfell39-sources.py --exe <ACD.EXE descompactado>` reconfere hashes, bytes e a lista de arquivos MAG, e recria as pranchas de consulta em `tmp/mage-amostra/`. O ACD.EXE descompactado usado está em `tmp/warrior/exe-unpacked.bin` do repositório principal. Requer Pillow e a instalação original, que é apenas lida.
 
-Conferidos: vínculos dos documentos, JSON, bytes e hashes. Nenhum teste do jogo foi executado, porque nada do jogo mudou.
+Na autoria foram registrados como conferidos vínculos dos documentos, JSON, bytes e hashes. Nesta integração, conferiram-se documentos e consistência dos anexos; não se repetiu a leitura dos insumos originais. Nenhum teste do jogo foi executado, porque nada do jogo mudou.
 
-## Integração
+## Integração autoral — histórico e consolidação
 
-Só arquivos novos: este documento, `doc/arte/mage-v01/` e o verificador em `tools/`. Sem conflito esperado com as branches do piloto. Diretivas, pendências e o documento do piloto não foram tocados; a consolidação fica com o Codex.
+Na entrega autoral, só arquivos novos: este documento, `doc/arte/mage-v01/` e o verificador em `tools/`. A integração acrescenta os complementos e consolida a divisão operacional e o [backlog futuro](HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído), preservando a pesquisa original em seu histórico. O verificador foi revisado como ferramenta de pesquisa; **não foi executado**, pois também recria pranchas de consulta, fora desta entrega. Dados, mapas, assets ativos, parâmetros, recompensas, coleta e saves não mudaram. Testes manuais, M02-BAL e fechamento do M02 continuam pendentes.

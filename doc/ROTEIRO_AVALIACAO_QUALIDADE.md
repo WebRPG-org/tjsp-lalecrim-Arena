@@ -14,6 +14,25 @@
 | **Testes manuais pendentes** | todos os recortes integrados, exceto a comparação de equipamentos: percurso público curto e roteiro de favoritos e adagas abaixo. As verificações técnicas destes recortes usaram perfis isolados e, quando registrado, toque emulado; não equivalem a teste físico dessas melhorias | seções "Percurso público curto" e "Roteiro público" |
 | **Decisões do responsável** | avaliação visual de cada proposta separada; manter ou renomear "Estocada pesada — adaga" (alternativa registrada: "Punhalada"); se a proposta de reorganização do menu avança; arco de pedra da porta inicial, que exigiria alterar o mapa; extensão de REF09 a outras identidades; estudos de surpresa e respawn no descanso (REF12); seleção da próxima janela de QUALIDADE-01 | documentos de cada item; [QUALIDADE_01.md](QUALIDADE_01.md) |
 
+## Mage e humanos — pesquisas integradas, adaptações somente em backlog
+
+Integração documental em `feature/integracao-pesquisas-mage-humanos`, baseada em `origin/develop 5664fde03cf5bf9334fd175becf820e4d3b22363`. Remotos autorais conferidos antes dos merges:
+
+| Branch autorizada | SHA incorporado | Merge na feature |
+| --- | --- | --- |
+| `feature/opcional-hammerfell39-mage-pesquisa` | `5d7a847322162015eb59937838396e9a97c76329` | `87ffae7` |
+| `feature/opcional-hammerfell39-mage-estados` | `f4d8ec5d1d178d55a90007147888fba8624d70e5` | `b2a06f5` |
+
+As duas entregas foram preservadas integralmente no histórico, sem conflito de arquivos ou descarte de documentos. Consolidação vigente em [Mage](MAGE_HAMMERFELL39_PESQUISA.md), [estados](MAGE_ESTADOS_ATAQUE_CONJURACAO.md), [humanos](HUMANOS_DANO_DERROTA_ORIGINAL.md) e [LTR/CHN](SPELLSWORD_FAMILIA_LTR_CHN.md): dados do original, leitura estática do autor, comportamento da reimplementação e ausência de observação no DOS permanecem separados. `DEADBODY.IMG` foi ligado pelos INF; CHN é variante possível do Spellsword; estimativas antigas de frequência foram substituídas pela condição registrada com nível bruto 2; uso de `MAGSPL` não encontrado não significa impossibilidade.
+
+As decisões dadas ao Claude foram confirmadas pelo responsável. O [backlog HUM-F01–06](HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído) registra gesto só do Mage, reação/queda humanas, corpos por inimigo sem bloqueio, sangue discreto possível, loot no corpo com coleta parcial e persistência e descarte no reset exceto itens de quest. **Corpo originalmente sem loot e forma de preservar itens de quest no reset continuam sem decisão.** Nenhum marco foi atribuído e nenhuma implementação, produção ou alteração de coleta está autorizada por esta pesquisa. Contratos ativos de combate/loot não foram substituídos. Divisão de responsabilidades consolidada na diretiva operacional.
+
+**Verificações documentais:** diffs, nomes/SHAs, links/âncoras, JSON, contagens e consistência entre anexos do mesmo hash, campos do sorteio consultados somente no JSON versionado e comparação das árvores de runtime com a base. [Registro da revisão](evidencias/integracao-mage-humanos/verificacao.json). Não se reexecutou o verificador do Mage (que produz pranchas locais), leu o executável original ou observou gameplay. Resultados estáticos continuam atribuídos ao autor, sem alegação de reprodução independente. Não houve geração, prancha nova, teste de jogo ou uso de saves pessoais.
+
+**Promoção:** feature → develop → branch de estabilização → main → sincronização de develop, somente desta documentação e da ferramenta de pesquisa já autoral. Fontes/remotos e worktrees do Claude preservados. **Propostas visuais continuam separadas:** Spellsword v02 `c653c9d` e `review/hammerfell39-visuais-combinados` `84c7507`, além das propostas de qualidade da tabela acima; nenhuma ativada ou incorporada. Runtime, 200 ms/raio 4, mapas, encontros, tabelas, recompensas, coleta e saves permanecem iguais à base.
+
+Não houve publicação no Pages; a versão jogável publicada e seus manifestos anteriores continuam os mesmos, separados destes commits documentais. Sem tag/release, encerramento de M02/M02-BAL/QUALIDADE-01 ou aprovação manual presumida. Os testes manuais continuam adiados. Esta entrega não inicia a próxima tarefa.
+
 ## Piloto opcional de Hammerfell — integração técnica, fora da campanha
 
 Autorizado somente para debug: `feature/opcional-hammerfell-dungeon-39`, remoto confirmado em `e80cc95a3a38c106b913a0a58e5f47a82be75630` (base autoral `60005bb`), incorporado na branch própria `feature/integracao-hammerfell-dungeon39` sobre develop `1c13726`. Promoção via feature → develop → branch de estabilização → main → sincronização de develop; não incorpora outras propostas.

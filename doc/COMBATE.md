@@ -86,3 +86,5 @@ Esses critérios orientam uma futura implementação. Nenhuma funcionalidade de 
 ## Integração vigente M01-15
 
 Encontros do Map008 usam o mesmo BattleManager, técnicas, magias, custos, UI e Arena_Loot. Contato normal de evento, canEscape/canLose false; trava até retorno ao mapa, derrotado apagado/persistido. Respawn comum somente saída após conclusão, quest-specific excluído. Não há cura/reinicialização no início do contato. ENCONTROS_M01_15.md detalha adaptações e validações.
+
+**Backlog futuro, sem mudança no comportamento ativo:** [adaptações HUM-F01–06](HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído) registram gesto próprio de conjuração **só do Mage**, reação ao dano e queda dos humanos, corpos individuais sem bloqueio, sangue discreto possível e loot persistente no corpo. São decisões de direção confirmadas, com dependências de arte, combate, coleta, persistência e reset; exigem tarefas e validações posteriores. O derrotado continua sendo removido e a coleta continua automática. Não houve alteração de ações, parâmetros, recursos, recompensas ou formato de save nesta consolidação documental.

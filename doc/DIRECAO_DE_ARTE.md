@@ -2,6 +2,8 @@
 
 Fonte principal de identidade visual, personagens/animações e processo de assets. Para geometria, portas e objetos, prevalece [DIRETIVA_DE_MAPAS.md](DIRETIVA_DE_MAPAS.md); para apresentação e entrada, [DIRETIVA_DE_NAVEGACAO.md](DIRETIVA_DE_NAVEGACAO.md). O fluxo de entregas está em [DESENVOLVIMENTO_E_VERSIONAMENTO.md](DESENVOLVIMENTO_E_VERSIONAMENTO.md).
 
+Conforme a [divisão operacional confirmada](DESENVOLVIMENTO_E_VERSIONAMENTO.md#divisão-de-responsabilidades--diretriz-confirmada), Codex produz imagens, variantes, animações e integra; Claude prepara lógica, pesquisa e documentação em tarefas isoladas; aprovação visual e validação manual cabem ao responsável. **Não substituir geração de imagens por desenhos procedurais.** Ficha, prompt ou decisão de direção não autorizam produção nesta entrega documental. Spellsword v02 continua candidata em branch separada, aguardando avaliação, sem regeneração ou variante LTR por associação à pesquisa.
+
 ## Regras obrigatórias de continuidade
 
 - Reaproveitar primeiro os assets aprovados; manter identidade Arena e acabamento dark fantasy. Fontes de baixa definição não autorizam fantasia genérica. Distinguir fato da fonte, interpretação e adaptação.

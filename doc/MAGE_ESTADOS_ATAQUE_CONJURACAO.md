@@ -1,6 +1,8 @@
 # Mage — estados de ataque e conjuração
 
-22/12/2026. Branch `feature/opcional-hammerfell39-mage-estados`, base `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Complementa a [pesquisa do Mage](https://github.com/tjsp-lalecrim/Arena/blob/5d7a847/doc/MAGE_HAMMERFELL39_PESQUISA.md), consultada em `5d7a847` e não alterada. Entrega somente documental.
+22/12/2026. Branch `feature/opcional-hammerfell39-mage-estados`, base `5664fde03cf5bf9334fd175becf820e4d3b22363` (origin/develop). Complementa a [pesquisa do Mage](MAGE_HAMMERFELL39_PESQUISA.md), consultada originalmente em `5d7a847` e consolidada com este documento na integração. O histórico autoral permanece nesse commit. Entrega somente documental.
+
+Nesta revisão foram conferidas consistência e proveniência dos registros do autor; não se repetiu a leitura do executável nem se observou gameplay. Os endereços referem-se ao ACD.EXE descompactado de hash `8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca`, conforme o anexo. O [backlog único de adaptações](HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído) reúne as decisões confirmadas sem convertê-las em comportamento ativo.
 
 **Conclusão:** `MAGSPL` existe nos arquivos e seu nome está no executável, mas **não foi encontrado uso** dele. Pela leitura do código, o Mage que conjura fica parado no quadro 0 da caminhada, e a magia aparece como projétil ou efeito separado. No golpe, a arma equipada escolhe a animação: adaga usa `MAGSWD`, cajado usa `MAGSTF`. `MAGATT` é o caso sem arma.
 
@@ -83,6 +85,8 @@ Em 22/12/2026, à pergunta "O Mage conjura parado ou ganha um gesto próprio?", 
 - **Ainda em aberto:** a pose, o número de quadros e se `MAGSPL` servirá de referência visual.
 - **Alcance:** a pergunta tratava do Mage. A resposta não se estende a outros conjuradores, inclusive o Spellsword.
 - **Situação:** direção registrada, sem autorização para gerar imagens, alterar fichas e prompts ou implementar.
+
+A confirmação do responsável nesta integração valida a autoria dessa decisão dada diretamente ao Claude. A pose, os quadros e a implementação continuam futuros em HUM-F01, sem extensão automática ao Spellsword ou aprovação visual presumida.
 
 ## Verificação
 

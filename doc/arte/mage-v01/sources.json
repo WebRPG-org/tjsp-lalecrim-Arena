@@ -106,7 +106,7 @@
   {
    "at": "0x152a5",
    "hex": "33dbb81900e8ea1b83d3008bc3",
-   "reading": "Gênero: 1 em 25% dos sorteios (rand % 100 < 25), senão 0; gravado em [+7]",
+   "reading": "Gênero: 1 quando rand % 100 < 25, senão 0; gravado em [+7]. Condição estática, não frequência observada",
    "kind": "código, leitura estática"
   },
   {
