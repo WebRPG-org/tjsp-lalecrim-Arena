@@ -85,31 +85,42 @@ Complemento respondido no mesmo dia:
 
 | Pergunta | Resposta |
 | --- | --- |
-| Até quando o corpo fica no mapa? | "Enquanto o jogador não for para outro mapa ou o loot for coletado." |
+| Até quando o corpo fica no mapa? | "Enquanto o jogador não for para outro mapa ou o loot for coletado." **Substituída** pela resposta seguinte |
 | Ele bloqueia a passagem? | "Não bloqueia a passagem" |
 | O loot fica guardado nele? | "O loot fica guardado nele." |
 | Dano e queda valem só para Mage e Spellsword ou para todos os humanos? | "Vale para todos os humanos" |
 
-- **Leitura da permanência:** o corpo sai no que ocorrer primeiro, a troca de mapa ou a coleta do loot.
+Segundo complemento, também de 22/12/2026. É a regra vigente:
+
+| Pergunta | Resposta |
+| --- | --- |
+| Ao trocar de mapa, o loot não coletado se perde? | "Mantenha o loot até ser coletado" |
+| Quando some um corpo sem loot ou com coleta parcial? | "O corpo some com a coleta completa ou reset da dungeon" |
+| Corpo e loot continuam lá depois de salvar e carregar? | "Continua com salvamento e carregamento" |
+| A imagem do corpo é própria de cada inimigo ou comum a todos? | "É próprio de cada inimgio." |
+| Com ou sem sangue? | "Pode colocar sangue de forma discreta." |
+
+- **Leitura da permanência:** trocar de mapa não remove mais o corpo. Ele sai com a coleta completa ou com o reset da dungeon. Com coleta parcial, permanece com o restante. Um corpo sem loot fica até o reset; este último caso é dedução, não resposta literal.
 - **Alcance:** todos os inimigos humanos. A pesquisa das famílias visuais acima continua restrita a Mage e Spellsword. O gesto de conjuração é decisão separada, só do Mage.
 - **Situação:** direção registrada, sem autorização para gerar imagens, alterar fichas e prompts ou implementar.
 
 ### Cuidados para a integração
 
-As decisões divergem de duas regras vigentes, que não foram alteradas aqui e exigem tarefa própria:
+Os documentos abaixo não foram alterados. As mudanças exigem tarefa própria:
 
 - [COMBATE.md](COMBATE.md) registra que o derrotado é apagado do mapa.
 - [LOOT.md](LOOT.md) registra coleta automática após a vitória. Guardar o loot no corpo muda o momento da coleta.
+- **Save:** [LOOT_M01_13.md](LOOT_M01_13.md) guarda recibos, itens reservados e pendentes; [ENCONTROS_M01_15.md](ENCONTROS_M01_15.md) guarda área e derrota de cada inimigo. Nenhum dos dois descreve um corpo com loot próprio. A persistência pedida provavelmente exigirá novos dados no save, com tratamento para saves antigos e sem conceder o loot duas vezes. O código não foi analisado.
+- **Reset:** a regra atual reativa os inimigos comuns ao sair de uma dungeon já concluída; os específicos de quest não voltam. Será preciso ligar a retirada do corpo a esse momento e definir o caso dos inimigos de quest.
+- **Piloto da dungeon 39:** o [documento do piloto](HAMMERFELL_DUNGEON39_PILOTO.md) prevê sessão descartável e sem respawn. Hoje não há reset ali que retire um corpo.
+- **Sangue:** a [direção de arte](DIRECAO_DE_ARTE.md) pede não depender de violência gráfica, o que combina com o uso discreto.
 
 ## O que continua em aberto
 
 O original não oferece quadros de referência para a reação e a queda.
 
-1. **Loot não coletado:** o que acontece com ele quando o jogador troca de mapa.
-2. **Corpo sem loot ou coleta parcial:** quando o corpo sai nesses casos.
-3. **Salvar e carregar:** se o corpo e seu loot são preservados no mesmo mapa.
-4. **Imagem do corpo no mapa:** se deriva da queda própria de cada inimigo ou se será comum.
-5. **Sangue:** se acompanha a pose de reação e com que intensidade.
+1. **Loot no reset:** se o que não foi coletado se perde quando o reset retira o corpo. "Mantenha o loot até ser coletado" e "some com [...] reset da dungeon" admitem leituras diferentes nesse caso.
+2. **Inimigos de quest:** quando some o corpo de quem não volta no reset.
 
 ## Verificação
 
