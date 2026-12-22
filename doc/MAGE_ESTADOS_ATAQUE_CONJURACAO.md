@@ -73,9 +73,16 @@ A primeira escolha diverge da leitura do executável. Ela não deve ser usada co
 
 Escolha de magias, balanceamento e inteligência de combate ficaram fora do escopo.
 
-## Para decisão posterior
+## Decisão de adaptação do responsável
 
-O projeto precisará decidir se a conjuração do Mage segue o comportamento lido (parado, com efeito separado) ou ganha um gesto próprio inspirado em `MAGSPL`. A segunda opção seria adaptação, pois o uso não foi confirmado. Este documento não escolhe nem autoriza nenhuma delas.
+Escolha do projeto, separada das evidências acima. Não descreve o comportamento original.
+
+Em 22/12/2026, à pergunta "O Mage conjura parado ou ganha um gesto próprio?", Leandro respondeu: **"ganha um gesto próprio"**.
+
+- **Diferença do original:** pela leitura do código, o Mage conjura parado. O gesto é adaptação deliberada.
+- **Ainda em aberto:** a pose, o número de quadros e se `MAGSPL` servirá de referência visual.
+- **Alcance:** a pergunta tratava do Mage. A resposta não se estende a outros conjuradores, inclusive o Spellsword.
+- **Situação:** direção registrada, sem autorização para gerar imagens, alterar fichas e prompts ou implementar.
 
 ## Verificação
 

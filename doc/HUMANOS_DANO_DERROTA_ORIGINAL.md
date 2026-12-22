@@ -72,18 +72,29 @@ A pesquisa anterior do Mage, em `5d7a847`, registrou que o vínculo não havia s
 3. O som da queda de humanos não foi investigado.
 4. Não se sabe se a posição do corpo é ajustada perto de paredes, como ocorre com criaturas.
 
-## O que uma futura adaptação precisará decidir
+## Decisões de adaptação do responsável
 
-O original não oferece referência de pose para estas situações. Nenhuma opção abaixo foi escolhida ou autorizada.
+Escolhas do projeto, separadas das evidências acima. Não descrevem o comportamento original. Respostas de Leandro em 22/12/2026:
 
-1. **Reação a dano:** manter a pose com efeito separado, como no original, ou criar uma pose própria.
-2. **Derrota em batalha:** simples desaparecimento, corpo genérico ou queda própria de cada inimigo.
-3. **Corpo no mapa:** se existirá após a batalha. Hoje o [combate do projeto](COMBATE.md) registra que o derrotado é apagado do mapa.
-4. **Corpo único ou por personagem:** um corpo para todos os humanos, como no original, ou um para Mage e outro para Spellsword.
-5. **Sangue:** se será usado e com que intensidade.
-6. **Relação com o loot:** se o corpo seria o ponto de coleta ou apenas visual.
+| Pergunta | Resposta | Diferença do original |
+| --- | --- | --- |
+| O dano terá pose de reação ou só um efeito? | "O dano terá pose de reação" | O original mantém o quadro e cria só o efeito |
+| Na derrota, o inimigo some, vira corpo genérico ou tem queda própria? O corpo fica no mapa? | "tem queda própria. O corpo fica no mapa." | O original troca direto por um corpo genérico; a permanência do corpo coincide com ele |
 
-Poses próprias seriam adaptação do projeto, não reprodução do original.
+- **Alcance:** este documento trata do Mage e do Spellsword. O responsável não disse se as respostas valem para outros humanos.
+- **Situação:** direção registrada, sem autorização para gerar imagens, alterar fichas e prompts ou implementar.
+- **Cuidado para a integração:** hoje o [combate do projeto](COMBATE.md) registra que o derrotado é apagado do mapa. Manter o corpo exigirá mudar essa regra em tarefa própria.
+
+## O que continua em aberto
+
+O original não oferece quadros de referência para a reação e a queda.
+
+1. **Imagem do corpo no mapa:** se deriva da queda própria de cada inimigo ou se será comum.
+2. **Permanência:** até quando o corpo fica, e o que ocorre ao sair do mapa, salvar ou haver retorno dos inimigos.
+3. **Passagem:** se o corpo bloqueia o caminho.
+4. **Loot:** se o corpo será o ponto de coleta ou apenas visual.
+5. **Sangue:** se acompanha a pose de reação e com que intensidade.
+6. **Outros humanos:** se as decisões se estendem a eles.
 
 ## Verificação
 
