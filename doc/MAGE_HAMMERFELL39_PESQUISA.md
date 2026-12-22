@@ -81,7 +81,7 @@ Da wiki local: humanos inimigos podem ter qualquer raça e aparecem sempre como 
 2. Aparência em jogo: não houve observação de um Mage inimigo no DOS.
 3. Quais magias este Mage de nível 2 lança. Fora do escopo.
 4. Pequenas marcas na gola masculina: podem ser fecho ou ruído de compressão.
-5. Como o responsável quer tratar a variante feminina e o sorteio de gênero.
+5. Como o gênero será sorteado no jogo, quando a variante feminina existir.
 
 ## Achado que afeta o Spellsword
 
@@ -97,6 +97,7 @@ Nenhum asset ativo representa este inimigo. Thelen Kaarn é um NPC individual, d
 
 **Uma única imagem inicial:** Mage masculino (0MAG), espera de combate voltada à esquerda, com cajado. A pose de mapa está preparada, mas só deve ser gerada depois da avaliação da primeira.
 
+- **Variante feminina (decisão do responsável, 22/12/2026):** entra depois, em entrega própria. A primeira amostra continua só com o homem.
 - Masculino: é a variante de 75% dos sorteios e a mais reconhecível.
 - Cajado: arma permitida e desenhada na própria família. Mostrá-lo em repouso é interpretação, pois a caminhada original tem mãos vazias.
 - Formato, critérios e referências por papel: [ficha-base](arte/mage-v01/FICHA_BASE.md). Prompts: [prompts.json](arte/mage-v01/prompts.json).
