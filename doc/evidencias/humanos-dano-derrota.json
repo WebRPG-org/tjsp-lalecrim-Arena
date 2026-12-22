@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-22",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura do GLOBAL.BSA. Endereço = posição no arquivo descompactado; segmento de dados em 0x3BA00. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+ },
+ "executable": [
+  {
+   "at": "0xecfc",
+   "kind": "código, leitura estática",
+   "reading": "Leitor do INF: em *ITEM n grava o número do gráfico em DS:C934 + n",
+   "hex": "268a450324df50e8fe04583c410f85a000c6066ca800be9e92268a053c2a752be8f204e8bc04e8f6048bd8a06ca8888734c98bcb"
+  },
+  {
+   "at": "0x2aa52",
+   "kind": "código, leitura estática",
+   "reading": "Golpe do jogador que acerta: som 9 e efeito visual; humano usa 0x18",
+   "hex": "b809008b0e90cb9a2a00ba23b818008b3602141e8e1e42100fb65c04f7840d0400101f740e4b83fb297503bb17000fb687a3828b369e129ae52700008b360014a19812"
+  },
+  {
+   "at": "0x2aa95",
+   "kind": "código, leitura estática",
+   "reading": "Calcula e desconta os pontos de vida; não grava quadro",
+   "hex": "e8ca07e81a04e89702508b3602141e8e1e4210e8d3031f58e83c088b3602148e1e4210294459e8a8080ee8ee05b8a03b8ed8c7063e651400cb"
+  },
+  {
+   "at": "0x27e5",
+   "kind": "código, leitura estática",
+   "reading": "Cria o efeito visual como entidade separada, na posição do alvo",
+   "hex": "0fa056578b1cb9e2ff8b540481eeb30a81c66a5f891c894c0289540488440cc7440f0000988bd8c1e302ffb7b8d08b9fbad0e870345b8e263090640fb6470b0c8088440ec6440d00814c0f00015f5e0fa1cb"
+  },
+  {
+   "at": "0x3f508",
+   "kind": "dado",
+   "reading": "Lista de efeitos; posição 0x18 é bloodexp.cfa",
+   "hex": "6578705f61622e636661006578705f61642e636661006578705f65622e636661006578705f65642e636661006578705f66622e636661006578705f66642e636661006578705f67622e636661006578705f67642e636661006578705f69622e636661006578705f69642e636661006578705f6d622e636661006578705f6d642e6366610066785f61622e6366610066785f61642e6366610066785f65622e6366610066785f65642e6366610066785f66622e6366610066785f66642e6366610066785f67622e6366610066785f67642e6366610066785f69622e6366610066785f69642e6366610066785f6d622e6366610066785f6d642e63666100626c6f6f646578702e63666100737061726b6c652e63666100647573742e636661006172726f7730322e63666100"
+  },
+  {
+   "at": "0x2b0b5",
+   "kind": "código, leitura estática",
+   "reading": "Pontos de vida zerados: chama a rotina de derrota",
+   "hex": "9a4a03dd2c837c59007f3ae8f100723fe83e00"
+  },
+  {
+   "at": "0x2b106",
+   "kind": "código, leitura estática",
+   "reading": "Derrota: marca 0x100 para todos; só criatura recebe o estado 0xC5",
+   "hex": "6633c0f7840d048000750af7840d0400010f85820056f7840d040010740c807c040e740b807c041674059a8400bd2ee866000fa0b8a03b8ee064f706ca054000741b8a5c041e568ed89a9ca194115e1f730b64834d0420648326ca05bfb8a03b8ee0818c0d040001668b8409040fa16650f7840d040010741b1eb8a03b8ed8e8ca00c6440cc5c6440d009a582800001f66585ec366585ec3"
+  },
+  {
+   "at": "0x3aed",
+   "kind": "código, leitura estática",
+   "reading": "Cidadão atingido: mesmo gráfico DS:C936 e mesmo efeito 0x18",
+   "hex": "500fb60636c903068ec388440c83640fdfc6440dffb81800900ee8dbec"
+  },
+  {
+   "at": "0x2292",
+   "kind": "código, leitura estática",
+   "reading": "Humano marcado com 0x100: gráfico passa a DS:C936 (item 2) mais a base, quadro 0xFF",
+   "hex": "64f7870d044000757764f7870d0400100f8591fe64f7870d0400017416c6440dff0fb60636c903068ec388440c83640fdfeb4d"
+  },
+  {
+   "at": "0x2184",
+   "kind": "código, leitura estática",
+   "reading": "Criatura em 0xC5: avança os quadros de queda até 2",
+   "hex": "8e2642108b5c1264f74759ffff7e14fe4c0d0f899200c6440cc06481a70d04fffeeb6ffe440d807c0d037301c3f606830fff751dc6440d02f74418ffff7569ff441856b814008b0e90cb9a2a00ba235ec3814c0f0040c6440d00c3"
+  },
+  {
+   "at": "0x18f5",
+   "kind": "código, leitura estática",
+   "reading": "Corpo além do limite de distância é retirado",
+   "hex": "e81b0a725a0fb60636c903068ec338440c7510c6440cc0814c0f00400ee8890d"
+  },
+  {
+   "at": "0x2b1b4",
+   "kind": "código, leitura estática",
+   "reading": "Desistência: humano, sinal 0x40 em DS:05CA e menos da metade da vida; entidade retirada sem corpo",
+   "hex": "64f706ca0540000f849100f7840d0400100f8587008b445bd1e83b44597e7d0fb65c0583e31f83c3181e56b8a03b8ed89ad1a194115e1f73631e5657b8a03b8ed80fb606460a9a293894118887d40f800e390d805f88451c5e1f1e5664834d04209a8400bd2e5e56b8a03b8ed8e82e00814c0f0040a12c109ae69a0000bee682bf44109aa09c0000bf44109a0a00a22dbe44109ac85994115e1ff9c3f8c3"
+  },
+  {
+   "at": "0x43ce6",
+   "kind": "dado",
+   "reading": "Texto da desistência",
+   "hex": "256e63206769766573207570206869732066696768742c206669677572696e67207468617420706572686170730d257471202566712077696c6c206265206d6f7265206d6572636966756c207468616e20796f752e0d"
+  },
+  {
+   "at": "0x24a78",
+   "kind": "código, leitura estática",
+   "reading": "Corpo revistado: entrega o ouro guardado no inimigo",
+   "hex": "568b36be128e1ec212f7840704ffff743e660fb7840704c784070400001ebba03b8edb660106c205501e68fa4c1e6886969a148d000083c40aa12c109aea429411be86969ac8599411c606f44b011f"
+  }
+ ],
+ "archive": {
+  "DEADBODY.IMG": {
+   "bytes": 3072,
+   "sha256": "3617f1ff2f2c9246f9c0ac8ef2921ef12bba0c4bc723087ae9658d81266b21ac"
+  },
+  "BLOODEXP.CFA": {
+   "bytes": 1505,
+   "sha256": "b68357b423589d289d054cac60d2611cfd5a9d9dcb91f41836b306594da89caa",
+   "frames": 5
+  },
+  "RD1.INF": {
+   "bytes": 2741,
+   "sha256": "0312c79ebae65d54ebd6ee6499a451ebc1dc68cb41f80db6ca39534face4af1e"
+  }
+ },
+ "infFilesWithItem2Deadbody": [
+  "AGTEMPL.INF",
+  "BGATE1.INF",
+  "BGATE2.INF",
+  "BS1.INF",
+  "CAS.INF",
+  "CASTLE.INF",
+  "CRYPT1.INF",
+  "CRYPT2.INF",
+  "CRYPT3.INF",
+  "CRYPT4.INF",
+  "CRYSTAL1.INF",
+  "CRYSTAL2.INF",
+  "CRYSTAL3.INF",
+  "CRYSTAL4.INF",
+  "DAGOTH1.INF",
+  "DAGOTH2.INF",
+  "DAGOTH3.INF",
+  "DCN.INF",
+  "DCR.INF",
+  "DCW.INF",
+  "DEMO.INF",
+  "DWN.INF",
+  "DWR.INF",
+  "ELDEN1.INF",
+  "ELDEN2.INF",
+  "EQUIP.INF",
+  "FANG1.INF",
+  "FANG2.INF",
+  "FORTI1.INF",
+  "FORTI2.INF",
+  "GEMIN1.INF",
+  "GEMIN2.INF",
+  "GENERAL.INF",
+  "GUARD.INF",
+  "HALLS1.INF",
+  "HALLS2.INF",
+  "HALLS3.INF",
+  "IMPPAL1.INF",
+  "IMPPAL2.INF",
+  "IMPPAL3.INF",
+  "IMPPAL4.INF",
+  "INT.INF",
+  "KHU1.INF",
+  "KHU2.INF",
+  "KHUTEST.INF",
+  "LABRNTH1.INF",
+  "LABRNTH2.INF",
+  "MAGE.INF",
+  "MCN.INF",
+  "MCR.INF",
+  "MCS.INF",
+  "MCW.INF",
+  "MGTEMPL1.INF",
+  "MGTEMPL2.INF",
+  "MURK1.INF",
+  "MURK2.INF",
+  "MWN.INF",
+  "MWR.INF",
+  "MWS.INF",
+  "NEWTAV.INF",
+  "NOBLE.INF",
+  "NOBLE1.INF",
+  "NOBLE2.INF",
+  "NOBLE3.INF",
+  "RD1.INF",
+  "RD2.INF",
+  "SD1.INF",
+  "SD2.INF",
+  "SD3.INF",
+  "SELENE1.INF",
+  "SELENE2.INF",
+  "SKEEP1.INF",
+  "SKEEP2.INF",
+  "START.INF",
+  "STKEEP1.INF",
+  "TAVERN.INF",
+  "TCN.INF",
+  "TCR.INF",
+  "TCS.INF",
+  "TCW.INF",
+  "TEMPLE.INF",
+  "TOWER.INF",
+  "TOWER1.INF",
+  "TOWER2.INF",
+  "TOWER3.INF",
+  "TOWER6.INF",
+  "TOWER8.INF",
+  "TWN.INF",
+  "TWR.INF",
+  "TWS.INF",
+  "VILPAL.INF",
+  "WCRYPT.INF",
+  "WCRYPT8.INF"
+ ],
+ "deadbodySize": {
+  "width": 90,
+  "height": 34
+ }
+}

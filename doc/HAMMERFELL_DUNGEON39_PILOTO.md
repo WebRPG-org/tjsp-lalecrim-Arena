@@ -49,6 +49,8 @@ Reextrair só é necessário para atualizar o snapshot: `node tools/extract-hamm
 
 ## Encontros: amostra, não distribuição canônica
 
+**Pesquisa documental integrada, sem alteração do piloto:** [Mage/MAG](MAGE_HAMMERFELL39_PESQUISA.md), [ataque e conjuração](MAGE_ESTADOS_ATAQUE_CONJURACAO.md), [dano/derrota dos humanos e backlog futuro](HUMANOS_DANO_DERROTA_ORIGINAL.md), [Spellsword LTR/CHN](SPELLSWORD_FAMILIA_LTR_CHN.md). Os seis sorteios humanos continuam pendentes de assets funcionais, sem substituição ou cadastro. Spellsword v02 (`c653c9d`, candidata) e a combinação de coluna/raízes/piso/STAIRUP (`84c7507`) permanecem **em branches separadas**, sem merge ou aprovação visual. Os registros de pendências abaixo descrevem o runtime ativo; amostras visuais externas não as concluem.
+
 Os blocos selecionados não fornecem essas criaturas como posições fixas. A leitura registrada do ACD.EXE contém os valores 15 e 20 nos campos que a reimplementação associa às tentativas de encontro explorando e descansando; a interpretação do processo usa a tabela 7. Isso não é observação da frequência ou do comportamento no DOS.
 
 O piloto faz **um sorteio para cada um dos dez pontos TARG** dos blocos, com a semente da dungeon e personagem de nível 1. Usar esses pontos como posição do jogador é escolha do piloto; TARG é destino de missão no original. Resultado: dois sorteios de ratos e dois de goblins, dois indivíduos cada, totalizando **8 inimigos**. Seis sorteios humanos ficaram pendentes.
