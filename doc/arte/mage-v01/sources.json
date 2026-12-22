@@ -9,7 +9,8 @@
  },
  "pilot": {
   "file": "data/ArenaHammerfellDungeon39.json",
-  "sampleRoll": 8,
+  "sampleIndexField": 8,
+  "sampleRollsArrayPosition": 7,
   "reference": [
    60,
    27

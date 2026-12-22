@@ -4,7 +4,7 @@
 
 ## Escopo
 
-Um personagem. **Primeira e única amostra inicial: espera de combate**, voltada à esquerda. A pose parada no mapa, voltada ao sul, fica preparada para depois da avaliação. Sem ataque, conjuração, dano, derrota, caminhada ou variante feminina. A feminina (1MAG) entra depois, em entrega própria, por decisão do responsável em 22/12/2026.
+Um personagem. **Primeira e única amostra inicial: espera de combate**, voltada à esquerda. A pose parada no mapa, voltada ao sul, fica preparada para depois da avaliação. Sem ataque, conjuração, dano, derrota, caminhada ou variante feminina. A feminina (1MAG) é possibilidade futura, dependente de decisão do responsável.
 
 ## Referências por papel
 
