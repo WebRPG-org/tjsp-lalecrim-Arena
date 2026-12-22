@@ -1,0 +1,262 @@
+{
+  "scope": "documentary integration only",
+  "baseDevelop": "5664fde03cf5bf9334fd175becf820e4d3b22363",
+  "sources": {
+    "feature/opcional-hammerfell39-mage-pesquisa": "5d7a847322162015eb59937838396e9a97c76329",
+    "feature/opcional-hammerfell39-mage-estados": "f4d8ec5d1d178d55a90007147888fba8624d70e5"
+  },
+  "sourceEvidence": [
+    {
+      "file": "doc/arte/mage-v01/sources.json",
+      "recordedSource": "5d7a847322162015eb59937838396e9a97c76329",
+      "sha256": "168e8607997d4935714a304d43e6036c09c98a5314c3c071a3cc2de3a890d213",
+      "executableRanges": 22,
+      "originalBytesAndKindsPreserved": true
+    },
+    {
+      "file": "doc/evidencias/spellsword-familia-ltr-chn.json",
+      "recordedSource": "5d7a847322162015eb59937838396e9a97c76329",
+      "sha256": "22120b1f2301cdd90a9032839095dcd243dbf13e52abc474588eae4966b4fbbf",
+      "executableRanges": 33,
+      "originalBytesAndKindsPreserved": true
+    },
+    {
+      "file": "doc/evidencias/mage-estados-ataque.json",
+      "recordedSource": "f4d8ec5d1d178d55a90007147888fba8624d70e5",
+      "sha256": "aeba976015e728ac0478c8d212b8f06b90ec795e4525665b05bdc2de4917c1bc",
+      "executableRanges": 20,
+      "originalBytesAndKindsPreserved": true
+    },
+    {
+      "file": "doc/evidencias/humanos-dano-derrota.json",
+      "recordedSource": "f4d8ec5d1d178d55a90007147888fba8624d70e5",
+      "sha256": "4d28bb4bbebe267a64ab91815b982ab3d16297d1d759d7f5ff5ff59de30daf7d",
+      "executableRanges": 14,
+      "originalBytesAndKindsPreserved": true
+    }
+  ],
+  "recordedExecutableHash": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "recordedExecutableRanges": 89,
+  "matchingOverlapBytes": 370,
+  "rawBytesReadIndependently": false,
+  "originalGameExecuted": false,
+  "mageResourceRecords": 18,
+  "mageFrameRecords": 84,
+  "infRecordsWithBody": 93,
+  "pilotFieldsConsistent": true,
+  "runtimeAllowlistFiles": 517,
+  "runtimeTreesIdenticalToBase": {
+    "data": "f34f80d9c0d9f86376c191b3b4b65c0e52f9f4d1",
+    "fonts": "af7f5f7c7d4bbf66191ca807e38381f45940e11e",
+    "img": "c81ed32e942dbeb252547bb851bc7f6e3d7f7fd5",
+    "index.html": "43e9c0f3d0e540f87e79d4d8101d2caca098c6bd",
+    "js": "9cd39950370bbde35ebed684863db3f0012ef14e"
+  },
+  "runtimeDiff": [],
+  "newLinksChecked": [
+    {
+      "file": "doc/COMBATE.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído"
+    },
+    {
+      "file": "doc/DIRECAO_DE_ARTE.md",
+      "link": "DESENVOLVIMENTO_E_VERSIONAMENTO.md#divisão-de-responsabilidades--diretriz-confirmada"
+    },
+    {
+      "file": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+      "link": "MAGE_HAMMERFELL39_PESQUISA.md"
+    },
+    {
+      "file": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+      "link": "MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+    },
+    {
+      "file": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md"
+    },
+    {
+      "file": "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+      "link": "SPELLSWORD_FAMILIA_LTR_CHN.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "evidencias/humanos-dano-derrota.json"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "MAGE_HAMMERFELL39_PESQUISA.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "COMBATE.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "LOOT.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "LOOT_M01_13.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "ENCONTROS_M01_15.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "HAMMERFELL_DUNGEON39_PILOTO.md"
+    },
+    {
+      "file": "doc/HUMANOS_DANO_DERROTA_ORIGINAL.md",
+      "link": "DIRECAO_DE_ARTE.md"
+    },
+    {
+      "file": "doc/LOOT.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído"
+    },
+    {
+      "file": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+      "link": "MAGE_HAMMERFELL39_PESQUISA.md"
+    },
+    {
+      "file": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído"
+    },
+    {
+      "file": "doc/MAGE_ESTADOS_ATAQUE_CONJURACAO.md",
+      "link": "evidencias/mage-estados-ataque.json"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "arte/mage-v01/FICHA_BASE.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "arte/mage-v01/prompts.json"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "SPELLSWORD_FAMILIA_LTR_CHN.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "DESENVOLVIMENTO_E_VERSIONAMENTO.md#divisão-de-responsabilidades--diretriz-confirmada"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "arte/mage-v01/sources.json"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "arte/mage-v01/sources.json"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md#como-dsc936-chega-a-deadbodyimg"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "SPELLSWORD_FAMILIA_LTR_CHN.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "arte/mage-v01/FICHA_BASE.md"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "arte/mage-v01/prompts.json"
+    },
+    {
+      "file": "doc/MAGE_HAMMERFELL39_PESQUISA.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído"
+    },
+    {
+      "file": "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+      "link": "MAGE_HAMMERFELL39_PESQUISA.md"
+    },
+    {
+      "file": "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+      "link": "MAGE_ESTADOS_ATAQUE_CONJURACAO.md"
+    },
+    {
+      "file": "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md"
+    },
+    {
+      "file": "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+      "link": "SPELLSWORD_FAMILIA_LTR_CHN.md"
+    },
+    {
+      "file": "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+      "link": "HUMANOS_DANO_DERROTA_ORIGINAL.md#backlog-futuro-das-adaptações--sem-marco-atribuído"
+    },
+    {
+      "file": "doc/ROTEIRO_AVALIACAO_QUALIDADE.md",
+      "link": "evidencias/integracao-mage-humanos/verificacao.json"
+    },
+    {
+      "file": "doc/SPELLSWORD_FAMILIA_LTR_CHN.md",
+      "link": "evidencias/spellsword-familia-ltr-chn.json"
+    },
+    {
+      "file": "doc/arte/mage-v01/FICHA_BASE.md",
+      "link": "../../DIRECAO_DE_ARTE.md#referências-e-continuidade"
+    },
+    {
+      "file": "doc/arte/mage-v01/FICHA_BASE.md",
+      "link": "../../MAGE_HAMMERFELL39_PESQUISA.md"
+    },
+    {
+      "file": "doc/arte/mage-v01/FICHA_BASE.md",
+      "link": "prompts.json"
+    }
+  ],
+  "worktreesPreserved": [
+    {
+      "name": "mage-pesquisa",
+      "head": "5d7a847322162015eb59937838396e9a97c76329",
+      "statusPreserved": true
+    },
+    {
+      "name": "mage-estados",
+      "head": "f4d8ec5d1d178d55a90007147888fba8624d70e5",
+      "statusPreserved": true
+    },
+    {
+      "name": "spellsword-v02",
+      "head": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+      "statusPreserved": true
+    },
+    {
+      "name": "review-visuais",
+      "head": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+      "statusPreserved": true
+    }
+  ],
+  "researchTool": "AST reviewed; not executed (would recreate consultation images)",
+  "gameOrManualTestsRun": false,
+  "artGenerated": false,
+  "formatOrRewardChanges": false,
+  "pendingDecisions": [
+    "originally empty corpse handling",
+    "mechanism preserving quest items on dungeon reset"
+  ],
+  "limits": [
+    "consistency of registered evidence is not independent verification of static interpretation or DOS behavior",
+    "OpenTESArena is a reimplementation; indirect MAGSPL use remains unexcluded",
+    "all adaptations future backlog without assigned milestone",
+    "manual and M02-BAL pending"
+  ]
+}

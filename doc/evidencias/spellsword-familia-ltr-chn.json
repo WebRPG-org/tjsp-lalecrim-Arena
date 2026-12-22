@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-22",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura do GLOBAL.BSA. Endereço = posição no arquivo descompactado; segmento de dados em 0x3BA00. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+ },
+ "executable": [
+  {
+   "at": "0x36cc4",
+   "kind": "dado",
+   "reading": "Tabela de encontros, linha 2: quantidade 1, id 25, nível 2",
+   "hex": "011902"
+  },
+  {
+   "at": "0x3e451",
+   "kind": "dado",
+   "reading": "Byte da classe índice 1 (Spellsword): 0x21",
+   "hex": "21"
+  },
+  {
+   "at": "0x36405",
+   "kind": "dado",
+   "reading": "Armadura permitida do Spellsword: 1",
+   "hex": "01"
+  },
+  {
+   "at": "0x41778",
+   "kind": "dado",
+   "reading": "Bytes de classe que podem sair do couro para a malha; contém 0x21",
+   "hex": "e6210e4d"
+  },
+  {
+   "at": "0x40910",
+   "kind": "dado",
+   "reading": "Peças sempre geradas: 0, 1, 2, 6",
+   "hex": "00010206"
+  },
+  {
+   "at": "0x3de24",
+   "kind": "dado",
+   "reading": "Nomes genéricos das peças, na ordem dos números",
+   "hex": "43756972617373004761756e746c6574730047726561766573005061756c64726f6e20284c29005061756c64726f6e202852290048656c6d00426f6f747300"
+  },
+  {
+   "at": "0x440b7",
+   "kind": "dado",
+   "reading": "Endereços das três rotinas de material (0, 1, 2)",
+   "hex": "83eaa0eabdea"
+  },
+  {
+   "at": "0x3e08e",
+   "kind": "dado",
+   "reading": "Lista usada pelo material 0",
+   "hex": "506c617465204375697261737300"
+  },
+  {
+   "at": "0x3e130",
+   "kind": "dado",
+   "reading": "Lista usada pelo material 1",
+   "hex": "436861696e204375697261737300"
+  },
+  {
+   "at": "0x3e1d2",
+   "kind": "dado",
+   "reading": "Lista usada pelo material 2",
+   "hex": "4c656174686572204375697261737300"
+  },
+  {
+   "at": "0x3e1c7",
+   "kind": "dado",
+   "reading": "Qualidade das sete peças de malha",
+   "hex": "05040303030201"
+  },
+  {
+   "at": "0x3e277",
+   "kind": "dado",
+   "reading": "Qualidade das sete peças de couro",
+   "hex": "04030202020101"
+  },
+  {
+   "at": "0x4239a",
+   "kind": "dado",
+   "reading": "Famílias 0, 1, 2: plt, chn, ltr",
+   "hex": "706c740063686e006c747200"
+  },
+  {
+   "at": "0x1a4ee",
+   "kind": "código, leitura estática",
+   "reading": "Encontro: lê o id em [+1] e o nível em [+2] da linha da tabela",
+   "hex": "260fb64401518326c805f73d1800720f3d2a00740a260fb65c02830ec80508e80800580783"
+  },
+  {
+   "at": "0x1a56d",
+   "kind": "código, leitura estática",
+   "reading": "Criação do humano: classe = id - 24; nível segue em BL sem ajuste",
+   "hex": "2d18008bd80fb687502a5be88aa9"
+  },
+  {
+   "at": "0x151f9",
+   "kind": "código, leitura estática",
+   "reading": "Nível diferente de zero é gravado como veio em [+6]; zero é sorteado por outra rotina",
+   "hex": "23db740f26885d063dffff740d268845"
+  },
+  {
+   "at": "0x14e7d",
+   "kind": "código, leitura estática",
+   "reading": "Copia os oito primeiros bytes do registro, incluindo classe e nível",
+   "hex": "5657b90200f366a5"
+  },
+  {
+   "at": "0x151dd",
+   "kind": "código, leitura estática",
+   "reading": "Pontos de vida: soma um dado por nível, com nível + 1 repetições",
+   "hex": "0fb64c064151e8d5fe01445b59e2f6"
+  },
+  {
+   "at": "0x1a59d",
+   "kind": "código, leitura estática",
+   "reading": "Criação do humano chama o gerador de equipamento",
+   "hex": "9a1303fa24"
+  },
+  {
+   "at": "0x252b3",
+   "kind": "código, leitura estática",
+   "reading": "Gerador: verifica a classe, sorteia um material, guarda em DS:101E e gera quatro peças",
+   "hex": "1e56060fb64405501e569a577794115e1f58508d7c6e7263251f000fb6440650579a1d7c94115fbba03b8edba21e1006b8a03b8ec0b9040033db5351260fb69f104fe8fb00"
+  },
+  {
+   "at": "0x1955d",
+   "kind": "código, leitura estática",
+   "reading": "Material: parte de 2; se a classe está na lista e rand % 100 <= nível * 10, passa a 1",
+   "hex": "ba0200bb0a000fb644053d100074053d11007506bb0a004aeb1568a03b0fa9be785db90400653804740546e2f8eb1a520fb64406f7e3501e68a03b1f900ee810d91f5b5a3bc377014a8bc2cbe801"
+  },
+  {
+   "at": "0x16eb2",
+   "kind": "código, leitura estática",
+   "reading": "rand % 100",
+   "hex": "52519aa46e000033d2b96400f7f18bc2595a"
+  },
+  {
+   "at": "0x202e6",
+   "kind": "código, leitura estática",
+   "reading": "A peça usa o material guardado em DS:101E",
+   "hex": "803e1e10ff74070fb61e1e10eb0233"
+  },
+  {
+   "at": "0x203c3",
+   "kind": "código, leitura estática",
+   "reading": "Rotina do material 0: lista em DS:268E",
+   "hex": "c606f61300be8e26bff424"
+  },
+  {
+   "at": "0x203e0",
+   "kind": "código, leitura estática",
+   "reading": "Rotina do material 1: lista em DS:2730",
+   "hex": "c606f61301be3027bfe924"
+  },
+  {
+   "at": "0x203fd",
+   "kind": "código, leitura estática",
+   "reading": "Rotina do material 2: lista em DS:27D2",
+   "hex": "c606f61302bed227bfde24"
+  },
+  {
+   "at": "0x20868",
+   "kind": "código, leitura estática",
+   "reading": "Grava o material da peça nos bits 4 e 5 de [+0E]",
+   "hex": "80640efe803ef61300742c803ef613017449b80200c1e0040844"
+  },
+  {
+   "at": "0x18dd9",
+   "kind": "código, leitura estática",
+   "reading": "Lê o material da peça nos mesmos bits",
+   "hex": "0fb6440e253000c1e804c3"
+  },
+  {
+   "at": "0x25413",
+   "kind": "código, leitura estática",
+   "reading": "Copia a peça para o inimigo e marca como equipada",
+   "hex": "068e064210beda13804c0e80b913009a0277000007c3"
+  },
+  {
+   "at": "0x26ed6",
+   "kind": "código, leitura estática",
+   "reading": "Conta por material as peças equipadas, sem escudos, e as couraças",
+   "hex": "0fa0b8a03b8ee06633c06664a3a81264a3ab12569a6e7494118bc8e33c519a8674941123c0752c0fb6049a927594113d0000750e509a8a7494118bd864ff87ab1258e81800720c9a8a7494118bd864ff87a8125983c613e2c45e0fa1cb3d070072073d0a007702f9c3f8c30fb6"
+  },
+  {
+   "at": "0x26d19",
+   "kind": "código, leitura estática",
+   "reading": "Família = primeiro material com três ou mais peças e couraça",
+   "hex": "64c70638a80c00568d746e33c00ee8ac01b9030033db6480bfa81203720964f787ab12ffff750343e2ec8bc35e648b1e3ea83d0300721af7c32000740bb8040064c70638a80d00c383fb4c7504b80500c383fb0f7503b80600c3"
+  },
+  {
+   "at": "0x1a374",
+   "kind": "código, leitura estática",
+   "reading": "Encontro: cria o inimigo e só depois chama a rotina que carrega o sprite",
+   "hex": "e8560150e8d700"
+  },
+  {
+   "at": "0x1a47a",
+   "kind": "código, leitura estática",
+   "reading": "Humano: chamada ao montador do nome do sprite (0x26C83)",
+   "hex": "9a23048626"
+  }
+ ],
+ "cfa": {
+  "01CHNATT.CFA": {
+   "bytes": 6052,
+   "sha256": "07238bb87b3560cc68fefbd13ebe3a4d3f72740a57b8d4bf65f62127cb29a349"
+  },
+  "01CHNBOW.CFA": {
+   "bytes": 6931,
+   "sha256": "4d33ad4f7be7e18625d6e6c9aad353ea3a1afe2dfd46bba196d251e703ea7840"
+  },
+  "01CHNWLK.CFA": {
+   "bytes": 12581,
+   "sha256": "7ce06ef7473e6364ab3e5916fbebbc668a93c887fc7c30f1c712c8d0d00311e6"
+  },
+  "01LTRATT.CFA": {
+   "bytes": 6199,
+   "sha256": "45870f126f8b80ca0b382b54fe3c65f28996ae6754bcc92125116bf4c81b13f2"
+  },
+  "01LTRBOW.CFA": {
+   "bytes": 7036,
+   "sha256": "86994b08f6894038130808b64b3c26b12ce1e24a0fcb1156ce89413c78045dda"
+  },
+  "01LTRWLK.CFA": {
+   "bytes": 12969,
+   "sha256": "d7014534959a10179177158189ddeb6f5e422f414704f25cb03baa242fa699d7"
+  },
+  "02CHNWLK.CFA": {
+   "bytes": 11378,
+   "sha256": "77e08e84bcd69bd22490b7b30cca85310ddb306a774076e5057f3c274b9b52e4"
+  },
+  "02LTRWLK.CFA": {
+   "bytes": 11788,
+   "sha256": "b34bb964c265091db36b7a3dfdde49738aa7590b99c115501c0d197ed1a40b16"
+  },
+  "03CHNWLK.CFA": {
+   "bytes": 10096,
+   "sha256": "81d3bc1d832d0b175c43e0e6cb552af9991e1fb99cace4e23b4689df28bb8f14"
+  },
+  "03LTRWLK.CFA": {
+   "bytes": 10529,
+   "sha256": "744ced308e2ab12026551ae03ac1fe497e7d11a846d4ce58ade1be7230eb4ec2"
+  },
+  "04CHNWLK.CFA": {
+   "bytes": 9935,
+   "sha256": "3785c837bd56a8a0f2ec49b078d1b19c1d0fd04e6b340c947588cacf0b3651ae"
+  },
+  "04LTRWLK.CFA": {
+   "bytes": 11528,
+   "sha256": "0309c6837fca766144f79534670b4d097abea5a2e28db9517ad05d139912a804"
+  },
+  "05CHNWLK.CFA": {
+   "bytes": 10796,
+   "sha256": "e2e25e54e6d3765db249a4eb9993f2073ceeb4e54e41bddc1a1af5208f79471a"
+  },
+  "05LTRWLK.CFA": {
+   "bytes": 12871,
+   "sha256": "f41dd1ade662f6cfaeede89bcc3b19765d534433312f17e963284f3cb47054b3"
+  },
+  "11CHNATT.CFA": {
+   "bytes": 6811,
+   "sha256": "099d92eb01eaf3637bc520d161f774fe2f269337a05b0770e64cf36e9e91c650"
+  },
+  "11CHNBOW.CFA": {
+   "bytes": 6735,
+   "sha256": "7bc04a45902d7ec72daaa0232c1ab9aca535216f09ee1fe417c0664206866d92"
+  },
+  "11CHNWLK.CFA": {
+   "bytes": 14237,
+   "sha256": "9240ecf06771da0891fc4b4a835cf26604e14ccdb7522159ed17fbd4640fa924"
+  },
+  "11LTRATT.CFA": {
+   "bytes": 5016,
+   "sha256": "5c730d741fbdc9f547fc5dcbfc2a6b51556ee9990f9229cdfad765371041fb5a"
+  },
+  "11LTRBOW.CFA": {
+   "bytes": 5955,
+   "sha256": "396105ceca4b5595389ba1300161a955bd668fb265ad1d48223648cd9a43b61b"
+  },
+  "11LTRWLK.CFA": {
+   "bytes": 11582,
+   "sha256": "f48d70abb6f2dd58f94e5c9b7ea4f960ee6439e9200b17634b6d6fabd45b4a53"
+  },
+  "12CHNWLK.CFA": {
+   "bytes": 12474,
+   "sha256": "04e5a76ad3f9cec1b4f4d480c2961457cd1f90cf7784f800fa064982e8e974f1"
+  },
+  "12LTRWLK.CFA": {
+   "bytes": 10558,
+   "sha256": "b15b9be299f758a5cdaea0f3e54b125bcc2132e51d05b6ca6477651579604d21"
+  },
+  "13CHNWLK.CFA": {
+   "bytes": 11463,
+   "sha256": "d5f92ae22aea5bb9479f9cb53ca767f9d938c4295ba87117d0fa34351e41adae"
+  },
+  "13LTRWLK.CFA": {
+   "bytes": 9366,
+   "sha256": "43a9e13b335fab8972ed82b7676a831014a98bfc41e0815c3ed7d71c7b935846"
+  },
+  "14CHNWLK.CFA": {
+   "bytes": 11830,
+   "sha256": "b8aeda645fbc33c8ea1ac27add61350f52efa7fd92123042604226f080fbbe73"
+  },
+  "14LTRWLK.CFA": {
+   "bytes": 10076,
+   "sha256": "6ea043ba1bfa6fb7d16719cef3690211666008d2b5b0727097152ef8f03552dd"
+  },
+  "15CHNWLK.CFA": {
+   "bytes": 13148,
+   "sha256": "3977b8ad97e53d364f45a95ad1a12dd1aaa85e16416c4e8c703e0c9c698d183c"
+  },
+  "15LTRWLK.CFA": {
+   "bytes": 11404,
+   "sha256": "46717b6eaccb7054b33819e7680840b228cc04d1685989754dc5a802d1e15f41"
+  }
+ }
+}

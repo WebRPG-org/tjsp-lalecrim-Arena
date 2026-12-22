@@ -8,6 +8,16 @@
 
 Manter inicialmente o runtime MV e os módulos próprios existentes; JavaScript executa o jogo e Python pode apoiar geração/validação. **Autorização vigente na continuação A2-E (posterior a60f969b): alterações de capacidade necessárias aos mapas completos e à exploração contínua estão autorizadas**, sem exigir nova aprovação prévia por mudança. Fundamentar em inspeção e testes, limitar/documentar o delta e comunicar seus impactos. Não iniciar migração, consolidação geral de plugins ou refatoração ampla por associação. Execução local tem um único procedimento em [EXECUCAO_LOCAL.md](EXECUCAO_LOCAL.md), sem limpeza de dados/namespace ou reload automático.
 
+## Divisão de responsabilidades — diretriz confirmada
+
+| Responsável pelo trabalho | Escopo |
+| --- | --- |
+| Codex | Produção de imagens, variantes, animações e integração das entregas |
+| Claude | Lógica, pesquisa e documentação em tarefas isoladas |
+| Responsável pelo projeto | Aprovação visual, validação manual e decisões de direcionamento/escopo |
+
+As decisões registradas diretamente ao Claude foram confirmadas pelo responsável como suas. São direcionamento válido; distinguir cada decisão de uma hipótese do autor e da autorização de executá-la. A integração documental não autoriza implementar adaptações, antecipar assets ou presumir aprovação visual/manual. Não substituir geração de imagens por desenhos procedurais. Preservar branches/worktrees e propostas em avaliação. Esta divisão não inicia trabalho paralelo ou delegação por si só: cada tarefa mantém seu recorte autorizado.
+
 ## Entregas integradas
 
 Quando o responsável autorizar a integração de etapas dependentes, reunir o trabalho numa feature e fazer commits por etapa. Em Stonekeep, a ordem é encontros e portas, tesouros e descanso, ligação à campanha. Concentrar as verificações em cobertura e acesso, persistência e percurso de campanha. A avaliação manual fica para o percurso integrado. Registrar ambiguidades e avançar nas partes independentes. Pedir decisão somente quando faltar uma condição do caminho obrigatório ou for preciso mudar o escopo.
