@@ -81,20 +81,35 @@ Escolhas do projeto, separadas das evidências acima. Não descrevem o comportam
 | O dano terá pose de reação ou só um efeito? | "O dano terá pose de reação" | O original mantém o quadro e cria só o efeito |
 | Na derrota, o inimigo some, vira corpo genérico ou tem queda própria? O corpo fica no mapa? | "tem queda própria. O corpo fica no mapa." | O original troca direto por um corpo genérico; a permanência do corpo coincide com ele |
 
-- **Alcance:** este documento trata do Mage e do Spellsword. O responsável não disse se as respostas valem para outros humanos.
+Complemento respondido no mesmo dia:
+
+| Pergunta | Resposta |
+| --- | --- |
+| Até quando o corpo fica no mapa? | "Enquanto o jogador não for para outro mapa ou o loot for coletado." |
+| Ele bloqueia a passagem? | "Não bloqueia a passagem" |
+| O loot fica guardado nele? | "O loot fica guardado nele." |
+| Dano e queda valem só para Mage e Spellsword ou para todos os humanos? | "Vale para todos os humanos" |
+
+- **Leitura da permanência:** o corpo sai no que ocorrer primeiro, a troca de mapa ou a coleta do loot.
+- **Alcance:** todos os inimigos humanos. A pesquisa das famílias visuais acima continua restrita a Mage e Spellsword. O gesto de conjuração é decisão separada, só do Mage.
 - **Situação:** direção registrada, sem autorização para gerar imagens, alterar fichas e prompts ou implementar.
-- **Cuidado para a integração:** hoje o [combate do projeto](COMBATE.md) registra que o derrotado é apagado do mapa. Manter o corpo exigirá mudar essa regra em tarefa própria.
+
+### Cuidados para a integração
+
+As decisões divergem de duas regras vigentes, que não foram alteradas aqui e exigem tarefa própria:
+
+- [COMBATE.md](COMBATE.md) registra que o derrotado é apagado do mapa.
+- [LOOT.md](LOOT.md) registra coleta automática após a vitória. Guardar o loot no corpo muda o momento da coleta.
 
 ## O que continua em aberto
 
 O original não oferece quadros de referência para a reação e a queda.
 
-1. **Imagem do corpo no mapa:** se deriva da queda própria de cada inimigo ou se será comum.
-2. **Permanência:** até quando o corpo fica, e o que ocorre ao sair do mapa, salvar ou haver retorno dos inimigos.
-3. **Passagem:** se o corpo bloqueia o caminho.
-4. **Loot:** se o corpo será o ponto de coleta ou apenas visual.
+1. **Loot não coletado:** o que acontece com ele quando o jogador troca de mapa.
+2. **Corpo sem loot ou coleta parcial:** quando o corpo sai nesses casos.
+3. **Salvar e carregar:** se o corpo e seu loot são preservados no mesmo mapa.
+4. **Imagem do corpo no mapa:** se deriva da queda própria de cada inimigo ou se será comum.
 5. **Sangue:** se acompanha a pose de reação e com que intensidade.
-6. **Outros humanos:** se as decisões se estendem a eles.
 
 ## Verificação
 
