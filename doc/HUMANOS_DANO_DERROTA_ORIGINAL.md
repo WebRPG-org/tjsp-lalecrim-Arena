@@ -101,6 +101,13 @@ Segundo complemento, também de 22/12/2026. É a regra vigente:
 | Com ou sem sangue? | "Pode colocar sangue de forma discreta." |
 
 - **Leitura da permanência:** trocar de mapa não remove mais o corpo. Ele sai com a coleta completa ou com o reset da dungeon. Com coleta parcial, permanece com o restante. Um corpo sem loot fica até o reset; este último caso é dedução, não resposta literal.
+Terceiro complemento, de 22/12/2026, sobre o reset da dungeon. Leandro aceitou as duas recomendações apresentadas:
+
+| Pergunta | Recomendação aceita | Resposta |
+| --- | --- | --- |
+| No reset, o loot não coletado se perde junto com o corpo? | Sim, exceto itens de quest | "Seguir recomendalçao" |
+| O corpo de inimigos de quest, que não voltam no reset, some mesmo assim? | Sim, se não houver item de quest nele | "Seguir recomendação" |
+
 - **Alcance:** todos os inimigos humanos. A pesquisa das famílias visuais acima continua restrita a Mage e Spellsword. O gesto de conjuração é decisão separada, só do Mage.
 - **Situação:** direção registrada, sem autorização para gerar imagens, alterar fichas e prompts ou implementar.
 
@@ -111,7 +118,7 @@ Os documentos abaixo não foram alterados. As mudanças exigem tarefa própria:
 - [COMBATE.md](COMBATE.md) registra que o derrotado é apagado do mapa.
 - [LOOT.md](LOOT.md) registra coleta automática após a vitória. Guardar o loot no corpo muda o momento da coleta.
 - **Save:** [LOOT_M01_13.md](LOOT_M01_13.md) guarda recibos, itens reservados e pendentes; [ENCONTROS_M01_15.md](ENCONTROS_M01_15.md) guarda área e derrota de cada inimigo. Nenhum dos dois descreve um corpo com loot próprio. A persistência pedida provavelmente exigirá novos dados no save, com tratamento para saves antigos e sem conceder o loot duas vezes. O código não foi analisado.
-- **Reset:** a regra atual reativa os inimigos comuns ao sair de uma dungeon já concluída; os específicos de quest não voltam. Será preciso ligar a retirada do corpo a esse momento e definir o caso dos inimigos de quest.
+- **Reset:** a regra atual reativa os inimigos comuns ao sair de uma dungeon já concluída; os específicos de quest não voltam. Será preciso ligar a retirada do corpo a esse momento, inclusive para os inimigos de quest, e verificar antes se há item de quest no corpo.
 - **Piloto da dungeon 39:** o [documento do piloto](HAMMERFELL_DUNGEON39_PILOTO.md) prevê sessão descartável e sem respawn. Hoje não há reset ali que retire um corpo.
 - **Sangue:** a [direção de arte](DIRECAO_DE_ARTE.md) pede não depender de violência gráfica, o que combina com o uso discreto.
 
@@ -119,8 +126,7 @@ Os documentos abaixo não foram alterados. As mudanças exigem tarefa própria:
 
 O original não oferece quadros de referência para a reação e a queda.
 
-1. **Loot no reset:** se o que não foi coletado se perde quando o reset retira o corpo. "Mantenha o loot até ser coletado" e "some com [...] reset da dungeon" admitem leituras diferentes nesse caso.
-2. **Inimigos de quest:** quando some o corpo de quem não volta no reset.
+As perguntas feitas ao responsável sobre dano, queda, corpo e loot foram respondidas. Resta um detalhe para a tarefa de implementação: como preservar o item de quest no corpo de um inimigo comum, que volta no reset. O corpo pode permanecer ou o item pode ser guardado de outra forma.
 
 ## Verificação
 
