@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-22",
+ "method": "Leitura estática do ACD.EXE descompactado e leitura do GLOBAL.BSA. Endereço = posição no arquivo descompactado; segmento de dados em 0x3BA00. Nenhuma execução do jogo.",
+ "files": {
+  "ACD.EXE descompactado": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+  "GLOBAL.BSA": "345385c1565d9ca73e2d59d71a422498135485e2d01d4df66355ed804209042d"
+ },
+ "executable": [
+  {
+   "at": "0x423b6",
+   "kind": "dado",
+   "reading": "Modelos de nome: caminhada, ataque genérico e arco (DS:69B6, 69C3, 69D0)",
+   "hex": "3040585858776c6b2e6366610030405858586174742e636661003040585858626f772e63666100"
+  },
+  {
+   "at": "0x423dd",
+   "kind": "dado",
+   "reading": "Modelos próprios: magswd, magstf, magspl, mnkkic (a partir de DS:69DD; magspl em DS:69F7, mnkkic em DS:6A04)",
+   "hex": "30406d61677377642e6366610030406d61677374662e6366610030406d616773706c2e6366610030406d6e6b6b69632e63666100"
+  },
+  {
+   "at": "0x363a9",
+   "kind": "dado",
+   "reading": "Armas permitidas ao Mage: 1 Dagger, 0 Staff",
+   "hex": "0100"
+  },
+  {
+   "at": "0x3e450",
+   "kind": "dado",
+   "reading": "Bytes de classe do Mage (0x20) e do Spellsword (0x21); ambos com o sinal 0x20",
+   "hex": "2021"
+  },
+  {
+   "at": "0x252b3",
+   "kind": "código, leitura estática",
+   "reading": "Gerador de equipamento do humano: classe sem armadura pula para 0x2532E",
+   "hex": "1e56060fb64405501e569a577794115e1f58508d7c6e7263"
+  },
+  {
+   "at": "0x2532e",
+   "kind": "código, leitura estática",
+   "reading": "Todo humano segue para o sorteio de arma",
+   "hex": "5be8180083fb00750c3d000074078bd883ef13ebece85f00075e1fcb"
+  },
+  {
+   "at": "0x2534a",
+   "kind": "código, leitura estática",
+   "reading": "Sorteia a arma na lista da classe e a equipa",
+   "hex": "83e31f5357b8a03b8ed88ec0b8110083fb0d7420b876328ee803db658bb7253c23f6750db80f009aa3559411050200eb03e85600a394129a6e5594113d02008b1e941277079a22e99411eb059ab2e894115fe87400588b1e9412c3"
+  },
+  {
+   "at": "0x18c5a",
+   "kind": "código, leitura estática",
+   "reading": "Tipo da arma equipada em DS:0D49: arma 0 dá 0; 1 a 10 dão 1; arcos dão 6; sem arma dá 7 ou mais",
+   "hex": "68a03b0fa1560ee8ec0183feff750eb80300bb0100e83d00050700eb32837c06ff742c0fb604e853028bd833c083fb00741d4083fb0b721783fb0f770f740883eb0b03c340eb08b80500eb03b8060064a2490d5ec3"
+  },
+  {
+   "at": "0x26cca",
+   "kind": "código, leitura estática",
+   "reading": "Monta o nome da caminhada e, em seguida, um nome de ataque",
+   "hex": "1e0fa01fbeb669e86f01a138a8e823018b3e40a8c60500"
+  },
+  {
+   "at": "0x26dfd",
+   "kind": "código, leitura estática",
+   "reading": "Família sem nome próprio: arco se o tipo é 6; senão ataque genérico",
+   "hex": "bec369e81000720a803e490d067503bed069e83100c3"
+  },
+  {
+   "at": "0x26e1f",
+   "kind": "código, leitura estática",
+   "reading": "Família 4 (mag): tipo 1 usa o nome 0 (magswd); tipo 0 usa o nome 1 (magstf); outro tipo volta ao genérico (magatt)",
+   "hex": "833e36a804751b33c9803e490d01740841803e490d00750abedd699a9f559411f9c3f8c3"
+  },
+  {
+   "at": "0x1a47a",
+   "kind": "código, leitura estática",
+   "reading": "Encontro: chamada ao montador de nomes na criação",
+   "hex": "9a23048626"
+  },
+  {
+   "at": "0x1af9",
+   "kind": "código, leitura estática",
+   "reading": "Carrega em sequência os nomes montados",
+   "hex": "f704ffff74195653b9ffff0ee854ff5b5ef604ff740346ebf846f604ff75e7cb"
+  },
+  {
+   "at": "0x1e16",
+   "kind": "código, leitura estática",
+   "reading": "Escolha entre golpe e distância: limite 0xAA até o jogador",
+   "hex": "23ed0f85b8008b048b5c048b0ed0c38b16d4c32bc17902f7d82bda7902f7db3bc3720193c1e80203c33daa000f878e00"
+  },
+  {
+   "at": "0x1e7d",
+   "kind": "código, leitura estática",
+   "reading": "Golpe do humano: quando rand & 7 = 0, quadro 5 e sinal 0x10; não consulta classe nem magia",
+   "hex": "8e2642108b5c1264f7870d040010750bf7440f10000f850b01eb0c83640ffe807c0d060f83fd00c6440d00e8fd4f2507000f85ef008b5c128e26421064f7870d040010750bc6440d05834c0f10e9d400"
+  },
+  {
+   "at": "0x22c5",
+   "kind": "código, leitura estática",
+   "reading": "Quadros do humano: com 0x10 avança 6, 7, 8 e aplica o golpe ao chegar a 9; sem golpe percorre 0 a 5; com o sinal 1 volta ao quadro 0",
+   "hex": "f7440f10007520807c0d087440f7440f0100750ee812fa7209fe440d807c0d06722bc6440d00c3fe440d807c0d09721d568b4412a30014c7060214a40133c09ad800a12a5ec6440d0883640fef"
+  },
+  {
+   "at": "0x1995",
+   "kind": "código, leitura estática",
+   "reading": "Fora da vista frontal, quadro 6 ou maior volta a 0",
+   "hex": "88440c240774268b5c128e26421064f7870d040010750c807c0d067210c6440d00eb0a807c0d087204c6440d00"
+  },
+  {
+   "at": "0x1ed4",
+   "kind": "código, leitura estática",
+   "reading": "Distância: classe com 0x20 e linha de visada; sinal 1; lança a magia quando rand % 22 = 0; não grava quadro",
+   "hex": "e84e0183640ffee810fe0f82bf008b5c128e26421064f7871a0400020f85ad0064f7870d040010754664f6470520743a0fa05356e840045e5b0fa1722d56e88d005e73265051834c0f01e8874f33d2b91600f7f123d25958757364294f66568bfe8bf39a4501cf295ec383640ffec3"
+  },
+  {
+   "at": "0x1fa2",
+   "kind": "código, leitura estática",
+   "reading": "Escolhe a magia e confere os pontos",
+   "hex": "64f64705207444b8c800640fb64f064133d2f7f16439476672315333c0bb1000900ee8234f8bd88a8759625b509a7506cf29658b4432640fb64f064133d2f7f1643947668bc85872d1f9c3f8c3"
+  },
+  {
+   "at": "0x29e35",
+   "kind": "código, leitura estática",
+   "reading": "Lançamento: cria projétil ou, em magia pessoal, o efeito 0x19; não altera o quadro do inimigo",
+   "hex": "64f7841a040002757557e87200640fb64c0641894f08e8b70b8977048c6706e8120589378c6f0265807c24007e30834f0a20c74714feff8bf35f8b058b5d048b0ed0c38b16d4c39a26120000ff750a5789450a8bdf0ee844015f8f450acb0fb4770489365c0d8c265e0dc7065a0d01008bf3e887075eb819009ae5270000cb"
+  }
+ ],
+ "archive": {
+  "01MAGATT.CFA": {
+   "bytes": 8636,
+   "sha256": "64e8e43356b166e3624744e9cc7d0d1a1298fa033c791594391ab39db153af84",
+   "frames": 3
+  },
+  "01MAGSPL.CFA": {
+   "bytes": 11145,
+   "sha256": "476cf6ed42f58dc85a2c6f1685da6335e6bcc36753f8ced07bf925ac29b3f86f",
+   "frames": 3
+  },
+  "01MAGSTF.CFA": {
+   "bytes": 11006,
+   "sha256": "e5a2f3be46de1536de063442feb5ab5e3b4474496f81e135ac6739e4eaa23533",
+   "frames": 3
+  },
+  "01MAGSWD.CFA": {
+   "bytes": 10161,
+   "sha256": "6bd3d4e51f4fd1cf3452dd68147fbfdb4199fec2c6ead3eb1be54e517da256a5",
+   "frames": 3
+  },
+  "01MAGWLK.CFA": {
+   "bytes": 17882,
+   "sha256": "5e51a8fea176238e3a1cef3e64520f37244639c4b203454e5e3055057ffe7dea",
+   "frames": 6
+  },
+  "11MAGATT.CFA": {
+   "bytes": 6322,
+   "sha256": "42f03c6a8c5bc0168f2b8d5f415531b0073a2c1d612a2353b7c18383bea19e56",
+   "frames": 3
+  },
+  "11MAGSPL.CFA": {
+   "bytes": 6821,
+   "sha256": "b8d46da08ef4cd7f70577e55de0e461fe5a7a5f900ca821b7c5115fb8c37eac7",
+   "frames": 3
+  },
+  "11MAGSTF.CFA": {
+   "bytes": 6908,
+   "sha256": "5e4dcbad9f7e7773b5167aa43d8aec7ae4c40adf46039a8b269b70712f5c5a7a",
+   "frames": 3
+  },
+  "11MAGSWD.CFA": {
+   "bytes": 6482,
+   "sha256": "8546ce04248ed8053596bdbf01dbf927e75258ed052b1879b0fbad4cd8b3824a",
+   "frames": 3
+  },
+  "11MAGWLK.CFA": {
+   "bytes": 15948,
+   "sha256": "82ac1b7577891f24c9e7912bda5dc93b853482b01c4396031b7ed8278c944c87",
+   "frames": 6
+  }
+ },
+ "references": {
+  "method": "Ocorrências do deslocamento de 16 bits em todo o código (0 a 0x3BA00). Só indicam referência direta.",
+  "magswd DS:69DD": [
+   "0x26e38"
+  ],
+  "magstf DS:69EA": [],
+  "magspl DS:69F7": []
+ },
+ "splFilesInArchive": [
+  "01MAGSPL.CFA",
+  "11MAGSPL.CFA"
+ ]
+}
