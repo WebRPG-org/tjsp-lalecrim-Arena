@@ -595,12 +595,12 @@
     ],
     "infCommand": "+2",
     "identifiedAs": "Chave de ferro; wiki + tabela de nomes originais, sem dedução pela aparência",
-    "state": "Original grant, equality eligibility and one-key consumption established by focal static reading; optional collectible/use still absent in adaptation; original save/reset unconfirmed",
+    "state": "Optional source and five compatible locks implemented; original static rule retained; auxiliary gate and original save/reset unconfirmed",
     "specificDoorLinkConfirmed": true,
     "primaryCampaignKeyRequirement": false,
-    "runtimeChanges": false,
+    "runtimeChanges": true,
     "evidence": "doc/evidencias/stonekeep-chave-regra-original/rastreamento.json",
-    "nextDependency": "Explicit scoped implementation/adaptation of optional collectible and consumable door use alongside existing Forçar a porta; original auxiliary gate and save/reset remain limited",
+    "nextDependency": "Owner manual evaluation deferred; provisional generic gold key for iron identity; original auxiliary gate and save/reset remain limited",
     "linkEvidenceKind": "Static original executable path, normal door context with E3A1 zero; not observed DOS gameplay",
     "eligibleLockByte": 2,
     "eligibleOriginalDoors": [
@@ -626,6 +626,19 @@
       ]
     ],
     "consumption": "One matching key slot consumed; selected lock coordinate invalidated in loaded state",
-    "previousEvidence": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json"
+    "previousEvidence": "doc/evidencias/stonekeep-chave-opcional/diagnostico.json",
+    "implementation": {
+      "branch": "feature/m02-stonekeep-chave-opcional",
+      "base": "36dc313011676accc39d856fe81997d0d0c9d758",
+      "eventId": 841,
+      "itemId": 12,
+      "sourceId": "stonekeep.iron-key",
+      "treasuresUnchanged": 22,
+      "optionalKeySources": 1,
+      "forcePreserved": true,
+      "persistence": "Existing source and operation receipts + individual self-switch B; explicit project adaptation, no save-format change",
+      "evidence": "doc/evidencias/stonekeep-chave-opcional/resultado.json",
+      "manual": "Deferred, no presumed approval"
+    }
   }
 }

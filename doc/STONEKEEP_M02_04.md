@@ -2,7 +2,9 @@
 
 ## Chave opcional MIF(40,30) — diagnóstico de função e fechaduras
 
-**Estado vigente: regra original rastreada estaticamente; fonte e uso ainda não implementados na adaptação.** Base develop `7933c5939a2bca87cdf7d164bf0ea4336e3dea78`, main `e2346e6`; feature `feature/m02-stonekeep-chave-regra-original`. O comando `+2` concede um exemplar de chave de ferro. No caminho original examinado, ela abre **uma das cinco portas cujo terceiro byte LOCK é2**, consumindo um exemplar e invalidando a fechadura daquela porta na memória. A associação agora decorre do carregador e da comparação executável, **não da mera igualdade dos números, nomes ou proximidade**.
+**Estado vigente: fonte única e uso opcional implementados na campanha**, na feature `feature/m02-stonekeep-chave-opcional`, a partir de develop `36dc313011676accc39d856fe81997d0d0c9d758`. O contrato/gerador anexa o evento841 e o item importante12, sem alterar os22tesouros. Ver [implementação e verificação focal](#implementação-opcional--fonte-consumo-e-persistência).
+
+**Proveniência da regra original:** pesquisa integrada a partir da base develop `7933c5939a2bca87cdf7d164bf0ea4336e3dea78`, main `e2346e6`; feature `feature/m02-stonekeep-chave-regra-original`. O comando `+2` concede um exemplar de chave de ferro. No caminho original examinado, ela abre **uma das cinco portas cujo terceiro byte LOCK é2**, consumindo um exemplar e invalidando a fechadura daquela porta na memória. A associação agora decorre do carregador e da comparação executável, **não da mera igualdade dos números, nomes ou proximidade**.
 
 [Manifesto do rastreamento](evidencias/stonekeep-chave-regra-original/rastreamento.json) · [verificação focal](evidencias/stonekeep-chave-regra-original/verificacao.json) · [matriz operacional](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json).
 
@@ -17,7 +19,7 @@ O [diagnóstico anterior](evidencias/stonekeep-chave-opcional/diagnostico.json) 
 | Comando |TRIG(40,30,8,255) → TEXT8 → `+2` |8 seleciona texto;255 indica ausência de som;2 é o valor concedido pelo parser |
 | Identidade |Segunda entrada KeyNames, corroborada pela wiki local Fang Lair(quest),p2 |Chave de ferro; não deduzida da aparência |
 | Adaptação |**Map015(150,93)**, footprint149–151/92–94 |`MV=(3+3*(89−X),3+3Y)`, espelhamentoX, célula original3×3. Map012(126,93) é histórico |
-| Consumidor atual |Não há fonte coletável/contrato de chave de ferro |Não integra os22tesouros comuns; não cadastrar recompensa genérica por associação |
+| Consumidor atual |Fonte `stonekeep.iron-key`, evento841, item12; cinco portas originais abaixo |Fonte opcional separada dos22tesouros; uso consome um exemplar, Forçar preservado |
 
 ### Fontes, método e reprodução
 
@@ -73,11 +75,31 @@ O byte1/3 não aceita esse exemplar pelo teste de igualdade; isso **não prova i
 
 Verificadas identidades/hashes,12LOCK/1TRIG da fonte, projeção espelhada, cinco correspondências e as faixas de código. Um **modelo controlado** das gravações testa consumo de um slot, invalidação somente da fechadura escolhida, não reutilização desse exemplar em outra porta, segunda chave igual e ausência de consumo sem correspondência. Não executa instruções originais e não equivale a teste funcional, persistência de save ou balanceamento. Nenhum teste da campanha repetido numa entrega sem mudança funcional.
 
-**Adaptação preservada:** as12portas continuam `forceableOrdinary`,45atualizações×nível, sem exigência de item/custo/classe. Fonte `stonekeep.parchment`, item7/MQ02 etapas40–50, continua independente da chave. O acesso estático já demonstrado à ilha (91passos; aproximação41,27→41,28→41,29→41,30→40,30) é reutilizado, não reavaliado como caminhada original. Totais permanecem **180encontros,70portas,22tesouros e6refúgios**. Nenhum runtime, mapa, gerador, item, recompensa, formato de save ou arquivo do diário foi alterado.
+**Adaptação preservada:** as12portas continuam `forceableOrdinary`,45atualizações×nível, sem exigência de item/custo/classe. Fonte `stonekeep.parchment`, item7/MQ02 etapas40–50, continua independente da chave. O acesso estático já demonstrado à ilha (91passos; aproximação41,27→41,28→41,29→41,30→40,30) é reutilizado, não reavaliado como caminhada original. Totais permanecem **180encontros,70portas,22tesouros e6refúgios**. Na entrega histórica do rastreamento não houve alteração funcional. A implementação posterior está delimitada abaixo; não altera recompensas/tabelas, formato de save ou diário.
 
-**Classificação:** conteúdo opcional ausente na adaptação; a antiga lacuna de regra de concessão/vínculo/consumo está resolvida no caminho estático identificado. Continuam limitados o contexto E3A1 e os ciclos de save/reset do original. Não houve observação de gameplay; os dados não autorizam presumir todos os detalhes da implementação futura.
+**Classificação atual:** conteúdo opcional implementado por autorização posterior; a antiga lacuna de regra de concessão/vínculo/consumo está resolvida no caminho estático identificado. Continuam limitados o contexto E3A1 e os ciclos de save/reset do original. Não houve observação de gameplay; os dados não autorizam presumir todos os detalhes da implementação futura.
 
-**Menor recorte futuro proposto, não iniciado:** cadastrar a fonte única em(40,30), um exemplar de chave de ferro e uso opcional consumível nas cinco portas listadas, com recibo por origem e remoção do bloqueio individual persistentes pelos contratos atuais. Preservar o método Forçar a porta e a independência da quest; não tornar a chave requisito. A persistência por recibos do projeto deve ser documentada como adaptação, sem atribuí-la ao original. Essa futura tarefa precisará definir explicitamente como a opção de chave convive com Forçar a porta e validar saves anteriores/coleta/uso único. Não copiar endereços ou slots do original para o formato de save do projeto.
+### Implementação opcional — fonte, consumo e persistência
+
+Fonte em MIF(40,30), **Map015(150,93), evento841**, ID `stonekeep.iron-key`; item importante12 **Chave de ferro**. Coleta por ação do evento, com recibo `stonekeep/key/collect` e registro de origem nos contratos existentes de `MVStateStore`/`ArenaPersistence`. Não usa a recuperação de itens obrigatórios da quest: a fonte não repõe uma chave consumida. A página A oculta a fonte; ao carregar um save anterior, o evento novo é hidratado sem concessão automática. Não há migração, novo namespace ou mudança de formato de save.
+
+| Porta original MIF | Centro Map015 | ID existente |
+| --- | --- | --- |
+| (10,33) | (240,102) | `stonekeep.b3.door.mif10.33` |
+| (21,42) | (207,129) | `stonekeep.b3.door.mif21.42` |
+| (29,42) | (183,129) | `stonekeep.b3.door.mif29.42` |
+| (39,44) | (153,135) | `stonekeep.access.door.mif39.44` |
+| (12,46) | (234,141) | `stonekeep.b3.door.mif12.46` |
+
+O gerador resolve os IDs pelas coordenadas originais em `doors`, validando `lockValue=2` e `forceableOrdinary`. Diante de uma dessas portas trancadas com chave, as opções são **Usar chave de ferro / Forçar a porta / Cancelar**; cancelar é a seleção inicial. Sem chave, ou nas outras sete fechaduras, permanece **Forçar a porta / Voltar**. Destrancar consome exatamente um exemplar, registra `stonekeep/key/unlock/<id da porta>` e B nos nove componentes da porta. Reabrir não consome. Falha na atualização do inventário, abertura ou recibo restaura inventário, persistência, self-switches e transição. Forçar continua disponível com/sem chave, com o trabalho atual45atualizações×nível, sem consumo da chave ou recibo de uso.
+
+**Adaptação explícita:** a persistência da fonte e dos desbloqueios por recibos do projeto não é prova do ciclo de save/reset original, que continua inconclusivo, assim como o bloqueio auxiliar E3A1. O desbloqueio individual preserva as demais portas. O item não pertence às tabelas de loot, não muda MQ02/pergaminho, encontros, descanso, força, EXP ou ouro. Os180encontros,70portas,22tesouros e6refúgios são preservados; há **uma fonte opcional de chave**, contada separadamente.
+
+**Representação reutilizada:** sprite `!$Arena_QuestObjects_V01`, linha da chave genérica; ícone recortado da peça compatível em `Arena_M03_QuestIcons_V01` (não ativa MQ03). A aparência dourada é provisória para a identidade de ferro documentada. Não houve geração/alteração de imagem. O item é importante, sem uso pelo menu; o consumidor autorizado é a escolha na fechadura.
+
+**Reprodução:** `node tools/build-stonekeep-whole.cjs` gera a fonte e os contratos por `tools/stonekeep-optional-key.cjs`. O gerador combinado `tools/build-rihad-arrival.cjs` também preserva item/ícone/fonte. Teste focal: `node tools/test-stonekeep-optional-key.cjs` (Playwright/Chrome, servidor próprio e contexto descartável). Resultado e limites em [resultado](evidencias/stonekeep-chave-opcional/resultado.json); histórico das tentativas de preparação em [tentativas](evidencias/stonekeep-chave-opcional/tentativas.json). Fixtures controladas e save nativo recém-gerado pelo build anterior completo são identificados; não são saves pessoais ou fixture histórica arquivada, nem avaliação de variedade/balanceamento. Testes manuais continuam adiados, sem aprovação presumida. Não se repete a campanha inteira.
+
+**Resultado automatizado:** Chrome159.0.8154.113, servidor próprio e perfil descartável. Caminho de91passos desde a entrada normal de Map015 até a fonte, sem through e com movimento nativo acelerado; patrulhas pausadas apenas no teste. Coleta única, cinco fechaduras, cancelamento, falhas controladas de abertura/contagem/recibo, rejeição de porta incompatível, reabertura, Forçar com/sem chave e saves antes/depois aprovados na execução focal. Duas reconstruções compararam519arquivos; estáveis, sem erros JavaScript ou recursos ausentes. As verificações são técnicas com fixtures, não aprovação manual, cobertura integral de saves históricos ou avaliação de M02-BAL.
 
 **A1 é bloqueio de evidência:** tentativa `642baad` não observou travessias; quatro blocos continuam indeterminados e sólidos. Mantida a direção de retomar assets após as pendências necessárias de Stonekeep, sem produção artística agora. Testes manuais e M02-BAL adiados; propostas visuais separadas; Pages congelado em `mq02-test-42bd59e`; sem conclusão de Stonekeep/M02.
 
@@ -283,7 +305,7 @@ A auditoria abre cada porta a partir de um lado já alcançável e respeita as f
 
 ### Provisões, saves e verificação
 
-Os **22 eventos de tesouro existentes** correspondem às22 posições ITEM2–8 inventariadas em STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. A base anterior tinha18 eventos; os quatro de A3 foram anexados como837–840, sem deslocar fontes ou refúgios anteriores. Usam a tabela vigente e a reserva de2–8moedas quando a rolagem vier vazia, com recibo individual por coordenada. Baús conservam a interação existente, sem fechadura específica. [Delta de A3](#quatro-tesouros-de-a3--integração-focal). A chave de ferro MIF(40,30) continua opcional e sem implementação; o rastreamento vigente no início deste documento vincula estaticamente cinco portas e demonstra consumo, preservando as limitações de contexto/save/reset originais.
+Os **22 eventos de tesouro existentes** correspondem às22 posições ITEM2–8 inventariadas em STKEEP1.INF, incluindo pilhas, equipamento, corpos e baús. A base anterior tinha18 eventos; os quatro de A3 foram anexados como837–840, sem deslocar fontes ou refúgios anteriores. Usam a tabela vigente e a reserva de2–8moedas quando a rolagem vier vazia, com recibo individual por coordenada. Baús conservam a interação existente, sem fechadura específica. [Delta de A3](#quatro-tesouros-de-a3--integração-focal). A chave de ferro MIF(40,30) continua opcional e foi implementada como fonte própria, fora desses22tesouros; a seção vigente no início deste documento registra as cinco portas, o consumo e a persistência adaptada, preservando as limitações de contexto/save/reset originais.
 
 Seis plataformas secas acessíveis do tipo 0x1808 usam o descanso autorizado. MIF (50,60) é o sétimo candidato; o diagnóstico delimitado confirma plataforma seca, mas três possíveis acessos dependem de travessia sobre volumes baixos ainda não comprovada. [Dimensões, cadeias e observação faltante](#refúgio-mif5060--diagnóstico-delimitado). Recuperação ocorre por interação e preserva derrotas, quest e recibos. Balanceamento de provisões e encontros fica para depois do teste integrado.
 

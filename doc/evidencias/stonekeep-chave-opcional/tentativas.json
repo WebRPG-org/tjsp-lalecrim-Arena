@@ -1,0 +1,22 @@
+{
+  "scope": "Preparation failures in the new focal test, not reproduced gameplay defects",
+  "attempts": [
+    {
+      "issue": "Test referenced config.refuges, but recovery points are in ArenaRecovery.restPoints",
+      "correction": "Read existing recovery contract; no runtime change"
+    },
+    {
+      "issue": "Controlled character name exceeded existing20-character limit",
+      "correction": "Short fixture name; no character rule change"
+    },
+    {
+      "issue": "Test shallow-copied captured source data before removing expected delta, changing its later save-load expectation",
+      "correction": "Deep-copy expected state before comparison; no persistence change"
+    },
+    {
+      "issue": "An initial browser run was stopped during door checks while investigating long waits; already passed collection checks were not treated as a full pass",
+      "correction": "Added15-second browser wait deadlines and per-door progress; no gameplay change. Native route search proved slow rather than a reproduced door defect."
+    }
+  ],
+  "historicalEvidence": "diagnostico.json and verificacao.json retained unchanged; no personal or archived historical save accessed"
+}
