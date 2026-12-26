@@ -1,0 +1,113 @@
+{
+  "base": "36dc313011676accc39d856fe81997d0d0c9d758",
+  "browser": "159.0.8154.113",
+  "checks": [
+    "Previous complete-build native save: source hydrated, no automatic key grant, all prior receipts/enemies/quests/inventory preserved.",
+    "Normal arrival route + keyboard source interaction; native before/after saves, reentry and repeated interpreter command grant once.",
+    "All five original locks: cancel, key choice by keyboard, exactly one of two controlled exemplars consumed, individual receipt, close/reopen/repeat/load without extra consumption.",
+    "Incompatible lock rejected; cancel and injected opening/count/receipt failures plus invalid side preserve item, switches, persistent state and transition.",
+    "Force option with and without key preserves quantity and does not create a key-use receipt.",
+    "Natural one-key source remains absent after consumption, native save/load and map reentry."
+  ],
+  "route": {
+    "start": [
+      153,
+      15
+    ],
+    "end": [
+      150,
+      93
+    ],
+    "steps": 91,
+    "through": false
+  },
+  "uses": [
+    {
+      "id": "stonekeep.b3.door.mif10.33",
+      "original": [
+        10,
+        33
+      ],
+      "center": [
+        240,
+        102
+      ],
+      "consumed": 1,
+      "remaining": 1
+    },
+    {
+      "id": "stonekeep.b3.door.mif21.42",
+      "original": [
+        21,
+        42
+      ],
+      "center": [
+        207,
+        129
+      ],
+      "consumed": 1,
+      "remaining": 1
+    },
+    {
+      "id": "stonekeep.b3.door.mif29.42",
+      "original": [
+        29,
+        42
+      ],
+      "center": [
+        183,
+        129
+      ],
+      "consumed": 1,
+      "remaining": 1
+    },
+    {
+      "id": "stonekeep.access.door.mif39.44",
+      "original": [
+        39,
+        44
+      ],
+      "center": [
+        153,
+        135
+      ],
+      "consumed": 1,
+      "remaining": 1
+    },
+    {
+      "id": "stonekeep.b3.door.mif12.46",
+      "original": [
+        12,
+        46
+      ],
+      "center": [
+        234,
+        141
+      ],
+      "consumed": 1,
+      "remaining": 1
+    }
+  ],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "optionalKeySources": 1
+  },
+  "reconstruction": {
+    "runs": 2,
+    "filesCompared": 519,
+    "stable": true
+  },
+  "priorBuildFixture": {
+    "sourceCommit": "36dc313011676accc39d856fe81997d0d0c9d758",
+    "generatedDuringRun": true,
+    "archivedHistoricalSave": false,
+    "personalSave": false,
+    "compressedSaveSha256": "5a15159f3a1e51cbeef9223655da79fe27b854e90ab188578de3d4bf9b5d3edf"
+  },
+  "errors": [],
+  "missing": [],
+  "limits": "Controlled campaign fixtures; route uses native accelerated movement and pauses hostile patrols. Existing unchanged graph proof reused; no whole-campaign run, original gameplay/reset validation, balance assessment or owner manual approval. Extra exemplars and injected failures exist only in this private test."
+}

@@ -1,0 +1,30 @@
+{
+  "base": "36dc313011676accc39d856fe81997d0d0c9d758",
+  "semanticDataChanges": [
+    "data/ArenaInventory.json",
+    "data/ArenaStonekeepWhole.json",
+    "data/Items.json",
+    "data/Map015.json"
+  ],
+  "otherDataFilesUnchanged": 88,
+  "preserved": [
+    "All Map015 tiles, layers, regions and previous events0-840",
+    "All180 encounter IDs/configs,70 door records,22 treasure sources and6 recovery points",
+    "MQ02/parchment, flags, resources, loot and balance configuration",
+    "Rihad gate/PALM2/signs/materials, MQ02 journal, Inventory comparison/help logic",
+    "A1 remains solid/indeterminate; no Pages, visual proposal or world-map selection merge"
+  ],
+  "fullGenerator": "build-rihad-arrival.cjs completed; same four semantic data changes only",
+  "saveFormat": "Unchanged; native source/self-switch/StateStore operation contracts reused",
+  "verifiedHashes": {
+    "tools/test-stonekeep-optional-key.cjs": "e00ed2385ab93280994eea6ef8d842796a03466021a8c323e18988bd7bddb993",
+    "tools/stonekeep-optional-key.cjs": "18727690753d5c621c3c4003d3be8497e25a4691513978b0b1f480bae7a5778e",
+    "js/plugins/Arena_StonekeepAccess.js": "773a1b52ea257df5e5bccbef1d36d55f109b82da0dceff8479ed716a9d9908db",
+    "js/plugins/Arena_StonekeepWhole.js": "15cd159d76ca9c195a5aad203b10aa225690c3818cf55d579cf4bb07999eaed9",
+    "data/ArenaStonekeepWhole.json": "b4150d4f324b2cd354bee651b78769735b7f8481186362bbe5fc8ece865d53fc",
+    "data/Items.json": "40de7c8f29ba1bd2e82919b30d3aace5bd1bbab2abb279f219e25eb6813200b2",
+    "data/Map015.json": "0b144f0c9cfe9cb3b906bef0a25db21f18d84bcf424a968ce6fdcf83f358157e",
+    "data/ArenaInventory.json": "1b9c2d54d3d1b204d3f782a148c93800fb248ccea0f5979d79cbe60f616c78e7"
+  },
+  "hashConvention": "SHA-256 of UTF-8 text with LF newlines, independent of checkout CRLF"
+}

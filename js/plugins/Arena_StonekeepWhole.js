@@ -133,6 +133,7 @@ var ArenaStonekeepWhole;
    c().doors.forEach(function(d){d.eventIds.forEach(function(id){
     if(!$gameMap.event(id))$gameMap._events[id]=new Game_Event(c().mapId,id);
    });});
+   if(c().optionalKey&&!$gameMap.event(c().optionalKey.eventId))$gameMap._events[c().optionalKey.eventId]=new Game_Event(c().mapId,c().optionalKey.eventId);
    var receipts=ArenaLoot.snapshot().receipts;
    c().treasures.forEach(function(t){
     if(!$gameMap.event(t.eventId))$gameMap._events[t.eventId]=new Game_Event(c().mapId,t.eventId);
