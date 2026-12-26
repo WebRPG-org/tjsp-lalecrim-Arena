@@ -361,6 +361,17 @@
       ],
       "hue": 0,
       "interpretation": "Generic approved flask reused; no claim that gold icon is canonical Resist Fire color"
+    },
+    "12": {
+      "picture": "Arena_M03_QuestIcons_V01",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "hue": 0,
+      "interpretation": "Existing generic M02 key copied to shared icon sheet; gold color provisional for iron identity"
     }
   }
 }

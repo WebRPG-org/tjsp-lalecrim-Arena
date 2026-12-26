@@ -38,6 +38,7 @@ function build(){
  require('./stonekeep-c2-south.cjs')(map,config);
  require('./stonekeep-eastern-wings.cjs')(map,config);
  require('./stonekeep-provisions.cjs')(map,config);
+ require('./stonekeep-optional-key.cjs')(map,config);
  require('./m02-dungeon-objects.cjs')('Map015',map);
  require('./m02-scenery.cjs').stonekeep(map);
  require('./stonekeep-submerged-access.cjs').apply(map,config);
