@@ -1,0 +1,43 @@
+{
+  "base": "de3795afad511bdaf9096880beacd8d8ce63b415",
+  "sourceMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "existingInventoryRecord": {
+    "original": [
+      76,
+      16
+    ],
+    "view": [
+      13,
+      16
+    ],
+    "sector": "A1",
+    "macroProposal": "NW",
+    "currentMV": [
+      18,
+      51
+    ],
+    "proposedLocalMV": [
+      42,
+      51
+    ],
+    "flat": 19,
+    "resource": "TORCHPST.DFA",
+    "kind": "decoração; sem efeito funcional comprovado"
+  },
+  "map1": "0x8013",
+  "flor": "0x600",
+  "map015": [
+    42,
+    51
+  ],
+  "eventId": 842,
+  "asset": "!$Arena_Fang_torch_V02",
+  "matchingOriginalReference": "TORCHPST.DFA, same resource used by existing Fang torch props",
+  "adaptations": [
+    "Static frame; original DFA animation not reproduced",
+    "One-tile solid physical base, independently of visual extent",
+    "No interaction, light, damage, loot or reward"
+  ],
+  "remainingSameResourceOccurrences": 6,
+  "original": "Read-only hash/cache check; no new extraction or original gameplay observation"
+}
