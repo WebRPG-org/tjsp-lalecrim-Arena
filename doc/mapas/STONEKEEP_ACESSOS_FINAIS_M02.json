@@ -712,5 +712,40 @@
     "alternativeEvidenceReused": "doc/evidencias/m02-stonekeep-b1/resultado.json",
     "futureScope": "Only target footprint/immediate borders after original evidence, preserving lateral volumes and verified alternative; not implemented",
     "manual": "Deferred, no presumed approval"
+  },
+  "residualObjects": {
+    "scope": "One source-backed static torch only",
+    "sourceInventory": "doc/evidencias/m02-stonekeep-cobertura/inventario.json",
+    "implemented": [
+      {
+        "original": [
+          76,
+          16
+        ],
+        "map015": [
+          42,
+          51
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 842,
+        "id": "stonekeep.prop.torch.mif76.16",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically integrated; visual/manual deferred"
+      }
+    ],
+    "remainingSameResource": 6,
+    "evidence": "doc/evidencias/stonekeep-tocha-7616/resultado.json",
+    "preservedCounts": {
+      "encounters": 180,
+      "doors": 70,
+      "treasures": 22,
+      "refuges": 6,
+      "optionalKeySources": 1
+    },
+    "blockedCandidates": "Unchanged; not reinvestigated"
   }
 }

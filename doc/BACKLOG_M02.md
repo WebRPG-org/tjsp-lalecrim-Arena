@@ -1,5 +1,11 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## Stonekeep — um objeto residual confirmado integrado
+
+[Recorte registrado antes do código e resultado](STONEKEEP_M02_04.md#objeto-residual-selecionado--suporte-de-tocha-mif7616). TORCHPST.DFA/flat19 em MIF(76,16), Map015(42,51), agora evento842 `stonekeep.prop.torch.mif76.16`. Reuso do poste de tocha já ativo em Fang Lair; estático, base física de um tile, sem interação, dano, iluminação dinâmica ou recompensa. **+1 objeto estático**, contagens180/70/22/seis e chave841/item12/cinco fechaduras/Forçar preservadas.
+
+[Verificação focal](evidencias/stonekeep-tocha-7616/resultado.json): colisão pelas quatro direções, contorno/retorno, ausência de concessão, save/load, hidratação/reparo de posição em fixture sintética de array anterior e reentrada sem duplicação; duas reconstruções estáveis. Nenhum save pessoal/histórico acessado ou aprovação manual inferida. Restam seis ocorrências da mesma família com asset compatível, ainda sem colocação/conferência local; não integradas em lote por associação. Demais adereços/funções mantêm o levantamento existente. Pendências geométricas e porta sem localização não reabertas. Visual/M02-BAL e testes integrados continuam adiados. Claude pausado, propostas separadas, Pages congelado; sem fechamento do marco.
+
 ## M02-04C — volume aquático(67,26): diagnóstico concluído, travessia ainda indeterminada
 
 [Dados, quatro fronteiras e classificação](STONEKEEP_M02_04.md#volume-aquático-mif6726--diagnóstico-concluído-travessia-original-indeterminada). Map015 centro(69,81), footprint X68–70/Y80–82; MAP1=0x1008/FLOR=0x0d00, base0/espessura19/topo19. A amostra antiga manteve nove tiles de água/região5, herdados pelo mapa integral, sem representar o volume. Isso permite travessia no modelo adaptado, mas faltam cota da água, posição/altura do nadador e colisão original para confirmar passagem inferior, bloqueio ou acesso ao topo. **Não fechar ou abrir por suposição.** Alternativa por água aberta reutilizada, sem repetir percurso.
