@@ -1,0 +1,280 @@
+{
+  "baseDevelop": "7c793b9b812dd8cee7a7685883df78d5d8784b82",
+  "scope": "Only dry volume MIF(15,79), immediate borders and six-tile dry approach; no other candidate re-investigated",
+  "source": {
+    "mif": {
+      "file": "39699021.MIF",
+      "inf": "STKEEP1.INF",
+      "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+      "coordinates": "MIF base zero, X original; MV X=3+3*(89-X), Y=3+3*Y; células originais 3x3."
+    },
+    "map2TagPresent": false,
+    "cachedLayerHashes": {
+      "MAP1": {
+        "decodedBytes": 16200,
+        "sha256": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da"
+      },
+      "FLOR": {
+        "decodedBytes": 16200,
+        "sha256": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+      }
+    },
+    "infSha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+    "infTextRawSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+    "infTextNormalizedLfSha256": "b14320bebf4d760c73f79775119d1420ea8b61d1565dc215f98b5107b208bd63",
+    "heightProvenance": {
+      "exeSHA256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+      "unpackedSHA256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+      "length": 305520,
+      "boxArraysOffset": "0x48594",
+      "heightsInterior": [
+        0,
+        12,
+        25,
+        37,
+        50,
+        62,
+        75,
+        87
+      ],
+      "thicknessesInterior": [
+        6,
+        13,
+        19,
+        25,
+        31,
+        38,
+        44,
+        50,
+        56,
+        63,
+        69,
+        75,
+        81,
+        88,
+        94,
+        100
+      ]
+    },
+    "heightValuesRecheckedAtExistingOffsets": true,
+    "formatInterpretation": {
+      "project": "OpenTESArena",
+      "commit": "4f11a858f401ea23b2211e2d0485cadb58b32296",
+      "fileSha256": "6ed666a503ddce27e49c8c4aedf18ca522a88ee61c5337141ee18e771259e378",
+      "limit": "auxiliary format/shape interpretation, not original movement observation"
+    },
+    "reuse": "Existing verified caches; no fresh decoding/unpacking, extraction, original execution or saves"
+  },
+  "volume": {
+    "original": [
+      15,
+      79
+    ],
+    "centerMap015": [
+      225,
+      240
+    ],
+    "map1": "0x3008",
+    "flor": "0x0600",
+    "region": 1,
+    "view": [
+      74,
+      79
+    ],
+    "footprint": [
+      224,
+      239,
+      226,
+      241
+    ],
+    "scale": "3x3 MV tiles of48px per MIF cell; X mirrored",
+    "heightIndex": 0,
+    "thicknessIndex": 6,
+    "baseUnits": 0,
+    "thicknessUnits": 44,
+    "topUnits": 44,
+    "levelCeilingUnits": 150,
+    "boxScaleField": null,
+    "underGapUnits": 0,
+    "materials": {
+      "side": "BOXSIDE8 = CASF.SET family (#4 declaration)",
+      "cap": "BOXCAP0 = FLCAS_A1.IMG",
+      "floor": "FLOR6 = FLCAS_E1.IMG"
+    },
+    "mapProjection": {
+      "layer0TileId": 4,
+      "upperLayers": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "region": 1,
+      "blockedTiles": 9,
+      "tileFlag": 15,
+      "tileset": 5,
+      "sheet": "Arena_Dungeon_M14_R03",
+      "drawing": "Repeated generic stone cap tile; does not encode the44-unit top or reproduce original side/cap materials",
+      "origin": "Map014 conservative terrain rule inherited by build-stonekeep-whole.cjs; no later local override"
+    }
+  },
+  "borders": [
+    {
+      "original": [
+        15,
+        78
+      ],
+      "centerMap015": [
+        225,
+        237
+      ],
+      "map1": "0x2626",
+      "flor": "0x0600",
+      "region": 1,
+      "sideInMap015": "norte MV",
+      "groundContact": "regular solid wall"
+    },
+    {
+      "original": [
+        15,
+        80
+      ],
+      "centerMap015": [
+        225,
+        243
+      ],
+      "map1": "0x2828",
+      "flor": "0x0600",
+      "region": 1,
+      "sideInMap015": "sul MV",
+      "groundContact": "regular solid wall"
+    },
+    {
+      "original": [
+        16,
+        79
+      ],
+      "centerMap015": [
+        222,
+        240
+      ],
+      "map1": "0x2626",
+      "flor": "0x0600",
+      "region": 1,
+      "sideInMap015": "oeste MV",
+      "groundContact": "regular solid wall"
+    },
+    {
+      "original": [
+        14,
+        79
+      ],
+      "centerMap015": [
+        228,
+        240
+      ],
+      "map1": "0x0000",
+      "flor": "0x0600",
+      "region": 4,
+      "sideInMap015": "leste MV",
+      "groundContact": "dry open floor"
+    }
+  ],
+  "adaptedApproach": {
+    "anchorEnemyId": "stonekeep.c3.enemy.mif14.77",
+    "anchorOriginal": [
+      14,
+      77
+    ],
+    "path": [
+      [
+        228,
+        234
+      ],
+      [
+        228,
+        235
+      ],
+      [
+        228,
+        236
+      ],
+      [
+        228,
+        237
+      ],
+      [
+        228,
+        238
+      ],
+      [
+        228,
+        239
+      ],
+      [
+        228,
+        240
+      ]
+    ],
+    "stepsEachWay": 6,
+    "roundTripByTileFlags": true,
+    "entryAttempts": [
+      {
+        "from": [
+          227,
+          239
+        ],
+        "to": [
+          226,
+          239
+        ],
+        "allowedByTileFlags": false
+      },
+      {
+        "from": [
+          227,
+          240
+        ],
+        "to": [
+          226,
+          240
+        ],
+        "allowedByTileFlags": false
+      },
+      {
+        "from": [
+          227,
+          241
+        ],
+        "to": [
+          226,
+          241
+        ],
+        "allowedByTileFlags": false
+      }
+    ],
+    "limits": "Static two-sided native tile flags, no dynamic patrol occupancy; main-to-anchor proof reused. No fresh browser/DOS walk."
+  },
+  "classification": {
+    "baseCollision": "Compatible with an occupied solid base; no underpass supported by this geometry",
+    "representation": "Confirmed partial-height volume; conservative generic blocked2D projection, not a measured full-height wall",
+    "functionalDivergence": "Not demonstrated. Only one open ground-side border, no opposite ground opening; top access/return remains indeterminate",
+    "originalBehavior": "Unknown whether the44-unit top permits walking/step/jump/climb and return; no original gameplay observation",
+    "decision": "Preserve all nine blocked tiles; no geometry/material/runtime correction justified by present evidence"
+  },
+  "missingEvidence": "Local original collision/movement at the44-unit ledge from MIF(14,79), with player vertical position and entry/return. General manual/reimplementation is insufficient; emulator not retried.",
+  "verification": {
+    "runtimeAndExistingToolsUnchanged": true,
+    "filesCompared": 1040,
+    "counts": {
+      "encounters": 180,
+      "doors": 70,
+      "treasures": 22,
+      "refuges": 6,
+      "optionalKeySources": 1
+    },
+    "gameTests": "Not run: diagnosis only; no functional change or reconstruction needed",
+    "manual": "Deferred, no presumed approval"
+  },
+  "nextBoundedWork": "Recommend only the pending localized data diagnosis of aquatic volume MIF(67,26), not started and no correction promised; leave other blocked candidates unchanged"
+}

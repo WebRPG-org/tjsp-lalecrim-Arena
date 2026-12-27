@@ -407,7 +407,9 @@
         79
       ],
       "map1": 12296,
-      "flor": 1536
+      "flor": 1536,
+      "classification": "Base collision compatible with solid volume; top access/return indeterminate, no functional divergence demonstrated",
+      "evidence": "doc/evidencias/stonekeep-volume-seco-1579/diagnostico.json"
     },
     {
       "original": [
@@ -640,5 +642,41 @@
       "evidence": "doc/evidencias/stonekeep-chave-opcional/resultado.json",
       "manual": "Deferred, no presumed approval"
     }
+  },
+  "dryVolume1579": {
+    "original": [
+      15,
+      79
+    ],
+    "map015Center": [
+      225,
+      240
+    ],
+    "footprint": [
+      224,
+      239,
+      226,
+      241
+    ],
+    "map1": "0x3008",
+    "flor": "0x0600",
+    "baseUnits": 0,
+    "thicknessUnits": 44,
+    "topUnits": 44,
+    "underGapUnits": 0,
+    "openGroundBorderOriginal": [
+      14,
+      79
+    ],
+    "openGroundBorderInMap015": "east",
+    "localApproachStepsEachWay": 6,
+    "blockedTilesPreserved": 9,
+    "state": "Data/shape classification complete; original top traversal indeterminate; no justified functional correction",
+    "runtimeChanges": false,
+    "evidence": "doc/evidencias/stonekeep-volume-seco-1579/diagnostico.json",
+    "tool": "tools/check-stonekeep-dry-volume-1579.py",
+    "nextDependency": "Original local vertical movement/collision and return from MIF(14,79) to44-unit top; no emulator retry or traversal authorized",
+    "nextRecommendedScope": "Localized diagnosis of aquatic volume MIF(67,26), not started",
+    "manual": "Deferred; no presumed approval"
   }
 }

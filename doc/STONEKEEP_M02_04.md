@@ -1,5 +1,47 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Volume seco MIF(15,79) — diagnóstico delimitado, colisão preservada
+
+**Estado vigente: volume parcial apoiado no piso; acesso ao topo e retorno no original continuam indeterminados. Nenhuma divergência funcional comprovada, nenhuma alteração do jogo.** Feature `feature/m02-stonekeep-volume-seco-1579`, base develop `7c793b9b812dd8cee7a7685883df78d5d8784b82` (main `d3da30e`, com a chave opcional já integrada). O recorte não reabre A1, outro volume, refúgio ou emulador. [Evidência focal reproduzível](evidencias/stonekeep-volume-seco-1579/diagnostico.json) · [matriz vigente](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json).
+
+### Registro, materiais e projeção
+
+| Dado | Resultado | Natureza da evidência |
+| --- | --- | --- |
+| Coordenada original / vista | MIF(15,79), vista(74,79) | Dados e contrato existentes, base zero |
+| Map015 | Centro **(225,240)**; footprint inclusivo **X224–226/Y239–241**, nove tiles | `x=3+3*(89−X)`, `y=3+3Y`; célula original3×3 tiles de48px; X espelhado |
+| Camadas | `MAP1=0x3008`, `FLOR=0x0600`; sem camada MAP2 nesta extração | Camadas em cache vinculadas ao MIF original verificado |
+| Materiais | `BOXSIDE8`: família CASF.SET; `BOXCAP0`: FLCAS_A1.IMG; piso6: FLCAS_E1.IMG | STKEEP1.INF e associações já extraídas; não deduzidos pela imagem provisória |
+| Altura / espessura | Índices0/6 → base **0**, espessura **44**, topo **44**; teto150, sem BOXscale declarado | Valores das tabelas existentes do ACD conferidos nos offsets já documentados; significado espacial pela interpretação de formato do OpenTESArena |
+| Folga inferior | **Zero** nesse modelo de volume; não é uma cobertura suspensa | Interpretação geométrica, não medição do personagem original |
+| Desenho atual | Tile4 repetido na camada0, camadas1–4 vazias, região1, flag15 | Atlas `Arena_Dungeon_M14_R03`, tileset5: cobertura genérica de pedra, sem altura44 codificada |
+
+Os44 são unidades de altura do formato, não pixels, tiles ou limite de degrau do jogador. A representação 2D é conservadora e usa material genérico: não reproduz a altura parcial nem comprova uma parede de altura total no original. O gerador oficial herda esse footprint sólido do Map014; `0x3008` não pertence às exceções de piso transitável da prova. Não há override local posterior ou evento/porta adaptado nos nove tiles. Uma superfície elevada não autoriza descanso, passagem ou recompensa.
+
+### Fronteiras, aproximação e retorno no modelo adaptado
+
+| Vizinho MIF | Centro Map015 | Lado no Map015 | MAP1 / FLOR | Resultado |
+| --- | --- | --- | --- | --- |
+| (15,78) | (225,237) | Norte | `0x2626 / 0x0600` | Parede comum sólida |
+| (15,80) | (225,243) | Sul | `0x2828 / 0x0600` | Parede comum sólida |
+| (16,79) | (222,240) | Oeste | `0x2626 / 0x0600` | Parede comum sólida |
+| (14,79) | (228,240) | **Leste** | `0x0000 / 0x0600` | Piso seco aberto, única aproximação no nível do piso |
+
+A aproximação parte do contato já integrado MIF(14,77), Map015(228,234), e segue em linha até(228,240): **seis passos em cada sentido**, secos, com flags nativas dos dois lados. A ligação da entrada da dungeon a esse encontro reutiliza a evidência anterior de180 contatos; não foi repetida uma busca global ou caminhada de campanha. Nas três tentativas da borda leste, `(227,Y)→(226,Y)`, Y239/240/241, a entrada no footprint é bloqueada pelas flags. Não há abertura oposta no piso entre as três paredes. Patrulhas e ocupação transitória não são simuladas nesta conferência estática.
+
+### Conclusão e limite
+
+- **Confirmado pelos arquivos:** volume distinto de parede comum, piso seco, materiais e quatro fronteiras; dados das tabelas de altura conferidos. Caches, MIF/INF e ACD foram somente lidos, sem nova extração ou execução.
+- **Interpretação geométrica:** preenchimento0–44, sem vão inferior; a colisão de base atual é compatível. A diferença de projeção/arte é registrada, sem provar perda funcional ou fidelidade visual final.
+- **Demonstrado no modelo adaptado:** aproximação e retorno até a única borda aberta, bloqueio dos nove tiles e preservação das paredes laterais. É análise de flags/dados, não observação no DOS ou novo teste no navegador.
+- **Ainda desconhecido no original:** se e como o jogador alcança o topo44 a partir de MIF(14,79), e como retorna — caminhada/degrau, salto, escalada ou outro comportamento. Faltam posição vertical/colisão e observação local suficiente; manual geral e física da reimplementação não resolvem o caso.
+
+**Decisão:** preservar a colisão dos nove tiles, sem abrir passagem, converter o volume em piso comum ou declarar a área dispensável. Não há correção funcional localizada justificável agora. Uma futura representação de volume baixo deve preservar sua base física e não prometer acesso ao topo até essa evidência existir; não foi implementada ou gerada arte nesta entrega.
+
+**Verificações:** `python tools/check-stonekeep-dry-volume-1579.py --write` (cache em `--consultation-root`, padrão checkout Arena). Confere hashes/proveniência, valores de altura, materiais, quatro vizinhos, nove tiles sólidos, percurso seco local e retorno, três bordas bloqueadas, contagens e diff do runtime contra a base. [Manifesto/resultado](evidencias/stonekeep-volume-seco-1579/diagnostico.json). A primeira preparação do verificador teve uma chave de dicionário excedente e depois precisou usar a mesma normalização LF do manifesto herdado do INF; corrigidos somente no verificador, sem divergência dos insumos ou mudança do jogo. Não foram executados geradores, testes funcionais, emulador ou saves: diagnóstico sem alteração funcional. Chave/fonte841/item12, cinco fechaduras e Forçar,180 encontros,70 portas,22 tesouros,seis refúgios, MQ02/pergaminho e persistência permanecem intactos.
+
+**Próximo recorte executável recomendado, não iniciado:** M02-04C, diagnóstico localizado do volume aquático MIF(67,26), ainda pendente na documentação, usando as consultas existentes para classificar suas bordas. É recomendação de investigação delimitada, não promessa de correção ou autorização de passagem; não se transporta a conclusão de(15,79). A1/refúgio e demais pendências mantêm suas classificações. Direção de retomar assets após as pendências necessárias de Stonekeep preservada, sem produção agora. Testes manuais/M02-BAL adiados; Claude pausado; propostas visuais/mapa mundial separados; Pages congelado em `mq02-test-42bd59e`, origem `42bd59eeae94b13a634d9976557a75d0b357252f`. Sem tag/release ou conclusão de Stonekeep/M02.
+
 ## Chave opcional MIF(40,30) — diagnóstico de função e fechaduras
 
 **Estado vigente: fonte única e uso opcional implementados na campanha**, na feature `feature/m02-stonekeep-chave-opcional`, a partir de develop `36dc313011676accc39d856fe81997d0d0c9d758`. O contrato/gerador anexa o evento841 e o item importante12, sem alterar os22tesouros. Ver [implementação e verificação focal](#implementação-opcional--fonte-consumo-e-persistência).
