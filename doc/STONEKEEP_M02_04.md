@@ -1,5 +1,48 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Volume aquático MIF(67,26) — diagnóstico concluído, travessia original indeterminada
+
+**Somente diagnóstico, sem alteração funcional.** Feature `feature/m02-stonekeep-volume-aquatico-6726`, base develop `29096c7f976bae3d324a8f5ed42309dbf81e094e`, main `ee6b487`. [Manifesto e verificação](evidencias/stonekeep-volume-aquatico-6726/diagnostico.json) · [matriz vigente](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json). Não se reabrem os outros candidatos, emulador ou campanha.
+
+| Aspecto | Evidência localizada |
+| --- | --- |
+| Coordenadas | MIF(67,26), vista(22,26), **Map015 centro(69,81), footprint X68–70/Y80–82**. Base zero, `MV=(3+3*(89−X),3+3Y)`, X espelhado, célula original3×3 tiles48px |
+| Registros | `MAP1=0x1008`, `FLOR=0x0d00`, sem MAP2 no arquivo consultado |
+| Materiais | BOXSIDE8: CASF.SET; BOXCAP0: FLCAS_A1.IMG; FLOR13: água/WETCHASM, com WCAS.IMG na declaração correspondente |
+| Volume | Índices altura0/espessura2: **base0, espessura19, topo19**, teto150, sem escala adicional de box no INF |
+| Projeção atual | Nove tiles2048 de água animada, camadas gráficas1–4 vazias, região5, flag0. Não há desenho do volume ou cobertura nessa célula |
+| Origem da exceção | Amostra Map012 centro(45,81), copiada com X+24 pelo gerador integral. Os nove registros `preservedTerrainAdjustments` mantêm região5 onde Map014 conservador tinha região1. Não é uma passagem inferior explicitamente autorizada pelas rotas A3/C3 |
+| Natação adaptada | Contrato existente habilitado, região5, profundidade visual32/offset8. Esses valores são efeitos visuais do projeto, **não medidas da posição ou altura do nadador original** |
+
+Os valores brutos, materiais e tabelas do ACD foram conferidos em leitura apenas, reutilizando caches e hashes anteriores. A atribuição espacial dos bits usa o interpretador de formato do **OpenTESArena**, revisão identificada no manifesto; não equivale a observação de sua física no DOS. Base0 é a cota de referência da célula: **sobre um poço aquático não determina, sozinha, a distância entre o nadador e a face inferior do volume**. Não se transporta para este caso a conclusão de volumes sobre piso seco.
+
+### Fronteiras imediatas
+
+| MIF vizinho | Centro Map015 | Lado na adaptação | MAP1 / FLOR | Estado adaptado |
+| --- | --- | --- | --- | --- |
+| (67,25) | (69,78) | Norte | `0x0000 / 0x0d00` | Água aberta |
+| (67,27) | (69,84) | Sul | `0x0000 / 0x0d00` | Água aberta |
+| (66,26) | (72,81) | Leste | `0x1008 / 0x0d00` | Água projetada sobre outro registro de volume; só fronteira, sem diagnóstico adicional |
+| (68,26) | (66,81) | Oeste | `0x1008 / 0x0d00` | Mesmo limite: vizinho imediato, não passagem original presumida |
+
+No modelo atual, a sequência local Map015(69,78)→(69,84) e sua inversa têm região5/flags livres, inclusive os três tiles centrais que atravessam a célula-alvo. Isso demonstra **permissão estática do modelo adaptado**, não novo percurso executado, simulação da altura do personagem ou comprovação de travessia original. Nenhum evento ou porta ocupa o footprint.
+
+**Alternativa reutilizada:** [resultado B1](evidencias/m02-stonekeep-b1/resultado.json) e [contrato B1](mapas/STONEKEEP_B1_M02.json), seção histórica “Conectividade seca e aquática” abaixo. A evidência anterior percorreu ida e volta pela rota de água aberta, excluindo células molhadas com MAP1 diferente de0. O manifesto desta entrega referencia suas rotas/base/limites; não refaz a circulação completa nem atribui à alternativa uma prova sobre(67,26). As contagens antigas daquele ensaio são históricas; as vigentes permanecem180 encontros/70 portas/22 tesouros/seis refúgios.
+
+### Classificação e menor recorte futuro
+
+- **Arquivos:** volume parcial0–19 na cota de referência, sobre água; materiais e fronteiras confirmados. Não é piso seco comum nem parede comum de altura total.
+- **Passagem inferior:** não comprovada. Falta relacionar cota da água, posição vertical/corpo do nadador e colisão com a face inferior.
+- **Obstáculo desde o piso:** há preenchimento0–19 no modelo de formato, mas isso não prova bloqueio ao nadador, que pode ocupar outra cota no poço.
+- **Superfície superior:** topo19 geometricamente identificado; acesso e retorno continuam desconhecidos. Não autoriza salto/escalada ou descanso.
+- **Conclusão funcional:** comportamento original **indeterminado**. A adaptação atual permite atravessar e omite o volume visual; essa exceção herdada permanece explicitamente **não confirmada**, sem encerramento de fidelidade ou aprovação visual.
+
+**Nenhuma correção funcional está sustentada agora:** nem abrir uma passagem inferior por inferência, nem fechar automaticamente a água existente. Quando houver evidência local de posição/colisão e entrada/retorno no original, o menor recorte será somente X68–70/Y80–82 e suas bordas imediatas, preservando volumes laterais e a alternativa já verificada. Não implementar mergulho, oxigênio, salto, escalada, custo de Vigor ou regra global por associação.
+
+**Reprodução:** `python tools/check-stonekeep-aquatic-volume-6726.py` imprime a consulta em JSON **sem gravar por padrão**; `--write` grava somente o manifesto em doc/evidencias. `--consultation-root` indica o checkout com os caches ignorados existentes (padrão Arena). Verifica hashes MIF/INF/ACD, camadas, índices/alturas, quatro fronteiras, projeção herdada, flags, alternativa referenciada e ausência de alteração nos arquivos funcionais contra a base. Não executa outros diagnósticos, extrator, original, testes de jogo ou reconstrução. A preparação inicial de uma leitura auxiliar exigiu UTF-8 explícito; nenhum insumo foi modificado.
+
+**Preservado:** chave opcional/fonte841/item12, cinco fechaduras e Forçar, MQ02/pergaminho/persistência e todas as contagens. A1, volume seco e refúgio mantêm seus registros anteriores sem nova investigação. Diagnóstico concluído **não significa pendência funcional resolvida**. Testes manuais/M02-BAL adiados; Claude pausado; propostas visuais/seleção do mapa mundial separadas; Pages congelado em `mq02-test-42bd59e`, origem `42bd59eeae94b13a634d9976557a75d0b357252f`. Sem tag/release ou conclusão de Stonekeep/M02. Nenhuma próxima tarefa iniciada.
+
 ## Volume seco MIF(15,79) — diagnóstico delimitado, colisão preservada
 
 **Estado vigente: volume parcial apoiado no piso; acesso ao topo e retorno no original continuam indeterminados. Nenhuma divergência funcional comprovada, nenhuma alteração do jogo.** Feature `feature/m02-stonekeep-volume-seco-1579`, base develop `7c793b9b812dd8cee7a7685883df78d5d8784b82` (main `d3da30e`, com a chave opcional já integrada). O recorte não reabre A1, outro volume, refúgio ou emulador. [Evidência focal reproduzível](evidencias/stonekeep-volume-seco-1579/diagnostico.json) · [matriz vigente](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json).
