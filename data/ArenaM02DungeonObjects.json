@@ -161,7 +161,26 @@
           "axis": "north-south"
         }
       ],
-      "decorations": []
+      "decorations": [
+        {
+          "id": "stonekeep.prop.torch.mif76.16",
+          "eventId": 842,
+          "original": [
+            76,
+            16
+          ],
+          "origin": [
+            42,
+            51
+          ],
+          "file": "!$Arena_Fang_torch_V02",
+          "direction": 2,
+          "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+          "kind": "torch",
+          "collision": "solid",
+          "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+        }
+      ]
     },
     {
       "mapId": 13,

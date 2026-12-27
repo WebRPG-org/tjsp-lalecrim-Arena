@@ -1,5 +1,25 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Objeto residual selecionado — suporte de tocha MIF(76,16)
+
+**Recorte registrado antes do código:** feature `feature/m02-stonekeep-residuais`, base develop `de3795afad511bdaf9096880beacd8d8ce63b415`. O inventário existente `evidencias/m02-stonekeep-cobertura/inventario.json`, seção decor, identifica TORCHPST.DFA em MIF(76,16), flat do poste de tocha. O contrato projeta Map015(42,51), piso seco, sem evento nessa posição. Há sete ocorrências inventariadas; **somente esta será integrada**. As outras seis não são incluídas por associação.
+
+Reutilizar `!$Arena_Fang_torch_V02`, já aplicado ao mesmo recurso original em Fang Lair. Representação estática, base sólida de um tile MV como adaptação existente; extensão visual independente da colisão. Sem interação, fogo/dano, iluminação dinâmica, coleta, recompensa ou nova regra. Anexar evento842 depois da chave841, pelo cadastro/gerador de objetos M02. Usar a hidratação e reposicionamento seguro de saves já existentes no módulo, sem formato novo. Não alterar tiles, regiões, portas, encontros ou quaisquer pendências bloqueadas. Avaliação visual/manual continua adiada.
+
+**Resultado integrado:** evento842 `stonekeep.prop.torch.mif76.16`, TORCHPST.DFA/flat19, MAP1=0x8013. O cadastro `M02_OBJETOS_DUNGEONS.json` é compilado pelo gerador oficial; o componente existente de hidratação e reparo de posição atende também ao novo objeto de Stonekeep. A pequena generalização do gerador mantém as aplicações anteriores de Fang Lair. Nenhum novo plugin, item, estado persistente ou recompensa. Tiles/regiões e eventos0–841 permanecem idênticos. **Acréscimo explícito: um objeto estático**, não tesouro, encontro ou refúgio.
+
+**Verificação focal:** `node tools/test-stonekeep-torch.cjs`, servidor próprio/Chrome e contexto descartável. Quatro aproximações bloqueadas na base; anel de oito tiles percorrido nos dois sentidos com movimento nativo acelerado; ação por Enter sem fala/efeito; inventário, ouro, quests e recibos preservados. Save/load corrente, fixture sintética de array anterior (sem evento842, personagem sobre42,51), hidratação única/reparo seguro e reentrada aprovados. Não é save histórico ou pessoal. Reconstrução oficial completa preservou os dados fora do recorte e duas reconstruções de Stonekeep foram estáveis; não se repetiu campanha inteira ou balanceamento. [Fonte](evidencias/stonekeep-tocha-7616/fonte.json) · [resultado](evidencias/stonekeep-tocha-7616/resultado.json) · [captura integrada](evidencias/stonekeep-tocha-7616/integrada.png).
+
+| Estado residual | Alcance atual |
+| --- | --- |
+| Implementado | 180 encontros,70 portas,22 tesouros,seis refúgios, pergaminho/MQ02 e chave opcional/cinco fechaduras/Forçar; agora uma tocha estática confirmada |
+| Outros objetos executáveis em potencial | Seis TORCHPST.DFA inventariados restantes, com asset compatível disponível; exigem recortes próprios e conferência local de colisão/circulação antes de distribuir, não integrados nesta entrega |
+| Evidência original insuficiente | A1, volumes seco/aquático, refúgio candidato e porta sem localização mantêm seus diagnósticos; nenhum foi reaberto |
+| Dependência visual/asset | Chave de ferro ainda usa chave dourada genérica; demais famílias de adereços do inventário não ganham compatibilidade ou função automaticamente pela aparência. Não foi produzido asset |
+| Avaliação adiada | Visual da tocha e demais conjuntos, percurso integrado e M02-BAL continuam sem aprovação presumida |
+
+Pages congelado em `mq02-test-42bd59e`, origem `42bd59eeae94b13a634d9976557a75d0b357252f`; propostas visuais/mapa mundial separados, Claude pausado. Sem tag/release ou fechamento de Stonekeep/M02. Não há tarefa seguinte iniciada.
+
 ## Volume aquático MIF(67,26) — diagnóstico concluído, travessia original indeterminada
 
 **Somente diagnóstico, sem alteração funcional.** Feature `feature/m02-stonekeep-volume-aquatico-6726`, base develop `29096c7f976bae3d324a8f5ed42309dbf81e094e`, main `ee6b487`. [Manifesto e verificação](evidencias/stonekeep-volume-aquatico-6726/diagnostico.json) · [matriz vigente](mapas/STONEKEEP_ACESSOS_FINAIS_M02.json). Não se reabrem os outros candidatos, emulador ou campanha.
