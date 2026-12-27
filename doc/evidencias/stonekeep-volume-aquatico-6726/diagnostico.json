@@ -1,0 +1,463 @@
+{
+  "baseDevelop": "29096c7f976bae3d324a8f5ed42309dbf81e094e",
+  "original": [
+    67,
+    26
+  ],
+  "view": [
+    22,
+    26
+  ],
+  "map015Center": [
+    69,
+    81
+  ],
+  "footprint": [
+    68,
+    80,
+    70,
+    82
+  ],
+  "coordinates": "MIF zero based; MV=(3+3*(89-X),3+3Y),3x3 tiles48px per cell, X mirrored",
+  "source": {
+    "mif": {
+      "file": "39699021.MIF",
+      "inf": "STKEEP1.INF",
+      "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+      "coordinates": "MIF base zero, X original; MV X=3+3*(89-X), Y=3+3*Y; células originais 3x3."
+    },
+    "layers": {
+      "MAP1": {
+        "decodedBytes": 16200,
+        "sha256": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da"
+      },
+      "FLOR": {
+        "decodedBytes": 16200,
+        "sha256": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+      }
+    },
+    "exeSha256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+    "unpackedSha256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+    "infSha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+    "infTextNormalizedLfSha256": "b14320bebf4d760c73f79775119d1420ea8b61d1565dc215f98b5107b208bd63",
+    "heightTables": {
+      "exeSHA256": "40dfed48a66154feeda2dc33b9549570b4392874750101f264e7de25ece98a7d",
+      "unpackedSHA256": "8999c88aef7a55c7d45b0da7383457b2d81e1824509036a8f9032be80ae981ca",
+      "length": 305520,
+      "boxArraysOffset": "0x48594",
+      "heightsInterior": [
+        0,
+        12,
+        25,
+        37,
+        50,
+        62,
+        75,
+        87
+      ],
+      "thicknessesInterior": [
+        6,
+        13,
+        19,
+        25,
+        31,
+        38,
+        44,
+        50,
+        56,
+        63,
+        69,
+        75,
+        81,
+        88,
+        94,
+        100
+      ]
+    },
+    "formatInterpretation": {
+      "project": "OpenTESArena",
+      "commit": "4f11a858f401ea23b2211e2d0485cadb58b32296",
+      "fileSha256": "6ed666a503ddce27e49c8c4aedf18ca522a88ee61c5337141ee18e771259e378",
+      "limit": "auxiliary format/shape interpretation, not original movement observation"
+    },
+    "reuse": "Verified existing caches; no new extraction, unpacking, original execution or save read"
+  },
+  "volume": {
+    "map1": "0x1008",
+    "flor": "0x0d00",
+    "heightIndex": 0,
+    "thicknessIndex": 2,
+    "baseUnits": 0,
+    "thicknessUnits": 19,
+    "topUnits": 19,
+    "ceilingUnits": 150,
+    "boxScale": null,
+    "side": "BOXSIDE8 CASF.SET",
+    "cap": "BOXCAP0 FLCAS_A1.IMG",
+    "water": "FLOR13 WETCHASM/WCAS.IMG",
+    "clearance": "Unknown relative to water surface/swimmer. Base0 is the reference datum, not a measured gap to swimmer in a wet chasm."
+  },
+  "adapted": {
+    "tiles": 9,
+    "layer0": 2048,
+    "otherGraphicLayers": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "region": 5,
+    "flag": 0,
+    "swimming": {
+      "enabled": true,
+      "regionId": 5,
+      "autotileKind": 0,
+      "depth": 32,
+      "offsetY": 8
+    },
+    "drawing": "Animated water only; no visible raised box/cover",
+    "legacyCropAdjustments": [
+      {
+        "old": [
+          44,
+          80
+        ],
+        "whole": [
+          68,
+          80
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          45,
+          80
+        ],
+        "whole": [
+          69,
+          80
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          46,
+          80
+        ],
+        "whole": [
+          70,
+          80
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          44,
+          81
+        ],
+        "whole": [
+          68,
+          81
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          45,
+          81
+        ],
+        "whole": [
+          69,
+          81
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          46,
+          81
+        ],
+        "whole": [
+          70,
+          81
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          44,
+          82
+        ],
+        "whole": [
+          68,
+          82
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          45,
+          82
+        ],
+        "whole": [
+          69,
+          82
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      },
+      {
+        "old": [
+          46,
+          82
+        ],
+        "whole": [
+          70,
+          82
+        ],
+        "proofRegion": 1,
+        "preservedRegion": 5
+      }
+    ],
+    "origin": "Map012 old center45,81 copied at X+24 by build-stonekeep-whole.cjs, overriding conservative Map014 region1",
+    "localNorthSouthPath": [
+      [
+        69,
+        78
+      ],
+      [
+        69,
+        79
+      ],
+      [
+        69,
+        80
+      ],
+      [
+        69,
+        81
+      ],
+      [
+        69,
+        82
+      ],
+      [
+        69,
+        83
+      ],
+      [
+        69,
+        84
+      ]
+    ],
+    "staticRoundTrip": true,
+    "limit": "Native two-sided flags0 and region5 support this current projection only; no new browser/DOS traversal, patrol or character-height simulation"
+  },
+  "borders": [
+    {
+      "original": [
+        67,
+        25
+      ],
+      "map015": [
+        69,
+        78
+      ],
+      "side": "north",
+      "map1": "0x0",
+      "flor": "0x0d00",
+      "region": 5
+    },
+    {
+      "original": [
+        67,
+        27
+      ],
+      "map015": [
+        69,
+        84
+      ],
+      "side": "south",
+      "map1": "0x0",
+      "flor": "0x0d00",
+      "region": 5
+    },
+    {
+      "original": [
+        66,
+        26
+      ],
+      "map015": [
+        72,
+        81
+      ],
+      "side": "east in MV",
+      "map1": "0x1008",
+      "flor": "0x0d00",
+      "region": 5
+    },
+    {
+      "original": [
+        68,
+        26
+      ],
+      "map015": [
+        66,
+        81
+      ],
+      "side": "west in MV",
+      "map1": "0x1008",
+      "flor": "0x0d00",
+      "region": 5
+    }
+  ],
+  "alternative": {
+    "evidence": "doc/evidencias/m02-stonekeep-b1/resultado.json",
+    "contract": "doc/mapas/STONEKEEP_B1_M02.json",
+    "evidenceBase": "90317c8",
+    "routesReused": [
+      {
+        "from": [
+          105,
+          168
+        ],
+        "to": [
+          90,
+          168
+        ],
+        "steps": 17,
+        "swimming": 0,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          90,
+          168
+        ],
+        "to": [
+          57,
+          162
+        ],
+        "steps": 49,
+        "swimming": 0,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          57,
+          162
+        ],
+        "to": [
+          80,
+          168
+        ],
+        "steps": 39,
+        "swimming": 0,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          80,
+          168
+        ],
+        "to": [
+          105,
+          168
+        ],
+        "steps": 27,
+        "swimming": 0,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          105,
+          168
+        ],
+        "to": [
+          69,
+          114
+        ],
+        "steps": 336,
+        "swimming": 100,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          69,
+          114
+        ],
+        "to": [
+          69,
+          138
+        ],
+        "steps": 24,
+        "swimming": 10,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          69,
+          138
+        ],
+        "to": [
+          70,
+          144
+        ],
+        "steps": 7,
+        "swimming": 0,
+        "mapId": 15,
+        "through": false
+      },
+      {
+        "from": [
+          70,
+          144
+        ],
+        "to": [
+          105,
+          168
+        ],
+        "steps": 365,
+        "swimming": 114,
+        "mapId": 15,
+        "through": false
+      }
+    ],
+    "limit": "Historical adapted open-water route avoids wet MAP1!=0. Reused, not replayed and not evidence of original volume traversal."
+  },
+  "classification": {
+    "inferiorPassage": "Not established",
+    "obstacle": "Box occupies reference height0..19, but obstruction to swimmer not established",
+    "upperSurface": "Geometric top19 exists in the format interpretation; access/return not established",
+    "overall": "Original traversal indeterminate; current model traversable but unconfirmed",
+    "facts": "Raw MAP1/FLOR/material declarations and table values checked; shape meaning uses pinned reimplementation, not observed original physics"
+  },
+  "missingEvidence": "Water surface/swimmer vertical position and collision/body clearance relative to box0..19; original entry and return at north/south borders. No inference from water flags or partial height alone.",
+  "futureScope": "No functional correction justified yet. After local original evidence, constrain any proposal to target footprint68..70/80..82 and immediate borders; retain lateral volumes and verified alternative. No blanket under-wall rule or new movement system.",
+  "preservation": {
+    "runtimeUnchanged": true,
+    "counts": {
+      "encounters": 180,
+      "doors": 70,
+      "treasures": 22,
+      "refuges": 6,
+      "optionalKeySources": 1
+    },
+    "keyAndFiveLocksAndForceAndMQ02": "Unchanged against base",
+    "gameTests": "Not run; diagnosis only, no reconstruction",
+    "manual": "Deferred; no presumed approval"
+  }
+}

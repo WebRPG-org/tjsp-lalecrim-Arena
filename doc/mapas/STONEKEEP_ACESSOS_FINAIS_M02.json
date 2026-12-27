@@ -678,5 +678,39 @@
     "nextDependency": "Original local vertical movement/collision and return from MIF(14,79) to44-unit top; no emulator retry or traversal authorized",
     "nextRecommendedScope": "Localized diagnosis of aquatic volume MIF(67,26), not started",
     "manual": "Deferred; no presumed approval"
+  },
+  "aquaticVolume6726": {
+    "original": [
+      67,
+      26
+    ],
+    "map015Center": [
+      69,
+      81
+    ],
+    "footprint": [
+      68,
+      80,
+      70,
+      82
+    ],
+    "map1": "0x1008",
+    "flor": "0x0d00",
+    "baseUnits": 0,
+    "thicknessUnits": 19,
+    "topUnits": 19,
+    "currentRegion": 5,
+    "currentLayer0": 2048,
+    "legacyWaterProjection": true,
+    "classification": "Original traversal indeterminate; adapted water traversal not confirmed as original underpass; reference base0 does not establish swimmer clearance",
+    "diagnosisComplete": true,
+    "functionalIssueResolved": false,
+    "runtimeChanges": false,
+    "evidence": "doc/evidencias/stonekeep-volume-aquatico-6726/diagnostico.json",
+    "tool": "tools/check-stonekeep-aquatic-volume-6726.py",
+    "missingEvidence": "Water/swimmer vertical position, body clearance and original local entry/return",
+    "alternativeEvidenceReused": "doc/evidencias/m02-stonekeep-b1/resultado.json",
+    "futureScope": "Only target footprint/immediate borders after original evidence, preserving lateral volumes and verified alternative; not implemented",
+    "manual": "Deferred, no presumed approval"
   }
 }
