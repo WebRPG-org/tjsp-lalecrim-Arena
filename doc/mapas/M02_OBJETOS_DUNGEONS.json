@@ -179,6 +179,114 @@
         "kind": "torch",
         "collision": "solid",
         "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.torch.mif72.24",
+        "eventId": 843,
+        "original": [
+          72,
+          24
+        ],
+        "origin": [
+          54,
+          75
+        ],
+        "file": "!$Arena_Fang_torch_V02",
+        "direction": 2,
+        "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+        "kind": "torch",
+        "collision": "solid",
+        "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.torch.mif36.38",
+        "eventId": 844,
+        "original": [
+          36,
+          38
+        ],
+        "origin": [
+          162,
+          117
+        ],
+        "file": "!$Arena_Fang_torch_V02",
+        "direction": 2,
+        "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+        "kind": "torch",
+        "collision": "solid",
+        "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.torch.mif42.38",
+        "eventId": 845,
+        "original": [
+          42,
+          38
+        ],
+        "origin": [
+          144,
+          117
+        ],
+        "file": "!$Arena_Fang_torch_V02",
+        "direction": 2,
+        "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+        "kind": "torch",
+        "collision": "solid",
+        "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.torch.mif25.58",
+        "eventId": 846,
+        "original": [
+          25,
+          58
+        ],
+        "origin": [
+          195,
+          177
+        ],
+        "file": "!$Arena_Fang_torch_V02",
+        "direction": 2,
+        "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+        "kind": "torch",
+        "collision": "solid",
+        "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.torch.mif38.60",
+        "eventId": 847,
+        "original": [
+          38,
+          60
+        ],
+        "origin": [
+          156,
+          183
+        ],
+        "file": "!$Arena_Fang_torch_V02",
+        "direction": 2,
+        "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+        "kind": "torch",
+        "collision": "solid",
+        "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.torch.mif40.60",
+        "eventId": 848,
+        "original": [
+          40,
+          60
+        ],
+        "origin": [
+          150,
+          183
+        ],
+        "file": "!$Arena_Fang_torch_V02",
+        "direction": 2,
+        "source": "TORCHPST.DFA / STKEEP1 flat19 / inventory decor",
+        "kind": "torch",
+        "collision": "solid",
+        "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
       }
     ]
   },

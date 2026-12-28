@@ -714,7 +714,7 @@
     "manual": "Deferred, no presumed approval"
   },
   "residualObjects": {
-    "scope": "One source-backed static torch only",
+    "scope": "Seven source-confirmed static torches; six individually verified after first occurrence",
     "sourceInventory": "doc/evidencias/m02-stonekeep-cobertura/inventario.json",
     "implemented": [
       {
@@ -735,10 +735,124 @@
         "interaction": "none",
         "reward": "none",
         "status": "technically integrated; visual/manual deferred"
+      },
+      {
+        "original": [
+          72,
+          24
+        ],
+        "map015": [
+          54,
+          75
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 843,
+        "id": "stonekeep.prop.torch.mif72.24",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically verified; visual/manual deferred"
+      },
+      {
+        "original": [
+          36,
+          38
+        ],
+        "map015": [
+          162,
+          117
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 844,
+        "id": "stonekeep.prop.torch.mif36.38",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically verified; visual/manual deferred"
+      },
+      {
+        "original": [
+          42,
+          38
+        ],
+        "map015": [
+          144,
+          117
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 845,
+        "id": "stonekeep.prop.torch.mif42.38",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically verified; visual/manual deferred"
+      },
+      {
+        "original": [
+          25,
+          58
+        ],
+        "map015": [
+          195,
+          177
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 846,
+        "id": "stonekeep.prop.torch.mif25.58",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically verified; visual/manual deferred"
+      },
+      {
+        "original": [
+          38,
+          60
+        ],
+        "map015": [
+          156,
+          183
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 847,
+        "id": "stonekeep.prop.torch.mif38.60",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically verified; visual/manual deferred"
+      },
+      {
+        "original": [
+          40,
+          60
+        ],
+        "map015": [
+          150,
+          183
+        ],
+        "sourceFlat": 19,
+        "resource": "TORCHPST.DFA",
+        "eventId": 848,
+        "id": "stonekeep.prop.torch.mif40.60",
+        "asset": "!$Arena_Fang_torch_V02",
+        "collision": "one solid MV tile, adapted",
+        "interaction": "none",
+        "reward": "none",
+        "status": "technically verified; visual/manual deferred"
       }
     ],
-    "remainingSameResource": 6,
-    "evidence": "doc/evidencias/stonekeep-tocha-7616/resultado.json",
+    "remainingSameResource": 0,
+    "evidence": "doc/evidencias/stonekeep-tochas-restantes/resultado.json",
     "preservedCounts": {
       "encounters": 180,
       "doors": 70,
@@ -746,6 +860,8 @@
       "refuges": 6,
       "optionalKeySources": 1
     },
-    "blockedCandidates": "Unchanged; not reinvestigated"
+    "blockedCandidates": "Unchanged; not reinvestigated",
+    "previousEvidence": "doc/evidencias/stonekeep-tocha-7616/resultado.json",
+    "validation": "Per-position four approaches/ring/round trip/save/hydration/repair/reentry; nearby door; two rebuilds. Synthetic isolated fixtures, not archived personal saves"
   }
 }
