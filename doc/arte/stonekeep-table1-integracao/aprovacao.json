@@ -1,0 +1,35 @@
+{
+  "imageCommit": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+  "contractCommit": "fb5a632e0d96892a545e41b201ef18ea3b4565a9",
+  "approval": "Owner approved image and contract and authorized32occurrence integration; manual integrated testing remains deferred",
+  "sourceAsset": "art/candidates/stonekeep-table1-v01/table1-ew.png",
+  "runtimeAsset": "img/characters/!Arena_Stonekeep_Table1_V01.png",
+  "sha256": "e811c812d0adfac498384c3f9f22c96f1916a383d70320318a4a5b7f9cf1b1e7",
+  "dimensions": [
+    96,
+    96
+  ],
+  "baseRelative": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "renderOffset": [
+    24,
+    0
+  ],
+  "anchor": [
+    48,
+    96
+  ],
+  "visibleSupport": [
+    48,
+    94
+  ],
+  "method": "Exact byte copy, no image generation/resampling; no prototype server, controls, RAM/save locks or debug adapter imported"
+}

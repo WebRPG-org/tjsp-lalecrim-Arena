@@ -1,10 +1,20 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Stonekeep — 32 TABLE1.IMG integradas tecnicamente
+
+[Tabela das 32 posições, IDs das duas células, contrato e capturas](STONEKEEP_TABLE1_CAMPANHA.md) · [conferência original e conectividade](evidencias/stonekeep-table1-campanha/fontes.json) · [verificações focais](evidencias/stonekeep-table1-campanha/resultado.json). Base develop `bded0fc`, feature `feature/m02-stonekeep-table1-campanha`. Imagem aprovada em `fb9a9f8` e contrato em `fb5a632`, preservados: 96×96, ponto lógico no tile oeste, base sólida 2×1, offset (+24,0). São 32 objetos/64 eventos novos, IDs 860–923; nenhuma ocorrência TABLE1 pendente por encaixe. Sem interação, loot, recompensa ou animação.
+
+Estado residual vigente: **50/194 adereços representados; 144 sem representação específica**. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, sete tochas, oito barris, três bagagens, chave/cinco fechaduras/Forçar, pergaminho e MQ02. Conferências locais, hidratação/reparo nas 64 células, saves normais de fixtures controladas e duas reconstruções estão no resultado. Não são saves históricos, testes manuais ou M02-BAL. Imagem/contrato aprovados; avaliação manual integrada continua adiada. Demais propostas/seleção do mapa mundial separadas, Claude pausado, Pages congelado em mq02-test-42bd59e. Stonekeep/M02 continuam abertos; nenhuma outra tarefa iniciada.
+
+### Histórico anterior às mesas
+
+As seções cronológicas abaixo preservam os totais de suas respectivas entregas; o total vigente é o informado acima.
+
 ## Stonekeep — três BAGAGE1.IMG integradas tecnicamente
 
 [Decisão de reuso, posições e capturas](STONEKEEP_OBJETOS_RESIDUAIS_M02.md#estado-vigente--três-bagage1img-acrescentadas) · [verificação](evidencias/stonekeep-bagagens/resultado.json). Base develop `12ac188`, feature `feature/m02-stonekeep-bagagens`. Três eventos 857–859 nas posições originais, com sacos/caixas ativos de Fang e base sólida de um tile. O original possui outras formas/materiais: reuso como adaptação do agrupamento baixo de bagagens, não reprodução literal. Sem interação, recompensa, dano, nova animação, imagem ou alteração em Fang Lair.
 
-Estado residual vigente: **18/194 adereços representados; 176 sem representação específica**. Sete tochas, oito barris, 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar,pergaminho/MQ02 e dados de persistência preservados. Verificações focais e duas reconstruções documentadas no resultado; fixtures controladas, sem saves pessoais ou aprovação manual inferida. Propostas separadas, Claude pausado, Pages congelado; bloqueios anteriores não reabertos. Stonekeep/M02 abertos e nenhuma próxima tarefa iniciada.
+Estado residual naquela entrega: **18/194 adereços representados; 176 sem representação específica**. Sete tochas, oito barris, 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar,pergaminho/MQ02 e dados de persistência preservados. Verificações focais e duas reconstruções documentadas no resultado; fixtures controladas, sem saves pessoais ou aprovação manual inferida. Propostas separadas, Claude pausado, Pages congelado; bloqueios anteriores não reabertos. Stonekeep/M02 abertos e nenhuma próxima tarefa iniciada.
 
 
 ## Stonekeep — oito BARREL.IMG colocados tecnicamente
@@ -20,7 +30,7 @@ A recomendação da revisão residual foi atendida somente para esta família: a
 
 Cruzamento do inventário existente: 194 adereços, 7 tochas representadas e 187 posições sem representação específica. Reuso confirmado disponível para BARREL (8) e BAGAGE1(3); fonte NFOUNT1D(1) tem imagem ativa mas montagem/colisão de Stonekeep não validadas; 175 outras posições exigem peça específica ou comparação de reuso antes de decidir produção. Isso não significa187novos assets ou novas recompensas. As24fontes de item já estão adaptadas (22tesouros,pergaminho,chave); a representação genérica de CHEST/EQUIPMEN/DEADBODY não é ausência funcional. TRIGs ambientais foram indexados sem declarar toda ambientação inexistente ou transformar texto em regra.
 
-**Recomendação histórica atendida na entrega dos barris acima:** colocação de oito BARREL.IMG com o asset ativo, sem loot ou nova mecânica. O levantamento anterior permanece como proveniência; o estado vigente é 15/194 representados, descrito na revisão residual atualizada. As demais famílias não foram iniciadas. Testes manuais/M02-BAL e ressalvas visuais seguem pendentes; Pages congelado, Claude pausado, propostas separadas; Stonekeep/M02 não encerrados.
+**Recomendação histórica atendida na entrega dos barris acima:** colocação de oito BARREL.IMG com o asset ativo, sem loot ou nova mecânica. O levantamento anterior permanece como proveniência; o estado após aquela entrega era 15/194 representados; o vigente está na seção TABLE1 acima. As demais famílias não foram iniciadas. Testes manuais/M02-BAL e ressalvas visuais seguem pendentes; Pages congelado, Claude pausado, propostas separadas; Stonekeep/M02 não encerrados.
 
 ## Seis tochas restantes — colocação individual TORCHPST.DFA
 

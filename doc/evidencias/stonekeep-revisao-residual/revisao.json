@@ -12,11 +12,11 @@
   ],
   "counts": {
     "inventoriedDecor": 194,
-    "representedDecor": 18,
-    "withoutSpecificRepresentation": 176,
+    "representedDecor": 50,
+    "withoutSpecificRepresentation": 144,
     "activeReuseCandidates": 0,
     "conditionalFountainReuse": 1,
-    "assetOrUnconfirmedReuse": 175,
+    "assetOrUnconfirmedReuse": 143,
     "deliveredSources": 24,
     "triggerReferences": 55,
     "adaptedKeyTrigger": 1,
@@ -1894,9 +1894,9 @@
     {
       "resource": "TABLE1.IMG",
       "count": 32,
-      "category": "asset_especifico_ou_reuso_a_validar",
-      "activeAsset": null,
-      "dependency": "Há mesas modulares ativas na pousada/Guilda; forma e orientações TABLE1 precisam comparação antes de reuso ou peça própria.",
+      "category": "entregue_adaptado",
+      "activeAsset": "!Arena_Stonekeep_Table1_V01",
+      "dependency": "32 approved-image/contract static placements, events860–923; explicit2x1 solid base; no interaction/loot/reward/animation; integrated manual evaluation deferred",
       "positions": [
         {
           "original": [
@@ -1908,8 +1908,12 @@
             33
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 860,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            860,
+            861
+          ]
         },
         {
           "original": [
@@ -1921,8 +1925,12 @@
             42
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 862,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            862,
+            863
+          ]
         },
         {
           "original": [
@@ -1934,8 +1942,12 @@
             105
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 864,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            864,
+            865
+          ]
         },
         {
           "original": [
@@ -1947,8 +1959,12 @@
             108
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 866,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            866,
+            867
+          ]
         },
         {
           "original": [
@@ -1960,8 +1976,12 @@
             117
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 868,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            868,
+            869
+          ]
         },
         {
           "original": [
@@ -1973,8 +1993,12 @@
             117
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 870,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            870,
+            871
+          ]
         },
         {
           "original": [
@@ -1986,8 +2010,12 @@
             117
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 872,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            872,
+            873
+          ]
         },
         {
           "original": [
@@ -1999,8 +2027,12 @@
             117
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 874,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            874,
+            875
+          ]
         },
         {
           "original": [
@@ -2012,8 +2044,12 @@
             120
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 876,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            876,
+            877
+          ]
         },
         {
           "original": [
@@ -2025,8 +2061,12 @@
             123
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 878,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            878,
+            879
+          ]
         },
         {
           "original": [
@@ -2038,8 +2078,12 @@
             126
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 880,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            880,
+            881
+          ]
         },
         {
           "original": [
@@ -2051,8 +2095,12 @@
             126
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 882,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            882,
+            883
+          ]
         },
         {
           "original": [
@@ -2064,8 +2112,12 @@
             126
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 884,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            884,
+            885
+          ]
         },
         {
           "original": [
@@ -2077,8 +2129,12 @@
             126
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 886,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            886,
+            887
+          ]
         },
         {
           "original": [
@@ -2090,8 +2146,12 @@
             129
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 888,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            888,
+            889
+          ]
         },
         {
           "original": [
@@ -2103,8 +2163,12 @@
             129
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 890,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            890,
+            891
+          ]
         },
         {
           "original": [
@@ -2116,8 +2180,12 @@
             153
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 892,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            892,
+            893
+          ]
         },
         {
           "original": [
@@ -2129,8 +2197,12 @@
             153
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 894,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            894,
+            895
+          ]
         },
         {
           "original": [
@@ -2142,8 +2214,12 @@
             156
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 896,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            896,
+            897
+          ]
         },
         {
           "original": [
@@ -2155,8 +2231,12 @@
             159
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 898,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            898,
+            899
+          ]
         },
         {
           "original": [
@@ -2168,8 +2248,12 @@
             162
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 900,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            900,
+            901
+          ]
         },
         {
           "original": [
@@ -2181,8 +2265,12 @@
             162
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 902,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            902,
+            903
+          ]
         },
         {
           "original": [
@@ -2194,8 +2282,12 @@
             168
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 904,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            904,
+            905
+          ]
         },
         {
           "original": [
@@ -2207,8 +2299,12 @@
             168
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 906,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            906,
+            907
+          ]
         },
         {
           "original": [
@@ -2220,8 +2316,12 @@
             174
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 908,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            908,
+            909
+          ]
         },
         {
           "original": [
@@ -2233,8 +2333,12 @@
             177
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 910,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            910,
+            911
+          ]
         },
         {
           "original": [
@@ -2246,8 +2350,12 @@
             180
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 912,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            912,
+            913
+          ]
         },
         {
           "original": [
@@ -2259,8 +2367,12 @@
             180
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 914,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            914,
+            915
+          ]
         },
         {
           "original": [
@@ -2272,8 +2384,12 @@
             189
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 916,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            916,
+            917
+          ]
         },
         {
           "original": [
@@ -2285,8 +2401,12 @@
             195
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 918,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            918,
+            919
+          ]
         },
         {
           "original": [
@@ -2298,8 +2418,12 @@
             201
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 920,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            920,
+            921
+          ]
         },
         {
           "original": [
@@ -2311,8 +2435,12 @@
             219
           ],
           "flat": 46,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 922,
+          "current": "Approved TABLE1 bitmap; original projected point is west cell, solid west/east bases, visual offset24,0; no interaction/reward",
+          "baseEventIds": [
+            922,
+            923
+          ]
         }
       ]
     },
@@ -4375,5 +4503,84 @@
     "evidence": "doc/evidencias/stonekeep-bagagens/resultado.json",
     "reuse": "Documented adaptation of low brown luggage grouping using canvas sacks/wood crates; not exact original materials, containers or silhouette",
     "manual": "Deferred; no presumed approval"
+  },
+  "table1Delta": {
+    "baseDevelop": "bded0fc3dee8caec24670fa83f18cb9479e44c1d",
+    "branch": "feature/m02-stonekeep-table1-campanha",
+    "addedTables": 32,
+    "addedBaseEvents": 64,
+    "events": [
+      860,
+      861,
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869,
+      870,
+      871,
+      872,
+      873,
+      874,
+      875,
+      876,
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884,
+      885,
+      886,
+      887,
+      888,
+      889,
+      890,
+      891,
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920,
+      921,
+      922,
+      923
+    ],
+    "representedDecorNow": 50,
+    "withoutSpecificRepresentationNow": 144,
+    "imageApproval": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+    "contractApproval": "fb5a632e0d96892a545e41b201ef18ea3b4565a9",
+    "evidence": "doc/evidencias/stonekeep-table1-campanha/resultado.json",
+    "manual": "Image and contract approved; integrated manual evaluation deferred",
+    "otherFamiliesChanged": false
   }
 }
