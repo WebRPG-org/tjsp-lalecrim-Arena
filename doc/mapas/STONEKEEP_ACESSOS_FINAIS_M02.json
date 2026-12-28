@@ -870,9 +870,9 @@
     "evidence": "doc/evidencias/stonekeep-revisao-residual/revisao.json",
     "counts": {
       "inventoriedDecor": 194,
-      "representedDecor": 15,
-      "withoutSpecificRepresentation": 179,
-      "activeReuseCandidates": 3,
+      "representedDecor": 18,
+      "withoutSpecificRepresentation": 176,
+      "activeReuseCandidates": 0,
       "conditionalFountainReuse": 1,
       "assetOrUnconfirmedReuse": 175,
       "deliveredSources": 24,
@@ -961,6 +961,20 @@
       "adaptedKeyTrigger": 1,
       "otherTriggersWithoutNominalMapping": 54
     },
-    "originalReviewRuntimeChanged": false
+    "originalReviewRuntimeChanged": false,
+    "baggageDelta": {
+      "baseDevelop": "12ac188",
+      "addedBaggage": 3,
+      "events": [
+        857,
+        858,
+        859
+      ],
+      "representedDecorNow": 18,
+      "withoutSpecificRepresentationNow": 176,
+      "evidence": "doc/evidencias/stonekeep-bagagens/resultado.json",
+      "manual": "Deferred; not visually approved",
+      "originalMaterialEquivalence": false
+    }
   }
 }

@@ -431,6 +431,60 @@
           "kind": "barrel",
           "collision": "solid",
           "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+        },
+        {
+          "id": "stonekeep.prop.baggage.mif13.5",
+          "eventId": 857,
+          "original": [
+            13,
+            5
+          ],
+          "origin": [
+            231,
+            18
+          ],
+          "file": "!$Arena_Fang_baggage_V02",
+          "direction": 2,
+          "source": "BAGAGE1.IMG / STKEEP1 flat0 / inventory decor",
+          "kind": "baggage",
+          "collision": "solid",
+          "function": "Static low baggage grouping adapted with existing canvas sacks/wood crates; one solid tile, no interaction/loot/reward/damage/animation; not exact original material"
+        },
+        {
+          "id": "stonekeep.prop.baggage.mif54.30",
+          "eventId": 858,
+          "original": [
+            54,
+            30
+          ],
+          "origin": [
+            108,
+            93
+          ],
+          "file": "!$Arena_Fang_baggage_V02",
+          "direction": 2,
+          "source": "BAGAGE1.IMG / STKEEP1 flat0 / inventory decor",
+          "kind": "baggage",
+          "collision": "solid",
+          "function": "Static low baggage grouping adapted with existing canvas sacks/wood crates; one solid tile, no interaction/loot/reward/damage/animation; not exact original material"
+        },
+        {
+          "id": "stonekeep.prop.baggage.mif57.31",
+          "eventId": 859,
+          "original": [
+            57,
+            31
+          ],
+          "origin": [
+            99,
+            96
+          ],
+          "file": "!$Arena_Fang_baggage_V02",
+          "direction": 2,
+          "source": "BAGAGE1.IMG / STKEEP1 flat0 / inventory decor",
+          "kind": "baggage",
+          "collision": "solid",
+          "function": "Static low baggage grouping adapted with existing canvas sacks/wood crates; one solid tile, no interaction/loot/reward/damage/animation; not exact original material"
         }
       ]
     },

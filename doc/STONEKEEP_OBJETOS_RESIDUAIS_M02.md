@@ -2,7 +2,25 @@
 
 Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Na revisão original, cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
 
+## Estado vigente — três BAGAGE1.IMG acrescentadas
+
+Base develop `12ac188`, feature `feature/m02-stonekeep-bagagens`. As três referências BAGAGE1.IMG/flat0 foram conferidas no inventário e em MAP1=0x8000/FLOR=0x600. Posições preservadas, eventos 857–859 anexados pelo cadastro/gerador M02. Agora **18/194 adereços representados e 176 sem representação específica**, sem alterar as 24 fontes de itens existentes. [Fontes e decisão por ocorrência](evidencias/stonekeep-bagagens/fontes.json) · [verificação focal](evidencias/stonekeep-bagagens/resultado.json).
+
+**Decisão de reuso, não equivalência literal:** a imagem original mostra um agrupamento baixo castanho, com formas interpretadas estaticamente como sacos/volumes arredondados ou rolados; isso não determina seus materiais; o asset ativo `!$Arena_Fang_baggage_V02` usa sacos de lona e caixas de madeira, com composição mais compacta e angular. É coerente como adaptação do agrupamento de pertences, com materiais envelhecidos e projeção do conjunto já ativo, não reprodução literal dos recipientes ou proporções, nem comprovação de couro ou de outros materiais do original. Referência original consultada apenas no cache ignorado `tmp/fang-final-props/BAGAGE1.IMG.png`; pixels não incorporados ao Git. Hash do recurso e da imagem consultada em fontes.json. A avaliação visual/manual do responsável continua adiada, sem aprovação presumida.
+
+Célula 64×96, extensão opaca 60×42, apoio inferior y94 de 96. Base física de **um tile sólido**, igual ao uso ativo de Fang; os 6 px de saliência visual de cada lado entram somente em piso adjacente livre, sem criar outro tile bloqueado. A imagem fica dentro da fileira de apoio em Y, não invade o teto. Os anéis acessíveis e os intervalos com os barris são conferidos no jogo, não autorizados só pelo tamanho do canvas. Objetos estáticos, sem interação, loot, recompensa, dano ou nova animação.
+
+| MIF | Map015 | Evento | Reuso e encaixe local | Capturas |
+| --- | --- | ---: | --- | --- |
+| (13,5) | (231,18) | 857 | Adaptação de bagagens; parede norte/oeste fora do anel e tesouro 838 a leste sem sobreposição | [Norte](evidencias/stonekeep-bagagens/mif13-5-norte.png) · [Sul](evidencias/stonekeep-bagagens/mif13-5-sul.png) |
+| (54,30) | (108,93) | 858 | Mesmo asset; dois tiles de intervalo até o barril 849 e piso lateral antes da parede leste | [Norte](evidencias/stonekeep-bagagens/mif54-30-norte.png) · [Sul](evidencias/stonekeep-bagagens/mif54-30-sul.png) |
+| (57,31) | (99,96) | 859 | Mesmo asset; barril 850 a nordeste, corredor local preservado e parede oeste fora do anel | [Norte](evidencias/stonekeep-bagagens/mif57-31-norte.png) · [Sul](evidencias/stonekeep-bagagens/mif57-31-sul.png) |
+
+Verificação reproduzível: `node tools/test-stonekeep-baggage.cjs`, Playwright/Chrome, servidor próprio e perfil descartável. Reutiliza o cache MAP1/FLOR existente, com as mesmas exclusões documentadas de água incerta; não reabre diagnósticos. Teste de conectividade com portas abertas é suplemento estático, não percurso de campanha ou observação original. Movimentação local nativa com patrulhas pausadas; saves são fixtures sintéticas de evento-alvo ausente e jogador sobre a nova base, não saves históricos/pessoais. As fontes/recibos/recompensas, outras portas, chave/cinco fechaduras/Forçar, MQ02, sete tochas e oito barris permanecem preservados. Nenhuma ocorrência BAGAGE1 deixada pendente nesta entrega; fidelidade fina/avaliação visual continuam ressalvas. Sem iniciar próxima tarefa ou geração.
+
 ## Estado após colocação dos oito barris
+
+Registro anterior às bagagens; estado vigente na seção acima.
 
 A revisão original documentou 7 tochas e 187 posições sem representação específica. A entrega baseada em develop `ea8641c`, feature `feature/m02-stonekeep-barris`, acrescenta oito BARREL.IMG: **15/194 posições representadas; 179 sem representação específica**. Conferência original→Map015 e vizinhanças em [fontes dos barris](evidencias/stonekeep-barris/fontes.json); resultados focais e capturas em [verificação](evidencias/stonekeep-barris/resultado.json).
 
@@ -27,7 +45,7 @@ A recomendação anterior de BARREL foi atendida neste recorte, sem iniciar outr
 
 | Classe | Recursos/quantidades | Dependência concreta |
 | --- | --- | --- |
-| Implementação possível com ativo | BAGAGE1(3) | Bagagem ativa em Fang é interpretação documentada de sacos/caixas, não cópia literal de couro. Falta colocação/conferência local; não iniciada por associação |
+| Reuso específico confirmado ainda não colocado | Nenhuma outra família confirmada neste recorte | As três BAGAGE1 foram colocadas; não presumir adequação de outros assets ou iniciar produção por associação |
 | Reuso condicional | NFOUNT1D(1) | Há imagem correspondente ativa em Rihad; escala/montagem/base de Stonekeep não validadas. Confirmação manual da fonte de Rihad segue pendente, sem reabertura |
 | Arte específica ou reuso ainda a validar | 175 ocorrências nas demais famílias abaixo | Não há vínculo específico de Stonekeep. Mesas, vasos, livros e bandeiras genéricos ativos são candidatos, não compatibilidade comprovada nem obrigação automática de gerar tudo de novo |
 | Textos/ambientação sem port nominal | TEXT0–7: 30 referências; sons 18/19: 24 | Falta vincular/traduzir/configurar por origem e verificar equivalente adaptado. Não são 54 novas fontes/recompensas. TEXT8 já está adaptado pela chave |
@@ -36,11 +54,11 @@ A recomendação anterior de BARREL foi atendida neste recorte, sem iniciar outr
 
 ## Famílias: todas as coordenadas e dependências
 
-MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas e dos barris, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 175 imagens automaticamente necessárias.
+MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, barris e bagagens, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 175 imagens automaticamente necessárias.
 
 | Recurso original | Qtde | Coordenadas MIF→Map015 | Classe | Dependência |
 | --- | ---: | --- | --- | --- |
-| `BAGAGE1.IMG` | 3 | (13, 5)→(231, 18); (54, 30)→(108, 93); (57, 31)→(99, 96) | Reuso ativo | Adaptação ativa de sacos/caixas em Fang; não reprodução literal de couro. Falta colocação/validação. |
+| `BAGAGE1.IMG` | 3 | (13, 5)→(231, 18); (54, 30)→(108, 93); (57, 31)→(99, 96) | Entregue/adaptado | Eventos857–859, sacos/caixas ativos de Fang, base sólida de um tile; não equivalência literal ao original, sem interação/loot. Avaliação visual adiada. |
 | `BARREL.IMG` | 8 | (55, 30)→(105, 93); (56, 30)→(102, 93); (55, 32)→(105, 99); (54, 33)→(108, 102); (63, 69)→(81, 210); (66, 69)→(72, 210); (66, 70)→(72, 213); (64, 72)→(78, 219) | Entregue/adaptado | Oito eventos 849–856, asset ativo de Fang, base sólida de um tile; sem interação/loot. Avaliação visual adiada. |
 | `BOOKS1.IMG` | 1 | (44, 56)→(138, 171) | Arte/reuso a validar | Livros/estantes ativos são candidatos, não vínculo demonstrado; não autoriza ensinar habilidade. |
 | `CHAIR3.IMG` | 1 | (39, 19)→(153, 60) | Arte/reuso a validar | Cadeira específica sem vínculo ativo; trono não equivale a cadeira comum. |
@@ -106,6 +124,6 @@ Essas coordenadas são transcrição dos diagnósticos vigentes, não nova medi�
 
 ## Preservação e limites
 
-A revisão original foi documental. Nesta atualização, somente contrato de objetos M02, Map015 gerado e sua configuração de objetos recebem os oito barris; scripts do runtime, assets e regras de saves/recompensas permanecem intactos. Verificação focal e reconstruções documentadas no resultado vinculado; sem repetir a campanha. Preservados 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar e correções de Rihad/inventário. Avaliações manuais/M02-BAL adiadas, sem aprovação presumida.
+A revisão original foi documental. Nesta atualização, somente contrato de objetos M02, Map015 gerado e sua configuração de objetos recebem os oito barris e as três bagagens; scripts do runtime, assets e regras de saves/recompensas permanecem intactos. Verificação focal e reconstruções documentadas no resultado vinculado; sem repetir a campanha. Preservados 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar e correções de Rihad/inventário. Avaliações manuais/M02-BAL adiadas, sem aprovação presumida.
 
 Pages congelado em `mq02-test-42bd59e`, fonte `42bd59eeae94b13a634d9976557a75d0b357252f`; propostas visuais/seleção do mapa mundial separadas, Claude pausado. Sem geração de arte, início de outro recorte, tag/release ou fechamento do marco.
