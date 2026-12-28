@@ -1,10 +1,16 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## Stonekeep — sete suportes TORCHPST.DFA integrados tecnicamente
+
+[Seis novas posições, tabela e12capturas](STONEKEEP_M02_04.md#seis-tochas-restantes--colocação-individual-torchpstdfa). Eventos843–848 anexados em suas coordenadas originais, com reuso do asset ativo e base sólida de um tile, sem nova interação, concessão, dano, animação ou iluminação. Evento842 intacto. **+6 objetos estáticos; família7/7 colocada**, nenhuma ocorrência dessa família deixada pendente.
+
+[Resultado focal](evidencias/stonekeep-tochas-restantes/resultado.json): seis bases, quatro lados/contorno nos dois sentidos, save/load, hidratação/reparo em fixtures sintéticas de evento-alvo ausente e reentrada sem duplicação; teste da porta próxima39,61 incluindo Forçar e retorno; duas reconstruções estáveis. Encaixe/profundidade inspecionados tecnicamente nas capturas; avaliação do responsável continua adiada, não é aprovação visual ou de balanceamento. Nenhuma mudança em tiles/regiões, registros de Fang Lair,180 encontros/70 portas/22 tesouros/seis refúgios, chave/cinco fechaduras/Forçar, MQ02, Rihad ou inventário. Diagnósticos bloqueados não reabertos. Sem nova tarefa iniciada, Pages/tag/release ou conclusão de Stonekeep/M02; Claude pausado e propostas separadas.
+
 ## Stonekeep — um objeto residual confirmado integrado
 
 [Recorte registrado antes do código e resultado](STONEKEEP_M02_04.md#objeto-residual-selecionado--suporte-de-tocha-mif7616). TORCHPST.DFA/flat19 em MIF(76,16), Map015(42,51), agora evento842 `stonekeep.prop.torch.mif76.16`. Reuso do poste de tocha já ativo em Fang Lair; estático, base física de um tile, sem interação, dano, iluminação dinâmica ou recompensa. **+1 objeto estático**, contagens180/70/22/seis e chave841/item12/cinco fechaduras/Forçar preservadas.
 
-[Verificação focal](evidencias/stonekeep-tocha-7616/resultado.json): colisão pelas quatro direções, contorno/retorno, ausência de concessão, save/load, hidratação/reparo de posição em fixture sintética de array anterior e reentrada sem duplicação; duas reconstruções estáveis. Nenhum save pessoal/histórico acessado ou aprovação manual inferida. Restam seis ocorrências da mesma família com asset compatível, ainda sem colocação/conferência local; não integradas em lote por associação. Demais adereços/funções mantêm o levantamento existente. Pendências geométricas e porta sem localização não reabertas. Visual/M02-BAL e testes integrados continuam adiados. Claude pausado, propostas separadas, Pages congelado; sem fechamento do marco.
+[Verificação focal](evidencias/stonekeep-tocha-7616/resultado.json): colisão pelas quatro direções, contorno/retorno, ausência de concessão, save/load, hidratação/reparo de posição em fixture sintética de array anterior e reentrada sem duplicação; duas reconstruções estáveis. Nenhum save pessoal/histórico acessado ou aprovação manual inferida. Naquela entrega restavam seis ocorrências da mesma família; a verificação e colocação individual foram concluídas na seção vigente acima. Demais adereços/funções mantêm o levantamento existente. Pendências geométricas e porta sem localização não reabertas. Visual/M02-BAL e testes integrados continuam adiados. Claude pausado, propostas separadas, Pages congelado; sem fechamento do marco.
 
 ## M02-04C — volume aquático(67,26): diagnóstico concluído, travessia ainda indeterminada
 
