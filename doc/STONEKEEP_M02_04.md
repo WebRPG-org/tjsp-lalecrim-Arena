@@ -1,12 +1,19 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
-## Revisão residual documental — próxima entrega delimitada
+## Stonekeep — oito BARREL.IMG colocados tecnicamente
+
+[Reuso e tabela por posição](STONEKEEP_OBJETOS_RESIDUAIS_M02.md#estado-após-colocação-dos-oito-barris), [fontes](evidencias/stonekeep-barris/fontes.json) e [verificação focal](evidencias/stonekeep-barris/resultado.json). Base develop `ea8641c`, feature `feature/m02-stonekeep-barris`. Oito eventos 849–856 nas posições originais, com `!$Arena_Fang_barrel_V02` e base sólida de um tile; sem interação, loot, dano ou animação. Sete tochas/eventos anteriores, materiais e geometria preservados. Barris de Fang Lair intactos.
+
+A recomendação da revisão residual foi atendida somente para esta família: agora 15/194 adereços representados e 179 sem representação específica. Demais famílias/dependências continuam na revisão; nenhuma próxima tarefa iniciada. Circulação individual/conjunta, portas próximas, hidratação/reentrada/reparo de fixture sintética e duas reconstruções são registrados no resultado; não equivalem a teste manual do responsável ou avaliação de balanceamento. Permanecem 180 encontros, 70 portas, 22 tesouros, seis refúgios e chave/cinco fechaduras/Forçar, sem mudança em MQ02, loot ou saves. Bloqueios anteriores não reabertos; Pages congelado, propostas separadas, Claude pausado e M02 aberto.
+
+
+## Revisão residual documental — registro anterior aos barris
 
 [Lista rastreável por recurso, quantidade, coordenadas e dependência](STONEKEEP_OBJETOS_RESIDUAIS_M02.md) · [índice de evidências](evidencias/stonekeep-revisao-residual/revisao.json). Base develop `5c60516`, feature `feature/m02-stonekeep-revisao-residual`. Sem alterações funcionais, reconstrução, campanha ou reabertura dos bloqueios.
 
 Cruzamento do inventário existente: 194 adereços, 7 tochas representadas e 187 posições sem representação específica. Reuso confirmado disponível para BARREL (8) e BAGAGE1(3); fonte NFOUNT1D(1) tem imagem ativa mas montagem/colisão de Stonekeep não validadas; 175 outras posições exigem peça específica ou comparação de reuso antes de decidir produção. Isso não significa187novos assets ou novas recompensas. As24fontes de item já estão adaptadas (22tesouros,pergaminho,chave); a representação genérica de CHEST/EQUIPMEN/DEADBODY não é ausência funcional. TRIGs ambientais foram indexados sem declarar toda ambientação inexistente ou transformar texto em regra.
 
-**Recomendação única:** futura colocação individual de até 8 BARREL.IMG com `!$Arena_Fang_barrel_V02`, preservando coordenadas e validando apoio/circulação/saves; sem loot ou nova mecânica. Nada implementado agora. Não há briefing de geração porque a próxima entrega recomendada já tem asset ativo. As demais famílias não são iniciadas por associação. Testes manuais/M02-BAL e ressalvas visuais seguem pendentes; Pages congelado, Claude pausado, propostas separadas; Stonekeep/M02 não encerrados.
+**Recomendação histórica atendida na entrega dos barris acima:** colocação de oito BARREL.IMG com o asset ativo, sem loot ou nova mecânica. O levantamento anterior permanece como proveniência; o estado vigente é 15/194 representados, descrito na revisão residual atualizada. As demais famílias não foram iniciadas. Testes manuais/M02-BAL e ressalvas visuais seguem pendentes; Pages congelado, Claude pausado, propostas separadas; Stonekeep/M02 não encerrados.
 
 ## Seis tochas restantes — colocação individual TORCHPST.DFA
 

@@ -1,0 +1,1174 @@
+{
+  "base": "ea8641ce206f15c0a2c0835319cee1f87e30622c",
+  "browser": "159.0.8154.113",
+  "results": [
+    {
+      "original": [
+        55,
+        30
+      ],
+      "map015": [
+        105,
+        93
+      ],
+      "eventId": 849,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          104,
+          92
+        ],
+        [
+          105,
+          92
+        ],
+        [
+          106,
+          92
+        ],
+        [
+          106,
+          93
+        ],
+        [
+          106,
+          94
+        ],
+        [
+          105,
+          94
+        ],
+        [
+          104,
+          94
+        ],
+        [
+          104,
+          93
+        ],
+        [
+          104,
+          92
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          105,
+          93
+        ],
+        "to": [
+          105,
+          94
+        ]
+      },
+      "screenshots": [
+        "mif55-30-norte.png",
+        "mif55-30-sul.png"
+      ]
+    },
+    {
+      "original": [
+        56,
+        30
+      ],
+      "map015": [
+        102,
+        93
+      ],
+      "eventId": 850,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          101,
+          92
+        ],
+        [
+          102,
+          92
+        ],
+        [
+          103,
+          92
+        ],
+        [
+          103,
+          93
+        ],
+        [
+          103,
+          94
+        ],
+        [
+          102,
+          94
+        ],
+        [
+          101,
+          94
+        ],
+        [
+          101,
+          93
+        ],
+        [
+          101,
+          92
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          102,
+          93
+        ],
+        "to": [
+          102,
+          94
+        ]
+      },
+      "screenshots": [
+        "mif56-30-norte.png",
+        "mif56-30-sul.png"
+      ]
+    },
+    {
+      "original": [
+        55,
+        32
+      ],
+      "map015": [
+        105,
+        99
+      ],
+      "eventId": 851,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.a2b2.door.mif56.34",
+          "center": [
+            102,
+            105
+          ]
+        }
+      ],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          104,
+          98
+        ],
+        [
+          105,
+          98
+        ],
+        [
+          106,
+          98
+        ],
+        [
+          106,
+          99
+        ],
+        [
+          106,
+          100
+        ],
+        [
+          105,
+          100
+        ],
+        [
+          104,
+          100
+        ],
+        [
+          104,
+          99
+        ],
+        [
+          104,
+          98
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          105,
+          99
+        ],
+        "to": [
+          105,
+          100
+        ]
+      },
+      "screenshots": [
+        "mif55-32-norte.png",
+        "mif55-32-sul.png"
+      ]
+    },
+    {
+      "original": [
+        54,
+        33
+      ],
+      "map015": [
+        108,
+        102
+      ],
+      "eventId": 852,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.a2b2.door.mif56.34",
+          "center": [
+            102,
+            105
+          ]
+        }
+      ],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          107,
+          101
+        ],
+        [
+          108,
+          101
+        ],
+        [
+          109,
+          101
+        ],
+        [
+          109,
+          102
+        ],
+        [
+          109,
+          103
+        ],
+        [
+          108,
+          103
+        ],
+        [
+          107,
+          103
+        ],
+        [
+          107,
+          102
+        ],
+        [
+          107,
+          101
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          108,
+          102
+        ],
+        "to": [
+          108,
+          103
+        ]
+      },
+      "screenshots": [
+        "mif54-33-norte.png",
+        "mif54-33-sul.png"
+      ]
+    },
+    {
+      "original": [
+        63,
+        69
+      ],
+      "map015": [
+        81,
+        210
+      ],
+      "eventId": 853,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x200",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 829,
+          "note": "MQ02.stonekeep.treasure.62.69",
+          "position": [
+            84,
+            210
+          ]
+        },
+        {
+          "id": 830,
+          "note": "MQ02.stonekeep.treasure.62.70",
+          "position": [
+            84,
+            213
+          ]
+        }
+      ],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.c1n.door.mif65.68",
+          "center": [
+            75,
+            207
+          ]
+        }
+      ],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          80,
+          209
+        ],
+        [
+          81,
+          209
+        ],
+        [
+          82,
+          209
+        ],
+        [
+          82,
+          210
+        ],
+        [
+          82,
+          211
+        ],
+        [
+          81,
+          211
+        ],
+        [
+          80,
+          211
+        ],
+        [
+          80,
+          210
+        ],
+        [
+          80,
+          209
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          81,
+          210
+        ],
+        "to": [
+          81,
+          211
+        ]
+      },
+      "screenshots": [
+        "mif63-69-norte.png",
+        "mif63-69-sul.png"
+      ]
+    },
+    {
+      "original": [
+        66,
+        69
+      ],
+      "map015": [
+        72,
+        210
+      ],
+      "eventId": 854,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x300",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 440,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            74,
+            206
+          ]
+        },
+        {
+          "id": 441,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            75,
+            206
+          ]
+        },
+        {
+          "id": 442,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            76,
+            206
+          ]
+        },
+        {
+          "id": 443,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            74,
+            207
+          ]
+        },
+        {
+          "id": 444,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            75,
+            207
+          ]
+        },
+        {
+          "id": 445,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            76,
+            207
+          ]
+        },
+        {
+          "id": 446,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            74,
+            208
+          ]
+        },
+        {
+          "id": 447,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            75,
+            208
+          ]
+        },
+        {
+          "id": 448,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            76,
+            208
+          ]
+        }
+      ],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.c1n.door.mif65.68",
+          "center": [
+            75,
+            207
+          ]
+        }
+      ],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          71,
+          209
+        ],
+        [
+          72,
+          209
+        ],
+        [
+          73,
+          209
+        ],
+        [
+          73,
+          210
+        ],
+        [
+          73,
+          211
+        ],
+        [
+          72,
+          211
+        ],
+        [
+          71,
+          211
+        ],
+        [
+          71,
+          210
+        ],
+        [
+          71,
+          209
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          72,
+          210
+        ],
+        "to": [
+          72,
+          211
+        ]
+      },
+      "screenshots": [
+        "mif66-69-norte.png",
+        "mif66-69-sul.png"
+      ]
+    },
+    {
+      "original": [
+        66,
+        70
+      ],
+      "map015": [
+        72,
+        213
+      ],
+      "eventId": 855,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x200",
+      "regions5x5": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.c1n.door.mif65.68",
+          "center": [
+            75,
+            207
+          ]
+        }
+      ],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          71,
+          212
+        ],
+        [
+          72,
+          212
+        ],
+        [
+          73,
+          212
+        ],
+        [
+          73,
+          213
+        ],
+        [
+          73,
+          214
+        ],
+        [
+          72,
+          214
+        ],
+        [
+          71,
+          214
+        ],
+        [
+          71,
+          213
+        ],
+        [
+          71,
+          212
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          72,
+          213
+        ],
+        "to": [
+          72,
+          214
+        ]
+      },
+      "screenshots": [
+        "mif66-70-norte.png",
+        "mif66-70-sul.png"
+      ]
+    },
+    {
+      "original": [
+        64,
+        72
+      ],
+      "map015": [
+        78,
+        219
+      ],
+      "eventId": 856,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x200",
+      "regions5x5": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [],
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          77,
+          218
+        ],
+        [
+          78,
+          218
+        ],
+        [
+          79,
+          218
+        ],
+        [
+          79,
+          219
+        ],
+        [
+          79,
+          220
+        ],
+        [
+          78,
+          220
+        ],
+        [
+          77,
+          220
+        ],
+        [
+          77,
+          219
+        ],
+        [
+          77,
+          218
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          78,
+          219
+        ],
+        "to": [
+          78,
+          220
+        ]
+      },
+      "screenshots": [
+        "mif64-72-norte.png",
+        "mif64-72-sul.png"
+      ]
+    }
+  ],
+  "doorReports": [
+    {
+      "id": "stonekeep.a2b2.door.mif56.34",
+      "bothDirections": true,
+      "position": [
+        102,
+        103
+      ]
+    },
+    {
+      "id": "stonekeep.c1n.door.mif65.68",
+      "bothDirections": true,
+      "position": [
+        75,
+        205
+      ]
+    }
+  ],
+  "approachChecks": [
+    {
+      "original": [
+        55,
+        30
+      ],
+      "goal": [
+        105,
+        92
+      ],
+      "steps": 239,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        56,
+        30
+      ],
+      "goal": [
+        102,
+        92
+      ],
+      "steps": 238,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        55,
+        32
+      ],
+      "goal": [
+        105,
+        98
+      ],
+      "steps": 233,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        54,
+        33
+      ],
+      "goal": [
+        108,
+        101
+      ],
+      "steps": 233,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        63,
+        69
+      ],
+      "goal": [
+        81,
+        209
+      ],
+      "steps": 290,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        66,
+        69
+      ],
+      "goal": [
+        72,
+        209
+      ],
+      "steps": 289,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        66,
+        70
+      ],
+      "goal": [
+        72,
+        212
+      ],
+      "steps": 292,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        64,
+        72
+      ],
+      "goal": [
+        78,
+        218
+      ],
+      "steps": 296,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    }
+  ],
+  "topology": {
+    "before": 32648,
+    "after": 32640,
+    "removedBases": 8,
+    "lostOtherCells": 0
+  },
+  "rebuilds": 2,
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "keySources": 1,
+    "staticTorches": 7,
+    "staticBarrels": 8,
+    "added": 8
+  },
+  "limits": "Controlled campaign fixtures, local native accelerated movement with patrols paused. Synthetic old event-array saves, not archived historical/personal saves. No full campaign, original physics/visual fidelity or owner manual approval.",
+  "visualInspection": {
+    "captures": 16,
+    "method": "Native game screenshots north/south at each source, inspected individually; coherent scale/anchor and player overlap, no new asset or geometry changes",
+    "ownerApproval": "Deferred; not presumed"
+  },
+  "supplementalStaticChecks": [
+    "Original events0..848 and all6 map layers unchanged",
+    "Fang runtime objects and all existing Stonekeep door/prop records unchanged",
+    "Only8 inert solid events appended; all other tracked data unchanged",
+    "Residual metadata changes onlyBARREL; other families/sources/triggers/refuges retained",
+    "Browser runner instrumented after preliminary interrupted waits; no gameplay assertion failure observed in those interrupted runs"
+  ],
+  "captureSha256": {
+    "mif54-33-norte.png": "74cd7191f6edff78f8f6575b876af3a2e7ee97aae74232661e00dbbfcc2ef977",
+    "mif54-33-sul.png": "7a8cf61bc134ee7e4dfdd971060e0edf76033fbe9e7a466cf2bb3f82e46f25b2",
+    "mif55-30-norte.png": "ef4a03f3d4e00f6d131fddecf3344b1fa28f8cf4fc8f57ed87f14ec747007761",
+    "mif55-30-sul.png": "79c4f3b9aafe3a445e808a5a992010a2822b74c9ab1240e41ada634d247ddbe3",
+    "mif55-32-norte.png": "796b422406f77d461e557b7626a790c7fb93422cd8c6848323b6194f6a19c6d3",
+    "mif55-32-sul.png": "5759c14ea2fc8dd29f58e3d59dbd37f3a8d0dea651471f2d8616ce155675ff08",
+    "mif56-30-norte.png": "5850d25e41279989ee084c0c3cafc0b7cdc5a45210e5e4f4a87ca9b0516c7598",
+    "mif56-30-sul.png": "09c62ba22c5319af91d0496542d1d94dcaad8ff076775e74a5c12b1103a2810d",
+    "mif63-69-norte.png": "54ca6fe5661e609e0a33825d1c40ebbc967b4f1dd0a8063437a6c279121cfa2b",
+    "mif63-69-sul.png": "92f26af2bdcfc28329ace73f3e3228b152ed181d06f58b8ce5d2c8dace8c8199",
+    "mif64-72-norte.png": "e54afe079a798df6603968154b3d53525ae9c251d4aab81229ae36b11a03ccd4",
+    "mif64-72-sul.png": "1d28c460ec7aeb796450368e40c5afa63b67d6c772cdcfcac6c47653d3944671",
+    "mif66-69-norte.png": "76e6047a721c1fa1c84df027e4db0fb45bcb31f901ab699ec70312cfe09d4616",
+    "mif66-69-sul.png": "3cfd88b701bcac43231e28cd4f5fa4021ad9faf26e784186bc3262683472a602",
+    "mif66-70-norte.png": "44ac746be4f559a2c8e83116664413c34b98e105a8576ffe5a8aa72065563a45",
+    "mif66-70-sul.png": "b79e0a622264dbad3e5cea8468f2b1c4b9434d272ee71396d902257efd180ff1"
+  }
+}
