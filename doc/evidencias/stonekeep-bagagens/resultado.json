@@ -1,0 +1,523 @@
+{
+  "base": "12ac188ccf272ff918099ad3abab9f6731705098",
+  "browser": "159.0.8154.113",
+  "results": [
+    {
+      "original": [
+        13,
+        5
+      ],
+      "map015": [
+        231,
+        18
+      ],
+      "eventId": 857,
+      "resource": "BAGAGE1.IMG",
+      "flat": 0,
+      "map1": "0x8000",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 838,
+          "note": "MQ02.stonekeep.treasure.12.5",
+          "position": [
+            234,
+            18
+          ]
+        }
+      ],
+      "nearbyDoors6": [],
+      "reuseDecision": "Reuse as documented low brown luggage grouping; canvas sacks/wood crates differ from original rounded/rolled bag shapes, not exact leather/trunk reproduction",
+      "physicalBase": "One solid MV tile, matching active Fang contract;64x96 cell/60x42 alpha extent overhangs6px sideways into free adjacent floor, not an extra blocking tile",
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          230,
+          17
+        ],
+        [
+          231,
+          17
+        ],
+        [
+          232,
+          17
+        ],
+        [
+          232,
+          18
+        ],
+        [
+          232,
+          19
+        ],
+        [
+          231,
+          19
+        ],
+        [
+          230,
+          19
+        ],
+        [
+          230,
+          18
+        ],
+        [
+          230,
+          17
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          231,
+          18
+        ],
+        "to": [
+          231,
+          19
+        ]
+      },
+      "screenshots": [
+        "mif13-5-norte.png",
+        "mif13-5-sul.png"
+      ]
+    },
+    {
+      "original": [
+        54,
+        30
+      ],
+      "map015": [
+        108,
+        93
+      ],
+      "eventId": 858,
+      "resource": "BAGAGE1.IMG",
+      "flat": 0,
+      "map1": "0x8000",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 849,
+          "note": "stonekeep.prop.barrel.mif55.30",
+          "position": [
+            105,
+            93
+          ]
+        }
+      ],
+      "nearbyDoors6": [],
+      "reuseDecision": "Reuse as documented low brown luggage grouping; canvas sacks/wood crates differ from original rounded/rolled bag shapes, not exact leather/trunk reproduction",
+      "physicalBase": "One solid MV tile, matching active Fang contract;64x96 cell/60x42 alpha extent overhangs6px sideways into free adjacent floor, not an extra blocking tile",
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          107,
+          92
+        ],
+        [
+          108,
+          92
+        ],
+        [
+          109,
+          92
+        ],
+        [
+          109,
+          93
+        ],
+        [
+          109,
+          94
+        ],
+        [
+          108,
+          94
+        ],
+        [
+          107,
+          94
+        ],
+        [
+          107,
+          93
+        ],
+        [
+          107,
+          92
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          108,
+          93
+        ],
+        "to": [
+          108,
+          94
+        ]
+      },
+      "screenshots": [
+        "mif54-30-norte.png",
+        "mif54-30-sul.png"
+      ]
+    },
+    {
+      "original": [
+        57,
+        31
+      ],
+      "map015": [
+        99,
+        96
+      ],
+      "eventId": 859,
+      "resource": "BAGAGE1.IMG",
+      "flat": 0,
+      "map1": "0x8000",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 850,
+          "note": "stonekeep.prop.barrel.mif56.30",
+          "position": [
+            102,
+            93
+          ]
+        }
+      ],
+      "nearbyDoors6": [],
+      "reuseDecision": "Reuse as documented low brown luggage grouping; canvas sacks/wood crates differ from original rounded/rolled bag shapes, not exact leather/trunk reproduction",
+      "physicalBase": "One solid MV tile, matching active Fang contract;64x96 cell/60x42 alpha extent overhangs6px sideways into free adjacent floor, not an extra blocking tile",
+      "state": "technically verified; visual approval deferred",
+      "ring": [
+        [
+          98,
+          95
+        ],
+        [
+          99,
+          95
+        ],
+        [
+          100,
+          95
+        ],
+        [
+          100,
+          96
+        ],
+        [
+          100,
+          97
+        ],
+        [
+          99,
+          97
+        ],
+        [
+          98,
+          97
+        ],
+        [
+          98,
+          96
+        ],
+        [
+          98,
+          95
+        ]
+      ],
+      "repair": {
+        "mapId": 15,
+        "from": [
+          99,
+          96
+        ],
+        "to": [
+          99,
+          97
+        ]
+      },
+      "screenshots": [
+        "mif57-31-norte.png",
+        "mif57-31-sul.png"
+      ]
+    }
+  ],
+  "combinedRoutes": [
+    {
+      "points": [
+        [
+          106,
+          92
+        ],
+        [
+          107,
+          92
+        ],
+        [
+          107,
+          93
+        ],
+        [
+          107,
+          94
+        ],
+        [
+          106,
+          94
+        ]
+      ],
+      "bothDirections": true,
+      "scope": "Native controlled local gaps between existing barrels/new baggage, plus approach to treasure838; no collection or quest effect"
+    },
+    {
+      "points": [
+        [
+          100,
+          94
+        ],
+        [
+          101,
+          94
+        ],
+        [
+          101,
+          95
+        ],
+        [
+          101,
+          96
+        ],
+        [
+          101,
+          97
+        ],
+        [
+          100,
+          97
+        ]
+      ],
+      "bothDirections": true,
+      "scope": "Native controlled local gaps between existing barrels/new baggage, plus approach to treasure838; no collection or quest effect"
+    },
+    {
+      "points": [
+        [
+          232,
+          17
+        ],
+        [
+          233,
+          17
+        ],
+        [
+          233,
+          18
+        ],
+        [
+          233,
+          19
+        ],
+        [
+          232,
+          19
+        ]
+      ],
+      "bothDirections": true,
+      "scope": "Native controlled local gaps between existing barrels/new baggage, plus approach to treasure838; no collection or quest effect"
+    }
+  ],
+  "approachChecks": [
+    {
+      "original": [
+        13,
+        5
+      ],
+      "goal": [
+        231,
+        17
+      ],
+      "steps": 350,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        54,
+        30
+      ],
+      "goal": [
+        108,
+        92
+      ],
+      "steps": 242,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    },
+    {
+      "original": [
+        57,
+        31
+      ],
+      "goal": [
+        99,
+        95
+      ],
+      "steps": 238,
+      "entryComponent": true,
+      "method": "Region graph, doors open, uncertain wet MAP1 excluded; not a new native full campaign route"
+    }
+  ],
+  "topology": {
+    "before": 32640,
+    "after": 32637,
+    "removedBases": 3,
+    "lostOtherCells": 0
+  },
+  "rebuilds": 2,
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "keySources": 1,
+    "staticTorches": 7,
+    "staticBarrels": 8,
+    "staticBaggage": 3,
+    "added": 3
+  },
+  "limits": "Controlled campaign fixtures, local native accelerated movement with patrols paused. Synthetic old event-array saves, not archived historical/personal saves. No full campaign, original physics/visual fidelity or owner manual approval.",
+  "visualInspection": {
+    "captures": 6,
+    "method": "All north/south screenshots inspected individually at native game scale; coherent local support/player overlap and separation from barrels/walls",
+    "limitation": "Technical acceptance of adapted canvas-sack/wood-crate group, not exact original silhouette/materials or owner visual approval"
+  },
+  "captureSha256": {
+    "mif13-5-norte.png": "a8a40cbbaa2a0abcf5df59e5ddbbdedbfd7beea45677b1a65d34b9406464a4b3",
+    "mif13-5-sul.png": "f9740d67d8c52d2a350c0d543acaffd5bb951a49de08859abe6c5c755bea3914",
+    "mif54-30-norte.png": "938981c01d7e4d9fffbcccbcc0bbe493365ef41d556fb9a1c2deba5225b4cd59",
+    "mif54-30-sul.png": "502c86a68e26a66dbd98c1e1e077b74513c5de3f8af92efca6e1457cfd70433a",
+    "mif57-31-norte.png": "a349604761cdcd6f7fbc0b2f6f07dbcea5b5b2ec6de16c99d0913b58f7f1fcc1",
+    "mif57-31-sul.png": "a144535b268fd22195f68cb8875b59150e8e26c25c8bbd9fb99fb2e35b55e10e"
+  },
+  "preservation": "Exact original events0..856 and six tile layers; all15 prior props and Fang runtime/contract unchanged; other tracked data/assets/runtime scripts untouched."
+}
