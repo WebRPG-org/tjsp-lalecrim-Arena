@@ -12,9 +12,9 @@
   ],
   "counts": {
     "inventoriedDecor": 194,
-    "representedDecor": 7,
-    "withoutSpecificRepresentation": 187,
-    "activeReuseCandidates": 11,
+    "representedDecor": 15,
+    "withoutSpecificRepresentation": 179,
+    "activeReuseCandidates": 3,
     "conditionalFountainReuse": 1,
     "assetOrUnconfirmedReuse": 175,
     "deliveredSources": 24,
@@ -74,9 +74,9 @@
     {
       "resource": "BARREL.IMG",
       "count": 8,
-      "category": "reuso_ativo",
+      "category": "entregue_adaptado",
       "activeAsset": "!$Arena_Fang_barrel_V02",
-      "dependency": "Recurso ativo correspondente em Fang. Falta cadastro/validação local; sem loot por parecer recipiente.",
+      "dependency": "Eight static solid bases implemented; no interaction/loot. Visual/manual evaluation deferred.",
       "positions": [
         {
           "original": [
@@ -88,8 +88,8 @@
             93
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 849,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -101,8 +101,8 @@
             93
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 850,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -114,8 +114,8 @@
             99
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 851,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -127,8 +127,8 @@
             102
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 852,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -140,8 +140,8 @@
             210
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 853,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -153,8 +153,8 @@
             210
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 854,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -166,8 +166,8 @@
             213
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 855,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         },
         {
           "original": [
@@ -179,8 +179,8 @@
             219
           ],
           "flat": 23,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 856,
+          "current": "Static active barrel sprite; one-tile solid base; no interaction or reward"
         }
       ]
     },
@@ -4007,8 +4007,9 @@
       ]
     ],
     "reason": "Largest uniform source-exact active reuse family confirmed here; static physical placement without a new service, translation, loot or image",
-    "scope": "Future single delivery: preflight8original positions individually, reserve IDs then, register only coherent static placements; no geometry or loot. Not implemented here.",
-    "artBrief": "Not prepared: next delivery has a compatible active asset; no image generation sequence"
+    "scope": "Eight source positions implemented with existing asset; see implementationDelta; no geometry/loot change",
+    "artBrief": "Not prepared: next delivery has a compatible active asset; no image generation sequence",
+    "status": "Implemented in this delivery; no next task started"
   },
   "limits": "No nominal binding found does not prove absence of all generic atmosphere. Generic furniture/pots/books/banners are reuse candidates, not confirmed bindings or automatic demand for new art. Visual proposal branches not counted as delivered. No old blocked investigation reopened.",
   "sourceHashesUtf8Lf": {
@@ -4329,5 +4330,36 @@
       "authorizedRefuge": true,
       "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
     }
-  ]
+  ],
+  "originalReviewCounts": {
+    "inventoriedDecor": 194,
+    "representedDecor": 7,
+    "withoutSpecificRepresentation": 187,
+    "activeReuseCandidates": 11,
+    "conditionalFountainReuse": 1,
+    "assetOrUnconfirmedReuse": 175,
+    "deliveredSources": 24,
+    "triggerReferences": 55,
+    "adaptedKeyTrigger": 1,
+    "otherTriggersWithoutNominalMapping": 54
+  },
+  "implementationDelta": {
+    "baseDevelop": "ea8641ce206f15c0a2c0835319cee1f87e30622c",
+    "branch": "feature/m02-stonekeep-barris",
+    "resource": "BARREL.IMG",
+    "added": 8,
+    "events": [
+      849,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856
+    ],
+    "evidence": "doc/evidencias/stonekeep-barris/resultado.json",
+    "originalHashes": "sourceHashesUtf8Lf records the original documentary review snapshot, not the updated implementation",
+    "manual": "Deferred; no presumed approval"
+  }
 }

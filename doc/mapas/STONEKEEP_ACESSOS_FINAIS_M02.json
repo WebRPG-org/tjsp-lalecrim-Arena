@@ -870,9 +870,9 @@
     "evidence": "doc/evidencias/stonekeep-revisao-residual/revisao.json",
     "counts": {
       "inventoriedDecor": 194,
-      "representedDecor": 7,
-      "withoutSpecificRepresentation": 187,
-      "activeReuseCandidates": 11,
+      "representedDecor": 15,
+      "withoutSpecificRepresentation": 179,
+      "activeReuseCandidates": 3,
       "conditionalFountainReuse": 1,
       "assetOrUnconfirmedReuse": 175,
       "deliveredSources": 24,
@@ -920,11 +920,47 @@
       ],
       "reason": "Largest uniform source-exact active reuse family confirmed here; static physical placement without a new service, translation, loot or image",
       "scope": "Future single delivery: preflight8original positions individually, reserve IDs then, register only coherent static placements; no geometry or loot. Not implemented here.",
-      "artBrief": "Not prepared: next delivery has a compatible active asset; no image generation sequence"
+      "artBrief": "Not prepared: next delivery has a compatible active asset; no image generation sequence",
+      "status": "Implemented by feature/m02-stonekeep-barris; historical recommendation"
     },
-    "runtimeChanged": false,
+    "runtimeChanged": true,
     "blockedCasesReopened": false,
     "manual": "Deferred; no presumed approval",
-    "closure": "Stonekeep/M02 remain open"
+    "closure": "Stonekeep/M02 remain open",
+    "implementationDelta": {
+      "baseDevelop": "ea8641c",
+      "addedBarrels": 8,
+      "events": [
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855,
+        856
+      ],
+      "representedDecorNow": 15,
+      "withoutSpecificRepresentationNow": 179,
+      "evidence": "doc/evidencias/stonekeep-barris/resultado.json",
+      "manual": "Deferred; not visually approved",
+      "activeFiles": [
+        "data/Map015.json",
+        "data/ArenaM02DungeonObjects.json"
+      ]
+    },
+    "originalReviewCounts": {
+      "inventoriedDecor": 194,
+      "representedDecor": 7,
+      "withoutSpecificRepresentation": 187,
+      "activeReuseCandidates": 11,
+      "conditionalFountainReuse": 1,
+      "assetOrUnconfirmedReuse": 175,
+      "deliveredSources": 24,
+      "triggerReferences": 55,
+      "adaptedKeyTrigger": 1,
+      "otherTriggersWithoutNominalMapping": 54
+    },
+    "originalReviewRuntimeChanged": false
   }
 }

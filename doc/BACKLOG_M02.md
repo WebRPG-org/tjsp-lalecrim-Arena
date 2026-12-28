@@ -1,10 +1,17 @@
 # M02 — revisão de fechamento (01/12/2026)
 
-## Stonekeep — revisão residual documental e próxima entrega
+## Stonekeep — oito BARREL.IMG colocados tecnicamente
+
+[Reuso e tabela por posição](STONEKEEP_OBJETOS_RESIDUAIS_M02.md#estado-após-colocação-dos-oito-barris), [fontes](evidencias/stonekeep-barris/fontes.json) e [verificação focal](evidencias/stonekeep-barris/resultado.json). Base develop `ea8641c`, feature `feature/m02-stonekeep-barris`. Oito eventos 849–856 nas posições originais, com `!$Arena_Fang_barrel_V02` e base sólida de um tile; sem interação, loot, dano ou animação. Sete tochas/eventos anteriores, materiais e geometria preservados. Barris de Fang Lair intactos.
+
+A recomendação da revisão residual foi atendida somente para esta família: agora 15/194 adereços representados e 179 sem representação específica. Demais famílias/dependências continuam na revisão; nenhuma próxima tarefa iniciada. Circulação individual/conjunta, portas próximas, hidratação/reentrada/reparo de fixture sintética e duas reconstruções são registrados no resultado; não equivalem a teste manual do responsável ou avaliação de balanceamento. Permanecem 180 encontros, 70 portas, 22 tesouros, seis refúgios e chave/cinco fechaduras/Forçar, sem mudança em MQ02, loot ou saves. Bloqueios anteriores não reabertos; Pages congelado, propostas separadas, Claude pausado e M02 aberto.
+
+
+## Stonekeep — revisão residual documental anterior aos barris
 
 [Revisão por recurso/quantidade/coordenadas](STONEKEEP_OBJETOS_RESIDUAIS_M02.md):7/194 adereços representados; 187 sem objeto específico. BARREL (8)/BAGAGE1(3) têm reuso ativo; NFOUNT1D(1) depende de montagem/base; 175 demais posições requerem arte específica ou comprovação de reuso. Não contar propostas pendentes como entrega nem fontes já adaptadas como ausentes: 22 tesouros + pergaminho + chave completos tecnicamente, com ressalvas visuais/originais preservadas. Textos/sons por TRIG estão indexados como port/vínculo a especificar, não novas fontes de loot.
 
-**Próxima entrega recomendada, não iniciada:** até 8 BARREL.IMG, usando o barril ativo de Fang Lair, com conferência por posição/cadastro oficial/saves, sem recompensa ou geometria nova. Não preparar geração agora: há correção executável com recursos existentes. Demais arte/reuso, bloqueios e avaliações ficam separados na revisão. Nenhuma auditoria geométrica, emulador, reconstrução ou teste de campanha repetido; nenhum arquivo funcional alterado. Claude pausado, propostas/mapa mundial separados, testes manuais/M02-BAL adiados; Pages congelado e marco aberto.
+**Recomendação histórica, atendida na entrega acima:** até 8 BARREL.IMG, usando o barril ativo de Fang Lair, com conferência por posição/cadastro oficial/saves, sem recompensa ou geometria nova. Não preparar geração agora: há correção executável com recursos existentes. Demais arte/reuso, bloqueios e avaliações ficam separados na revisão. Nenhuma auditoria geométrica, emulador, reconstrução ou teste de campanha repetido; nenhum arquivo funcional alterado. Claude pausado, propostas/mapa mundial separados, testes manuais/M02-BAL adiados; Pages congelado e marco aberto.
 
 ## Stonekeep — sete suportes TORCHPST.DFA integrados tecnicamente
 

@@ -1,33 +1,33 @@
 # Stonekeep — revisão residual de objetos e interações
 
-Base develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
+Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Na revisão original, cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
 
-## Conclusão e próxima entrega única
+## Estado após colocação dos oito barris
 
-São **194 posições decorativas: 7 tochas representadas e 187 sem representação específica**. Nas 187, os centros têm piso/região 4 e não têm evento ou overlay do objeto. Chão/carpetes genéricos não representam armário, ossos, coluna etc. Isso não certifica acesso/colisão de cada posição: a conferência local é requisito da futura colocação.
+A revisão original documentou 7 tochas e 187 posições sem representação específica. A entrega baseada em develop `ea8641c`, feature `feature/m02-stonekeep-barris`, acrescenta oito BARREL.IMG: **15/194 posições representadas; 179 sem representação específica**. Conferência original→Map015 e vizinhanças em [fontes dos barris](evidencias/stonekeep-barris/fontes.json); resultados focais e capturas em [verificação](evidencias/stonekeep-barris/resultado.json).
 
-**Item M02-04, cobertura de objetos:** critério a atender na próxima entrega é representar as ocorrências confirmadas sem prejudicar circulação, persistência ou recompensas. **Recomendar somente BARREL.IMG, oito posições**, com o ativo `!$Arena_Fang_barrel_V02`, usado para o mesmo recurso em Fang Lair. É o maior conjunto uniforme de reuso confirmado neste recorte, com base física e sem nova mecânica, tradução ou decisão de loot. Coordenadas:
+O conjunto reutiliza `!$Arena_Fang_barrel_V02`, já ativo para o mesmo recurso em Fang Lair. Barris estáticos, base sólida de um tile, sem interação, loot, recompensa, dano ou animação nova. As posições não foram movidas e os eventos anteriores 0–848 foram preservados; cadastro no contrato/gerador M02 existente. A base física de um tile é adaptação, não dedução da extensão inteira da imagem. Avaliação visual/manual do responsável continua adiada, sem aprovação presumida.
 
-| MIF | Map015 | Atual | Dependência da tarefa futura |
-| --- | --- | --- | --- |
-| (55, 30) | (105, 93) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (56, 30) | (102, 93) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (55, 32) | (105, 99) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (54, 33) | (108, 102) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (63, 69) | (81, 210) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (66, 69) | (72, 210) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (66, 70) | (72, 213) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
-| (64, 72) | (78, 219) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| MIF | Map015 | Evento | Conferência local | Capturas identificadas |
+| --- | --- | ---: | --- | --- |
+| (55,30) | (105,93) | 849 | Dois tiles livres entre as bases vizinhas; parede norte fora do anel | [Norte](evidencias/stonekeep-barris/mif55-30-norte.png) · [Sul](evidencias/stonekeep-barris/mif55-30-sul.png) |
+| (56,30) | (102,93) | 850 | Contorno preservado entre os barris e a face norte | [Norte](evidencias/stonekeep-barris/mif56-30-norte.png) · [Sul](evidencias/stonekeep-barris/mif56-30-sul.png) |
+| (55,32) | (105,99) | 851 | Piso aberto e aproximação à porta MIF(56,34) preservados | [Norte](evidencias/stonekeep-barris/mif55-32-norte.png) · [Sul](evidencias/stonekeep-barris/mif55-32-sul.png) |
+| (54,33) | (108,102) | 852 | Parede leste/sul fora do anel; sem deslocar a base | [Norte](evidencias/stonekeep-barris/mif54-33-norte.png) · [Sul](evidencias/stonekeep-barris/mif54-33-sul.png) |
+| (63,69) | (81,210) | 853 | Porta ao noroeste e tesouros 829/830 a leste sem sobreposição | [Norte](evidencias/stonekeep-barris/mif63-69-norte.png) · [Sul](evidencias/stonekeep-barris/mif63-69-sul.png) |
+| (66,69) | (72,210) | 854 | Parede oeste e porta MIF(65,68) preservadas | [Norte](evidencias/stonekeep-barris/mif66-69-norte.png) · [Sul](evidencias/stonekeep-barris/mif66-69-sul.png) |
+| (66,70) | (72,213) | 855 | Dois tiles livres até o barril 854; contorno oeste em piso | [Norte](evidencias/stonekeep-barris/mif66-70-norte.png) · [Sul](evidencias/stonekeep-barris/mif66-70-sul.png) |
+| (64,72) | (78,219) | 856 | Parede sul fora do anel; apoio e retorno em piso seco | [Norte](evidencias/stonekeep-barris/mif64-72-norte.png) · [Sul](evidencias/stonekeep-barris/mif64-72-sul.png) |
 
-A futura entrega deve reservar IDs após verificar a base então vigente, manter os eventos 0–848 atuais, usar o cadastro/gerador M02 e sua hidratação/reparo e deixar pendente qualquer posição que exija geometria ou asset diferente. Barril estático, sem interação, recompensa, dano ou luz. Não criar loot por parecer recipiente. Preservar sete tochas e todas as contagens da campanha. **Não implementado nesta revisão.**
+Verificação reproduzível: `node tools/test-stonekeep-barrels.cjs`, com Playwright/Chrome disponíveis no ambiente. O teste inicia servidor HTTP próprio em porta livre e perfil descartável. Reutiliza `tmp/stonekeep-review/39699021-layers.json` da consulta existente (ou `ARENA_CONSULTATION_ROOT` apontando à raiz que contém esse cache); hash em fontes.json. Não executa o original, não altera seus arquivos e não usa saves pessoais. As partidas são fixtures controladas, incluindo evento-alvo ausente e jogador sobre a nova base; não são saves históricos reais. As patrulhas ficam pausadas para o recorte local. A comparação de conectividade reutiliza as exclusões documentadas de água incerta e considera portas abertas; é suplemento estático, não nova observação das travessias originais.
 
-Não foi preparado briefing de geração: existe recorte executável com asset ativo. A direção de retomar arte permanece, mas não se encomenda imagem nem se inicia uma sequência agora.
+A recomendação anterior de BARREL foi atendida neste recorte, sem iniciar outra entrega ou produção artística. Não há ocorrência BARREL remanescente. As dependências de outras famílias e os bloqueios abaixo continuam separados; não são autorização de implementação ou geração.
 
 ## Lista curta por dependência
 
 | Classe | Recursos/quantidades | Dependência concreta |
 | --- | --- | --- |
-| Implementação possível com ativo | BARREL (8); BAGAGE1(3) | Assets consumidos em Fang para os mesmos recursos. Bagagem é interpretação documentada de sacos/caixas, não cópia literal de couro. Falta colocação/conferência local; recomendar só barris agora |
+| Implementação possível com ativo | BAGAGE1(3) | Bagagem ativa em Fang é interpretação documentada de sacos/caixas, não cópia literal de couro. Falta colocação/conferência local; não iniciada por associação |
 | Reuso condicional | NFOUNT1D(1) | Há imagem correspondente ativa em Rihad; escala/montagem/base de Stonekeep não validadas. Confirmação manual da fonte de Rihad segue pendente, sem reabertura |
 | Arte específica ou reuso ainda a validar | 175 ocorrências nas demais famílias abaixo | Não há vínculo específico de Stonekeep. Mesas, vasos, livros e bandeiras genéricos ativos são candidatos, não compatibilidade comprovada nem obrigação automática de gerar tudo de novo |
 | Textos/ambientação sem port nominal | TEXT0–7: 30 referências; sons 18/19: 24 | Falta vincular/traduzir/configurar por origem e verificar equivalente adaptado. Não são 54 novas fontes/recompensas. TEXT8 já está adaptado pela chave |
@@ -36,12 +36,12 @@ Não foi preparado briefing de geração: existe recorte executável com asset a
 
 ## Famílias: todas as coordenadas e dependências
 
-MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 175 imagens automaticamente necessárias.
+MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas e dos barris, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 175 imagens automaticamente necessárias.
 
 | Recurso original | Qtde | Coordenadas MIF→Map015 | Classe | Dependência |
 | --- | ---: | --- | --- | --- |
 | `BAGAGE1.IMG` | 3 | (13, 5)→(231, 18); (54, 30)→(108, 93); (57, 31)→(99, 96) | Reuso ativo | Adaptação ativa de sacos/caixas em Fang; não reprodução literal de couro. Falta colocação/validação. |
-| `BARREL.IMG` | 8 | (55, 30)→(105, 93); (56, 30)→(102, 93); (55, 32)→(105, 99); (54, 33)→(108, 102); (63, 69)→(81, 210); (66, 69)→(72, 210); (66, 70)→(72, 213); (64, 72)→(78, 219) | Reuso ativo | Recurso ativo correspondente em Fang. Falta cadastro/validação local; sem loot por parecer recipiente. |
+| `BARREL.IMG` | 8 | (55, 30)→(105, 93); (56, 30)→(102, 93); (55, 32)→(105, 99); (54, 33)→(108, 102); (63, 69)→(81, 210); (66, 69)→(72, 210); (66, 70)→(72, 213); (64, 72)→(78, 219) | Entregue/adaptado | Oito eventos 849–856, asset ativo de Fang, base sólida de um tile; sem interação/loot. Avaliação visual adiada. |
 | `BOOKS1.IMG` | 1 | (44, 56)→(138, 171) | Arte/reuso a validar | Livros/estantes ativos são candidatos, não vínculo demonstrado; não autoriza ensinar habilidade. |
 | `CHAIR3.IMG` | 1 | (39, 19)→(153, 60) | Arte/reuso a validar | Cadeira específica sem vínculo ativo; trono não equivale a cadeira comum. |
 | `CLOTHES.IMG` | 11 | (73, 49)→(51, 150); (33, 51)→(171, 156); (52, 51)→(114, 156); (50, 57)→(120, 174); (58, 57)→(96, 174); (45, 58)→(135, 177); (41, 63)→(147, 192); (75, 63)→(45, 192); (63, 65)→(81, 198); (71, 83)→(57, 252); (69, 86)→(63, 261) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
@@ -83,7 +83,7 @@ Colunas/estátuas/corpos decorativos não devem virar espécies vivas ou poses d
 
 **24/24 fontes do inventário estão vinculadas:** 22 tesouros + pergaminho + chave. O índice JSON informa recurso, coordenada original/adaptada e evento de cada fonte. As 22 fontes usam TREASRE3(6),CHESTC(5),EQUIPMEN(3),TREASRE2(3),DEADBODY(2),CHESTO(2),TREASRE1(1), com pilha/tabela/garantia/recibos atuais. Aparência genérica não é ausência da coleta e não autoriza duplicar fonte/recompensa. Não confundir 2 DEADBODY coletáveis com 19 SKEL01/SKEL03 decorativos.
 
-PARCHFLT em MIF(72,23)→(54,72), evento2: pergaminho/MQ02 existentes. KEY em MIF(40,30)→(150,93), evento841/item12: chave/cinco fechaduras/Forçar existentes, cor dourada provisória. E3A1/save-reset originais continuam limitações preservadas, não nova pesquisa. As 70 portas (inclusive 12 grades PORTCULS), seis refúgios autorizados, 7 tochas e aplicação de carpetes/painéis são adaptações já entregues; materiais não definitivos não significam ausência funcional. Cada referência está nos contratos vigentes; não contar tudo como peça nova.
+PARCHFLT em MIF(72,23)→(54,72), evento2: pergaminho/MQ02 existentes. KEY em MIF(40,30)→(150,93), evento841/item12: chave/cinco fechaduras/Forçar existentes, cor dourada provisória. E3A1/save-reset originais continuam limitações preservadas, não nova pesquisa. As 70 portas (inclusive 12 grades PORTCULS), seis refúgios autorizados, 7 tochas, 8 barris e aplicação de carpetes/painéis são adaptações já entregues; materiais não definitivos não significam ausência funcional. Cada referência está nos contratos vigentes; não contar tudo como peça nova.
 
 ## Textos e sons: inventário versus efeito ativo
 
@@ -106,6 +106,6 @@ Essas coordenadas são transcrição dos diagnósticos vigentes, não nova medi�
 
 ## Preservação e limites
 
-Somente documentação e índices: mapas, geradores, runtime, assets, saves e recompensas intactos. Verificação de contagens, coordenadas, consumidores, JSON/vínculos e diff contra a base; sem reconstrução ou campanha. Preservados 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar e correções de Rihad/inventário. Avaliações manuais/M02-BAL adiadas, sem aprovação presumida.
+A revisão original foi documental. Nesta atualização, somente contrato de objetos M02, Map015 gerado e sua configuração de objetos recebem os oito barris; scripts do runtime, assets e regras de saves/recompensas permanecem intactos. Verificação focal e reconstruções documentadas no resultado vinculado; sem repetir a campanha. Preservados 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar e correções de Rihad/inventário. Avaliações manuais/M02-BAL adiadas, sem aprovação presumida.
 
-Pages congelado em `mq02-test-42bd59e`, fonte `42bd59eeae94b13a634d9976557a75d0b357252f`; propostas visuais/seleção do mapa mundial separadas, Claude pausado. Sem geração de arte, implementação do próximo recorte, tag/release ou fechamento do marco.
+Pages congelado em `mq02-test-42bd59e`, fonte `42bd59eeae94b13a634d9976557a75d0b357252f`; propostas visuais/seleção do mapa mundial separadas, Claude pausado. Sem geração de arte, início de outro recorte, tag/release ou fechamento do marco.
