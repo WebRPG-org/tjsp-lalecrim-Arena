@@ -1,5 +1,13 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Revisão residual documental — próxima entrega delimitada
+
+[Lista rastreável por recurso, quantidade, coordenadas e dependência](STONEKEEP_OBJETOS_RESIDUAIS_M02.md) · [índice de evidências](evidencias/stonekeep-revisao-residual/revisao.json). Base develop `5c60516`, feature `feature/m02-stonekeep-revisao-residual`. Sem alterações funcionais, reconstrução, campanha ou reabertura dos bloqueios.
+
+Cruzamento do inventário existente: 194 adereços, 7 tochas representadas e 187 posições sem representação específica. Reuso confirmado disponível para BARREL (8) e BAGAGE1(3); fonte NFOUNT1D(1) tem imagem ativa mas montagem/colisão de Stonekeep não validadas; 175 outras posições exigem peça específica ou comparação de reuso antes de decidir produção. Isso não significa187novos assets ou novas recompensas. As24fontes de item já estão adaptadas (22tesouros,pergaminho,chave); a representação genérica de CHEST/EQUIPMEN/DEADBODY não é ausência funcional. TRIGs ambientais foram indexados sem declarar toda ambientação inexistente ou transformar texto em regra.
+
+**Recomendação única:** futura colocação individual de até 8 BARREL.IMG com `!$Arena_Fang_barrel_V02`, preservando coordenadas e validando apoio/circulação/saves; sem loot ou nova mecânica. Nada implementado agora. Não há briefing de geração porque a próxima entrega recomendada já tem asset ativo. As demais famílias não são iniciadas por associação. Testes manuais/M02-BAL e ressalvas visuais seguem pendentes; Pages congelado, Claude pausado, propostas separadas; Stonekeep/M02 não encerrados.
+
 ## Seis tochas restantes — colocação individual TORCHPST.DFA
 
 **Base develop `0953c291d33540a8046c50239f50ad78378c36b6`, feature `feature/m02-stonekeep-tochas-restantes`.** Recorte somente das seis ocorrências inventariadas restantes; a tocha842 foi preservada. Cada registro foi conferido no inventário, MAP1=0x8013/flat19, associação STKEEP1.INF→TORCHPST.DFA, FLOR e projeção `MV=(3+3*(89−X),3+3Y)`. Hash original/camadas/INF e levantamento local em [fontes](evidencias/stonekeep-tochas-restantes/fontes.json). Nenhum original ou save pessoal alterado, nenhum asset gerado.

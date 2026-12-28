@@ -1,5 +1,11 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## Stonekeep — revisão residual documental e próxima entrega
+
+[Revisão por recurso/quantidade/coordenadas](STONEKEEP_OBJETOS_RESIDUAIS_M02.md):7/194 adereços representados; 187 sem objeto específico. BARREL (8)/BAGAGE1(3) têm reuso ativo; NFOUNT1D(1) depende de montagem/base; 175 demais posições requerem arte específica ou comprovação de reuso. Não contar propostas pendentes como entrega nem fontes já adaptadas como ausentes: 22 tesouros + pergaminho + chave completos tecnicamente, com ressalvas visuais/originais preservadas. Textos/sons por TRIG estão indexados como port/vínculo a especificar, não novas fontes de loot.
+
+**Próxima entrega recomendada, não iniciada:** até 8 BARREL.IMG, usando o barril ativo de Fang Lair, com conferência por posição/cadastro oficial/saves, sem recompensa ou geometria nova. Não preparar geração agora: há correção executável com recursos existentes. Demais arte/reuso, bloqueios e avaliações ficam separados na revisão. Nenhuma auditoria geométrica, emulador, reconstrução ou teste de campanha repetido; nenhum arquivo funcional alterado. Claude pausado, propostas/mapa mundial separados, testes manuais/M02-BAL adiados; Pages congelado e marco aberto.
+
 ## Stonekeep — sete suportes TORCHPST.DFA integrados tecnicamente
 
 [Seis novas posições, tabela e12capturas](STONEKEEP_M02_04.md#seis-tochas-restantes--colocação-individual-torchpstdfa). Eventos843–848 anexados em suas coordenadas originais, com reuso do asset ativo e base sólida de um tile, sem nova interação, concessão, dano, animação ou iluminação. Evento842 intacto. **+6 objetos estáticos; família7/7 colocada**, nenhuma ocorrência dessa família deixada pendente.
