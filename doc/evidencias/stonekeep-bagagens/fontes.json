@@ -1,0 +1,225 @@
+{
+  "base": "12ac188ccf272ff918099ad3abab9f6731705098",
+  "original": {
+    "mif": "39699021.MIF",
+    "mifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "resource": "BAGAGE1.IMG",
+    "resourceSha256": "b98045643229bc59b12db93f99c72c89343a92f3bd0cd55fcdae0ba7452ed8ba",
+    "referencePng": "tmp/fang-final-props/BAGAGE1.IMG.png",
+    "referencePngSha256": "689127001eaaccef9ba2bc83931f7b37fb7ebd1eb9e09134e91360ff36570609",
+    "provenance": "Existing Fang read-only extraction and Stonekeep inventory/MAP1-FLOR cache; no new extraction or original writes; original pixels stay ignored"
+  },
+  "layersSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "asset": "img/characters/!$Arena_Fang_baggage_V02.png",
+  "assetSha256": "3ae9412df4da149b96e03029c9287531de08c39e2dac189dc9e8db0be6a4ff51",
+  "assetCell": [
+    64,
+    96
+  ],
+  "alphaBox": [
+    2,
+    52,
+    62,
+    94
+  ],
+  "projection": "Map015=(3+3*(89-X),3+3Y); not historic cropped/local inventory coordinates",
+  "records": [
+    {
+      "original": [
+        13,
+        5
+      ],
+      "map015": [
+        231,
+        18
+      ],
+      "eventId": 857,
+      "resource": "BAGAGE1.IMG",
+      "flat": 0,
+      "map1": "0x8000",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 838,
+          "note": "MQ02.stonekeep.treasure.12.5",
+          "position": [
+            234,
+            18
+          ]
+        }
+      ],
+      "nearbyDoors6": [],
+      "reuseDecision": "Reuse as documented low brown luggage grouping; canvas sacks/wood crates differ from original rounded/rolled bag shapes, not exact leather/trunk reproduction",
+      "physicalBase": "One solid MV tile, matching active Fang contract;64x96 cell/60x42 alpha extent overhangs6px sideways into free adjacent floor, not an extra blocking tile"
+    },
+    {
+      "original": [
+        54,
+        30
+      ],
+      "map015": [
+        108,
+        93
+      ],
+      "eventId": 858,
+      "resource": "BAGAGE1.IMG",
+      "flat": 0,
+      "map1": "0x8000",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 849,
+          "note": "stonekeep.prop.barrel.mif55.30",
+          "position": [
+            105,
+            93
+          ]
+        }
+      ],
+      "nearbyDoors6": [],
+      "reuseDecision": "Reuse as documented low brown luggage grouping; canvas sacks/wood crates differ from original rounded/rolled bag shapes, not exact leather/trunk reproduction",
+      "physicalBase": "One solid MV tile, matching active Fang contract;64x96 cell/60x42 alpha extent overhangs6px sideways into free adjacent floor, not an extra blocking tile"
+    },
+    {
+      "original": [
+        57,
+        31
+      ],
+      "map015": [
+        99,
+        96
+      ],
+      "eventId": 859,
+      "resource": "BAGAGE1.IMG",
+      "flat": 0,
+      "map1": "0x8000",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 850,
+          "note": "stonekeep.prop.barrel.mif56.30",
+          "position": [
+            102,
+            93
+          ]
+        }
+      ],
+      "nearbyDoors6": [],
+      "reuseDecision": "Reuse as documented low brown luggage grouping; canvas sacks/wood crates differ from original rounded/rolled bag shapes, not exact leather/trunk reproduction",
+      "physicalBase": "One solid MV tile, matching active Fang contract;64x96 cell/60x42 alpha extent overhangs6px sideways into free adjacent floor, not an extra blocking tile"
+    }
+  ],
+  "decision": "All3 individually eligible for technical placement; original brown low grouping retained abstractly. Material/shape interpretation and visual/manual assessment remain explicit limitations; no exact original-material claim.",
+  "materialLimit": "Rounded/rolled forms are a static image interpretation; exact original material is not established. Canvas/wood describes the existing project asset, not a source-material identification."
+}

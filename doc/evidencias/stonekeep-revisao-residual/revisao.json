@@ -12,9 +12,9 @@
   ],
   "counts": {
     "inventoriedDecor": 194,
-    "representedDecor": 15,
-    "withoutSpecificRepresentation": 179,
-    "activeReuseCandidates": 3,
+    "representedDecor": 18,
+    "withoutSpecificRepresentation": 176,
+    "activeReuseCandidates": 0,
     "conditionalFountainReuse": 1,
     "assetOrUnconfirmedReuse": 175,
     "deliveredSources": 24,
@@ -26,9 +26,9 @@
     {
       "resource": "BAGAGE1.IMG",
       "count": 3,
-      "category": "reuso_ativo",
+      "category": "entregue_adaptado",
       "activeAsset": "!$Arena_Fang_baggage_V02",
-      "dependency": "Adaptação ativa de sacos/caixas em Fang; não reprodução literal de couro. Falta colocação/validação.",
+      "dependency": "Static events857–859; adapted luggage grouping, not literal original materials; no interaction/loot; visual/manual deferred",
       "positions": [
         {
           "original": [
@@ -40,8 +40,8 @@
             18
           ],
           "flat": 0,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 857,
+          "current": "Active adapted sacks/crates baggage sprite; one-tile solid base, no interaction/reward"
         },
         {
           "original": [
@@ -53,8 +53,8 @@
             93
           ],
           "flat": 0,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 858,
+          "current": "Active adapted sacks/crates baggage sprite; one-tile solid base, no interaction/reward"
         },
         {
           "original": [
@@ -66,8 +66,8 @@
             96
           ],
           "flat": 0,
-          "eventId": null,
-          "current": "Piso/material genérico; sem evento ou overlay específico"
+          "eventId": 859,
+          "current": "Active adapted sacks/crates baggage sprite; one-tile solid base, no interaction/reward"
         }
       ]
     },
@@ -4360,6 +4360,20 @@
     ],
     "evidence": "doc/evidencias/stonekeep-barris/resultado.json",
     "originalHashes": "sourceHashesUtf8Lf records the original documentary review snapshot, not the updated implementation",
+    "manual": "Deferred; no presumed approval"
+  },
+  "baggageDelta": {
+    "baseDevelop": "12ac188ccf272ff918099ad3abab9f6731705098",
+    "branch": "feature/m02-stonekeep-bagagens",
+    "resource": "BAGAGE1.IMG",
+    "added": 3,
+    "events": [
+      857,
+      858,
+      859
+    ],
+    "evidence": "doc/evidencias/stonekeep-bagagens/resultado.json",
+    "reuse": "Documented adaptation of low brown luggage grouping using canvas sacks/wood crates; not exact original materials, containers or silhouette",
     "manual": "Deferred; no presumed approval"
   }
 }

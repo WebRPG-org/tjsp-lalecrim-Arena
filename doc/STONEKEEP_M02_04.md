@@ -1,5 +1,12 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Stonekeep — três BAGAGE1.IMG integradas tecnicamente
+
+[Decisão de reuso, posições e capturas](STONEKEEP_OBJETOS_RESIDUAIS_M02.md#estado-vigente--três-bagage1img-acrescentadas) · [verificação](evidencias/stonekeep-bagagens/resultado.json). Base develop `12ac188`, feature `feature/m02-stonekeep-bagagens`. Três eventos 857–859 nas posições originais, com sacos/caixas ativos de Fang e base sólida de um tile. O original possui outras formas/materiais: reuso como adaptação do agrupamento baixo de bagagens, não reprodução literal. Sem interação, recompensa, dano, nova animação, imagem ou alteração em Fang Lair.
+
+Estado residual vigente: **18/194 adereços representados; 176 sem representação específica**. Sete tochas, oito barris, 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar,pergaminho/MQ02 e dados de persistência preservados. Verificações focais e duas reconstruções documentadas no resultado; fixtures controladas, sem saves pessoais ou aprovação manual inferida. Propostas separadas, Claude pausado, Pages congelado; bloqueios anteriores não reabertos. Stonekeep/M02 abertos e nenhuma próxima tarefa iniciada.
+
+
 ## Stonekeep — oito BARREL.IMG colocados tecnicamente
 
 [Reuso e tabela por posição](STONEKEEP_OBJETOS_RESIDUAIS_M02.md#estado-após-colocação-dos-oito-barris), [fontes](evidencias/stonekeep-barris/fontes.json) e [verificação focal](evidencias/stonekeep-barris/resultado.json). Base develop `ea8641c`, feature `feature/m02-stonekeep-barris`. Oito eventos 849–856 nas posições originais, com `!$Arena_Fang_barrel_V02` e base sólida de um tile; sem interação, loot, dano ou animação. Sete tochas/eventos anteriores, materiais e geometria preservados. Barris de Fang Lair intactos.
