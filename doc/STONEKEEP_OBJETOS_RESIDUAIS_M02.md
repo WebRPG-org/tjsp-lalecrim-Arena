@@ -1,0 +1,111 @@
+# Stonekeep — revisão residual de objetos e interações
+
+Base develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
+
+## Conclusão e próxima entrega única
+
+São **194 posições decorativas: 7 tochas representadas e 187 sem representação específica**. Nas 187, os centros têm piso/região 4 e não têm evento ou overlay do objeto. Chão/carpetes genéricos não representam armário, ossos, coluna etc. Isso não certifica acesso/colisão de cada posição: a conferência local é requisito da futura colocação.
+
+**Item M02-04, cobertura de objetos:** critério a atender na próxima entrega é representar as ocorrências confirmadas sem prejudicar circulação, persistência ou recompensas. **Recomendar somente BARREL.IMG, oito posições**, com o ativo `!$Arena_Fang_barrel_V02`, usado para o mesmo recurso em Fang Lair. É o maior conjunto uniforme de reuso confirmado neste recorte, com base física e sem nova mecânica, tradução ou decisão de loot. Coordenadas:
+
+| MIF | Map015 | Atual | Dependência da tarefa futura |
+| --- | --- | --- | --- |
+| (55, 30) | (105, 93) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (56, 30) | (102, 93) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (55, 32) | (105, 99) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (54, 33) | (108, 102) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (63, 69) | (81, 210) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (66, 69) | (72, 210) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (66, 70) | (72, 213) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+| (64, 72) | (78, 219) | Piso seco, sem objeto/evento | Conferir individualmente apoio, circulação/retorno, portas e saves antes do cadastro |
+
+A futura entrega deve reservar IDs após verificar a base então vigente, manter os eventos 0–848 atuais, usar o cadastro/gerador M02 e sua hidratação/reparo e deixar pendente qualquer posição que exija geometria ou asset diferente. Barril estático, sem interação, recompensa, dano ou luz. Não criar loot por parecer recipiente. Preservar sete tochas e todas as contagens da campanha. **Não implementado nesta revisão.**
+
+Não foi preparado briefing de geração: existe recorte executável com asset ativo. A direção de retomar arte permanece, mas não se encomenda imagem nem se inicia uma sequência agora.
+
+## Lista curta por dependência
+
+| Classe | Recursos/quantidades | Dependência concreta |
+| --- | --- | --- |
+| Implementação possível com ativo | BARREL (8); BAGAGE1(3) | Assets consumidos em Fang para os mesmos recursos. Bagagem é interpretação documentada de sacos/caixas, não cópia literal de couro. Falta colocação/conferência local; recomendar só barris agora |
+| Reuso condicional | NFOUNT1D(1) | Há imagem correspondente ativa em Rihad; escala/montagem/base de Stonekeep não validadas. Confirmação manual da fonte de Rihad segue pendente, sem reabertura |
+| Arte específica ou reuso ainda a validar | 175 ocorrências nas demais famílias abaixo | Não há vínculo específico de Stonekeep. Mesas, vasos, livros e bandeiras genéricos ativos são candidatos, não compatibilidade comprovada nem obrigação automática de gerar tudo de novo |
+| Textos/ambientação sem port nominal | TEXT0–7: 30 referências; sons 18/19: 24 | Falta vincular/traduzir/configurar por origem e verificar equivalente adaptado. Não são 54 novas fontes/recompensas. TEXT8 já está adaptado pela chave |
+| Evidência de função/acesso bloqueada | A1,15,79,67,26,refúgio50,60 e porta sem localização | Manter os diagnósticos existentes; nenhum reaberto. Altares, livros, fontes, caixões e roupas não autorizam efeitos pelo nome |
+| Avaliação adiada | Campanha integrada, artes/representações provisórias, M02-BAL | Não inferir aprovação manual/visual a partir da automação. Stonekeep/M02 permanecem abertos |
+
+## Famílias: todas as coordenadas e dependências
+
+MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 175 imagens automaticamente necessárias.
+
+| Recurso original | Qtde | Coordenadas MIF→Map015 | Classe | Dependência |
+| --- | ---: | --- | --- | --- |
+| `BAGAGE1.IMG` | 3 | (13, 5)→(231, 18); (54, 30)→(108, 93); (57, 31)→(99, 96) | Reuso ativo | Adaptação ativa de sacos/caixas em Fang; não reprodução literal de couro. Falta colocação/validação. |
+| `BARREL.IMG` | 8 | (55, 30)→(105, 93); (56, 30)→(102, 93); (55, 32)→(105, 99); (54, 33)→(108, 102); (63, 69)→(81, 210); (66, 69)→(72, 210); (66, 70)→(72, 213); (64, 72)→(78, 219) | Reuso ativo | Recurso ativo correspondente em Fang. Falta cadastro/validação local; sem loot por parecer recipiente. |
+| `BOOKS1.IMG` | 1 | (44, 56)→(138, 171) | Arte/reuso a validar | Livros/estantes ativos são candidatos, não vínculo demonstrado; não autoriza ensinar habilidade. |
+| `CHAIR3.IMG` | 1 | (39, 19)→(153, 60) | Arte/reuso a validar | Cadeira específica sem vínculo ativo; trono não equivale a cadeira comum. |
+| `CLOTHES.IMG` | 11 | (73, 49)→(51, 150); (33, 51)→(171, 156); (52, 51)→(114, 156); (50, 57)→(120, 174); (58, 57)→(96, 174); (45, 58)→(135, 177); (41, 63)→(147, 192); (75, 63)→(45, 192); (63, 65)→(81, 198); (71, 83)→(57, 252); (69, 86)→(63, 261) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `COFFIN1.IMG` | 2 | (57, 4)→(99, 15); (70, 20)→(60, 63) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `COFFIN2.IMG` | 4 | (87, 2)→(9, 9); (74, 16)→(48, 51); (71, 19)→(57, 60); (76, 21)→(42, 66) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `CRYSTAFF.DFA` | 2 | (38, 18)→(156, 57); (40, 18)→(150, 57) | Arte/reuso a validar | Decoração específica, não fragmento do Cajado do Caos; não inferir coleta. |
+| `DALTAR1.DFA` | 1 | (44, 81)→(138, 246) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `FIREPIT1.DFA` | 1 | (59, 39)→(93, 120) | Arte/reuso a validar | Fogueira distinta de TORCHPST/BRAZIER; validar aparência/base antes de reuso ou arte. |
+| `FLAG.IMG` | 2 | (37, 4)→(159, 15); (41, 4)→(147, 15) | Arte/reuso a validar | Bandeiras/tapeçarias ativas não comprovam desenho/cor/orientação da FLAG original. |
+| `HOOKAH.IMG` | 4 | (23, 34)→(201, 105); (43, 50)→(141, 153); (29, 58)→(183, 177); (41, 67)→(147, 204) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `IMAIDEN.IMG` | 2 | (11, 32)→(237, 99); (20, 45)→(210, 138) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NALTAR1.IMG` | 1 | (44, 74)→(138, 225) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NBARREL.IMG` | 2 | (74, 24)→(48, 75); (72, 26)→(54, 81) | Arte/reuso a validar | Variante distinta de BARREL; reutilização do barril ativo não demonstrada. |
+| `NBONES1.IMG` | 16 | (55, 4)→(105, 15); (13, 8)→(231, 27); (11, 14)→(237, 45); (4, 17)→(258, 54); (12, 20)→(234, 63); (60, 20)→(90, 63); (11, 29)→(237, 90); (13, 33)→(231, 102); (20, 38)→(210, 117); (23, 41)→(201, 126); (12, 44)→(234, 135); (8, 45)→(246, 138); (3, 55)→(261, 168); (8, 59)→(246, 180); (4, 60)→(258, 183); (18, 61)→(216, 186) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NCOLUMN1.IMG` | 8 | (37, 8)→(159, 27); (41, 8)→(147, 27); (32, 15)→(174, 48); (46, 15)→(132, 48); (36, 16)→(162, 51); (42, 16)→(144, 51); (32, 19)→(174, 60); (46, 19)→(132, 60) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NCOLUMN5.IMG` | 4 | (24, 39)→(198, 120); (26, 39)→(192, 120); (24, 45)→(198, 138); (26, 45)→(192, 138) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NCOLUMN6.IMG` | 2 | (37, 59)→(159, 180); (41, 59)→(147, 180) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NFOUNT1D.DFA` | 1 | (39, 30)→(153, 93) | Reuso condicional | Imagem ativa correspondente em Rihad; montagem/base/escala de Stonekeep não validadas. Confirmação manual da fonte em Rihad permanece pendente. |
+| `NFOUNT1M.DFA` | 1 | (39, 21)→(153, 66) | Arte/reuso a validar | Variante M não demonstrada pelo reuso D de Rihad. |
+| `NFOUNT1T.DFA` | 2 | (27, 30)→(189, 93); (51, 30)→(117, 93) | Arte/reuso a validar | Variante T não demonstrada pelo reuso D de Rihad. |
+| `NSTATUE3.IMG` | 6 | (28, 29)→(186, 90); (50, 29)→(120, 90); (28, 31)→(186, 96); (50, 31)→(120, 96); (36, 61)→(162, 186); (42, 61)→(144, 186) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `PILOBONS.IMG` | 6 | (74, 18)→(48, 57); (8, 35)→(246, 108); (12, 36)→(234, 111); (12, 40)→(234, 123); (33, 56)→(171, 171); (70, 82)→(60, 249) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `RUBBLE.IMG` | 15 | (60, 2)→(90, 9); (18, 29)→(216, 90); (60, 30)→(90, 93); (8, 32)→(246, 99); (17, 34)→(219, 105); (82, 35)→(24, 108); (15, 36)→(225, 111); (17, 41)→(219, 126); (82, 47)→(24, 144); (86, 50)→(12, 153); (85, 54)→(15, 165); (40, 67)→(150, 204); (63, 71)→(81, 216); (58, 72)→(96, 219); (42, 78)→(144, 237) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `SKEL01.IMG` | 10 | (12, 6)→(234, 21); (39, 18)→(153, 57); (6, 22)→(252, 69); (21, 30)→(207, 93); (20, 33)→(210, 102); (26, 43)→(192, 132); (15, 49)→(225, 150); (21, 51)→(207, 156); (70, 85)→(60, 258); (68, 87)→(66, 264) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `SKEL03.IMG` | 9 | (38, 10)→(156, 33); (34, 12)→(168, 39); (35, 18)→(165, 57); (12, 28)→(234, 87); (17, 43)→(219, 132); (40, 54)→(150, 165); (25, 57)→(195, 174); (69, 79)→(63, 240); (71, 87)→(57, 264) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `TABLE1.IMG` | 32 | (43, 10)→(141, 33); (32, 13)→(174, 42); (26, 34)→(192, 105); (58, 35)→(96, 108); (48, 38)→(126, 117); (49, 38)→(123, 117); (50, 38)→(120, 117); (52, 38)→(114, 117); (38, 39)→(156, 120); (41, 40)→(147, 123); (39, 41)→(153, 126); (40, 41)→(150, 126); (50, 41)→(120, 126); (52, 41)→(114, 126); (36, 42)→(162, 129); (42, 42)→(144, 129); (51, 50)→(117, 153); (58, 50)→(96, 153); (29, 51)→(183, 156); (63, 52)→(81, 159); (45, 53)→(135, 162); (67, 53)→(69, 162); (43, 55)→(141, 168); (75, 55)→(45, 168); (34, 57)→(168, 174); (52, 58)→(114, 177); (54, 59)→(108, 180); (62, 59)→(84, 180); (67, 62)→(69, 189); (53, 64)→(111, 195); (58, 66)→(96, 201); (65, 72)→(75, 219) | Arte/reuso a validar | Há mesas modulares ativas na pousada/Guilda; forma e orientações TABLE1 precisam comparação antes de reuso ou peça própria. |
+| `TABLE3.IMG` | 5 | (46, 13)→(132, 42); (72, 21)→(54, 66); (23, 37)→(201, 114); (32, 50)→(174, 153); (43, 65)→(141, 198) | Arte/reuso a validar | Variante3 não equivale automaticamente a TABLE1; comparar com mesas ativas e original. |
+| `TORCHPST.DFA` | 7 | (76, 16)→(42, 51); (72, 24)→(54, 75); (36, 38)→(162, 117); (42, 38)→(144, 117); (25, 58)→(195, 177); (38, 60)→(156, 183); (40, 60)→(150, 183) | Entregue/adaptado | 7/7 técnicos; visual/manual adiados. |
+| `VASE.IMG` | 2 | (37, 47)→(159, 144); (41, 47)→(147, 144) | Arte/reuso a validar | Vasos/jarros ativos são candidatos; correspondência com VASE original não demonstrada. |
+| `WARDROBE.IMG` | 14 | (26, 11)→(192, 36); (29, 11)→(183, 36); (49, 11)→(123, 36); (51, 11)→(117, 36); (55, 11)→(105, 36); (22, 16)→(204, 51); (58, 16)→(96, 51); (27, 23)→(189, 72); (29, 23)→(183, 72); (48, 23)→(126, 72); (52, 23)→(114, 72); (55, 23)→(105, 72); (43, 61)→(141, 186); (35, 67)→(165, 204) | Arte/reuso a validar | Armário específico sem vínculo ativo; uma estante genérica não comprova compatibilidade. |
+| `WCOLUMN1.DFA` | 4 | (63, 4)→(81, 15); (87, 10)→(9, 33); (38, 31)→(156, 96); (40, 31)→(150, 96) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `WCOLUMN2.DFA` | 1 | (9, 5)→(243, 18) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `WSTATUE1.DFA` | 3 | (38, 29)→(156, 90); (40, 29)→(150, 90); (69, 38)→(63, 117) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `WSTATUE2.DFA` | 1 | (79, 13)→(33, 42) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+
+Colunas/estátuas/corpos decorativos não devem virar espécies vivas ou poses de derrota. A coluna do piloto opcional e propostas visuais não aprovadas não contam como conteúdo entregue. BARREL/NBARREL, fontes T/M/D, mesas1/3 e caixões1/2 não são equivalentes por nome.
+
+## Já representado por adaptação, não ausente
+
+**24/24 fontes do inventário estão vinculadas:** 22 tesouros + pergaminho + chave. O índice JSON informa recurso, coordenada original/adaptada e evento de cada fonte. As 22 fontes usam TREASRE3(6),CHESTC(5),EQUIPMEN(3),TREASRE2(3),DEADBODY(2),CHESTO(2),TREASRE1(1), com pilha/tabela/garantia/recibos atuais. Aparência genérica não é ausência da coleta e não autoriza duplicar fonte/recompensa. Não confundir 2 DEADBODY coletáveis com 19 SKEL01/SKEL03 decorativos.
+
+PARCHFLT em MIF(72,23)→(54,72), evento2: pergaminho/MQ02 existentes. KEY em MIF(40,30)→(150,93), evento841/item12: chave/cinco fechaduras/Forçar existentes, cor dourada provisória. E3A1/save-reset originais continuam limitações preservadas, não nova pesquisa. As 70 portas (inclusive 12 grades PORTCULS), seis refúgios autorizados, 7 tochas e aplicação de carpetes/painéis são adaptações já entregues; materiais não definitivos não significam ausência funcional. Cada referência está nos contratos vigentes; não contar tudo como peça nova.
+
+## Textos e sons: inventário versus efeito ativo
+
+O índice lista as 55 referências TRIG existentes, todas as coordenadas e eventual fonte atual coincidente. T0:prisão(1),T1:umidade(1),T2:estado de baú(4),T3:escritórios(6),T4:sobreviventes rumo sul(9),T5:rumo norte(7),T6:boas-vindas(1),T7:aposento real(1); T8(1) é a chave adaptada. Sons18/19:12referências cada. Resumos identificam os textos da consulta existente STKEEP1.INF, sem produzir tradução final ou novo diálogo.
+
+Não foi encontrado vínculo nominal TRIG→bloco/áudio nos contratos ativos para os 54 casos restantes. Isso é pendência de port/identificação, **não prova de ausência de toda ambientação genérica**, nem demanda automática de novos sons. Quando coincide com tesouro, a coleta já funciona e falta no máximo identificar/portar a frase específica. Mensagem genérica de quest/BGM global não prova tradução fiel de cada origem. Ativação, frequência e repetição requerem escopo em tarefa própria; não converter texto de boas-vindas em retirar armas ou legenda de prisão em abrir portas. Nenhum novo serviço/quest é inferido.
+
+## Bloqueios e avaliações herdados, sem nova investigação
+
+| Referência | Quantidade / coordenadas | Representação/pendência já registrada |
+| --- | --- | --- |
+| Quatro volumes A1 | MIF(83,8),(84,8),(85,8),(86,8) → Map015(21,27),(18,27),(15,27),(12,27) | Sólidos conservadores; travessia original não observada, diagnóstico existente preservado |
+| Volume seco | MIF(15,79) → (225,240) | Base sólida preservada; acesso ao topo/retorno indeterminados |
+| Volume aquático | MIF(67,26) → (69,81) | Projeção aquática herdada, travessia original indeterminada; alternativa aberta tem evidência própria |
+| Refúgio candidato | MIF(50,60) → (120,183) | Superfície candidata existente, nenhum sétimo ponto autorizado; acesso não comprovado |
+| Porta relatada | Uma referência sem coordenada/recurso identificável | Não é uma 71ª porta confirmada nem prova de ausência entre as 70; falta localização do relato |
+| Avaliações | Map015/fluxo MQ02; artes e adaptações documentadas | Percurso integrado/manual e M02-BAL adiados; aprovações já registradas em outras entregas não são apagadas |
+
+Essas coordenadas são transcrição dos diagnósticos vigentes, não nova medição, busca de caminho ou tentativa de emulador. Os limites originais da chave, a fidelidade de representações provisórias e as ilustrações narrativas continuam conforme registros existentes; ilustração depende da orientação do responsável por bloco, não deste levantamento.
+
+## Preservação e limites
+
+Somente documentação e índices: mapas, geradores, runtime, assets, saves e recompensas intactos. Verificação de contagens, coordenadas, consumidores, JSON/vínculos e diff contra a base; sem reconstrução ou campanha. Preservados 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar e correções de Rihad/inventário. Avaliações manuais/M02-BAL adiadas, sem aprovação presumida.
+
+Pages congelado em `mq02-test-42bd59e`, fonte `42bd59eeae94b13a634d9976557a75d0b357252f`; propostas visuais/seleção do mapa mundial separadas, Claude pausado. Sem geração de arte, implementação do próximo recorte, tag/release ou fechamento do marco.
