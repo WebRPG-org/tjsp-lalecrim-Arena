@@ -485,6 +485,1286 @@
           "kind": "baggage",
           "collision": "solid",
           "function": "Static low baggage grouping adapted with existing canvas sacks/wood crates; one solid tile, no interaction/loot/reward/damage/animation; not exact original material"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif43.10",
+          "eventId": 860,
+          "baseEventIds": [
+            860,
+            861
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            43,
+            10
+          ],
+          "origin": [
+            141,
+            33
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif32.13",
+          "eventId": 862,
+          "baseEventIds": [
+            862,
+            863
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            32,
+            13
+          ],
+          "origin": [
+            174,
+            42
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif26.34",
+          "eventId": 864,
+          "baseEventIds": [
+            864,
+            865
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            26,
+            34
+          ],
+          "origin": [
+            192,
+            105
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif58.35",
+          "eventId": 866,
+          "baseEventIds": [
+            866,
+            867
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            58,
+            35
+          ],
+          "origin": [
+            96,
+            108
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif48.38",
+          "eventId": 868,
+          "baseEventIds": [
+            868,
+            869
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            48,
+            38
+          ],
+          "origin": [
+            126,
+            117
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif49.38",
+          "eventId": 870,
+          "baseEventIds": [
+            870,
+            871
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            49,
+            38
+          ],
+          "origin": [
+            123,
+            117
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif50.38",
+          "eventId": 872,
+          "baseEventIds": [
+            872,
+            873
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            50,
+            38
+          ],
+          "origin": [
+            120,
+            117
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif52.38",
+          "eventId": 874,
+          "baseEventIds": [
+            874,
+            875
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            52,
+            38
+          ],
+          "origin": [
+            114,
+            117
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif38.39",
+          "eventId": 876,
+          "baseEventIds": [
+            876,
+            877
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            38,
+            39
+          ],
+          "origin": [
+            156,
+            120
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif41.40",
+          "eventId": 878,
+          "baseEventIds": [
+            878,
+            879
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            41,
+            40
+          ],
+          "origin": [
+            147,
+            123
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif39.41",
+          "eventId": 880,
+          "baseEventIds": [
+            880,
+            881
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            39,
+            41
+          ],
+          "origin": [
+            153,
+            126
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif40.41",
+          "eventId": 882,
+          "baseEventIds": [
+            882,
+            883
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            40,
+            41
+          ],
+          "origin": [
+            150,
+            126
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif50.41",
+          "eventId": 884,
+          "baseEventIds": [
+            884,
+            885
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            50,
+            41
+          ],
+          "origin": [
+            120,
+            126
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif52.41",
+          "eventId": 886,
+          "baseEventIds": [
+            886,
+            887
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            52,
+            41
+          ],
+          "origin": [
+            114,
+            126
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif36.42",
+          "eventId": 888,
+          "baseEventIds": [
+            888,
+            889
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            36,
+            42
+          ],
+          "origin": [
+            162,
+            129
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif42.42",
+          "eventId": 890,
+          "baseEventIds": [
+            890,
+            891
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            42,
+            42
+          ],
+          "origin": [
+            144,
+            129
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif51.50",
+          "eventId": 892,
+          "baseEventIds": [
+            892,
+            893
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            51,
+            50
+          ],
+          "origin": [
+            117,
+            153
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif58.50",
+          "eventId": 894,
+          "baseEventIds": [
+            894,
+            895
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            58,
+            50
+          ],
+          "origin": [
+            96,
+            153
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif29.51",
+          "eventId": 896,
+          "baseEventIds": [
+            896,
+            897
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            29,
+            51
+          ],
+          "origin": [
+            183,
+            156
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif63.52",
+          "eventId": 898,
+          "baseEventIds": [
+            898,
+            899
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            63,
+            52
+          ],
+          "origin": [
+            81,
+            159
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif45.53",
+          "eventId": 900,
+          "baseEventIds": [
+            900,
+            901
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            45,
+            53
+          ],
+          "origin": [
+            135,
+            162
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif67.53",
+          "eventId": 902,
+          "baseEventIds": [
+            902,
+            903
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            67,
+            53
+          ],
+          "origin": [
+            69,
+            162
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif43.55",
+          "eventId": 904,
+          "baseEventIds": [
+            904,
+            905
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            43,
+            55
+          ],
+          "origin": [
+            141,
+            168
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif75.55",
+          "eventId": 906,
+          "baseEventIds": [
+            906,
+            907
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            75,
+            55
+          ],
+          "origin": [
+            45,
+            168
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif34.57",
+          "eventId": 908,
+          "baseEventIds": [
+            908,
+            909
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            34,
+            57
+          ],
+          "origin": [
+            168,
+            174
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif52.58",
+          "eventId": 910,
+          "baseEventIds": [
+            910,
+            911
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            52,
+            58
+          ],
+          "origin": [
+            114,
+            177
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif54.59",
+          "eventId": 912,
+          "baseEventIds": [
+            912,
+            913
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            54,
+            59
+          ],
+          "origin": [
+            108,
+            180
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif62.59",
+          "eventId": 914,
+          "baseEventIds": [
+            914,
+            915
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            62,
+            59
+          ],
+          "origin": [
+            84,
+            180
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif67.62",
+          "eventId": 916,
+          "baseEventIds": [
+            916,
+            917
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            67,
+            62
+          ],
+          "origin": [
+            69,
+            189
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif53.64",
+          "eventId": 918,
+          "baseEventIds": [
+            918,
+            919
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            53,
+            64
+          ],
+          "origin": [
+            111,
+            195
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif58.66",
+          "eventId": 920,
+          "baseEventIds": [
+            920,
+            921
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            58,
+            66
+          ],
+          "origin": [
+            96,
+            201
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "stonekeep.prop.table1.mif65.72",
+          "eventId": 922,
+          "baseEventIds": [
+            922,
+            923
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "original": [
+            65,
+            72
+          ],
+          "origin": [
+            75,
+            219
+          ],
+          "file": "!Arena_Stonekeep_Table1_V01",
+          "singleFrame": [
+            96,
+            96
+          ],
+          "renderOffset": [
+            24,
+            0
+          ],
+          "direction": 2,
+          "source": "TABLE1.IMG / STKEEP1 flat46 / inventory decor",
+          "kind": "table1",
+          "collision": "solid",
+          "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
         }
       ]
     },
