@@ -287,6 +287,150 @@
         "kind": "torch",
         "collision": "solid",
         "function": "Static existing torch prop; one-tile physical base adapted, no interaction/light/reward"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif55.30",
+        "eventId": 849,
+        "original": [
+          55,
+          30
+        ],
+        "origin": [
+          105,
+          93
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif56.30",
+        "eventId": 850,
+        "original": [
+          56,
+          30
+        ],
+        "origin": [
+          102,
+          93
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif55.32",
+        "eventId": 851,
+        "original": [
+          55,
+          32
+        ],
+        "origin": [
+          105,
+          99
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif54.33",
+        "eventId": 852,
+        "original": [
+          54,
+          33
+        ],
+        "origin": [
+          108,
+          102
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif63.69",
+        "eventId": 853,
+        "original": [
+          63,
+          69
+        ],
+        "origin": [
+          81,
+          210
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif66.69",
+        "eventId": 854,
+        "original": [
+          66,
+          69
+        ],
+        "origin": [
+          72,
+          210
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif66.70",
+        "eventId": 855,
+        "original": [
+          66,
+          70
+        ],
+        "origin": [
+          72,
+          213
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
+      },
+      {
+        "id": "stonekeep.prop.barrel.mif64.72",
+        "eventId": 856,
+        "original": [
+          64,
+          72
+        ],
+        "origin": [
+          78,
+          219
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / STKEEP1 flat23 / inventory decor",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static existing barrel prop; one-tile physical base adapted, no interaction/loot/reward/damage/animation"
       }
     ]
   },

@@ -1,0 +1,600 @@
+{
+  "base": "ea8641ce206f15c0a2c0835319cee1f87e30622c",
+  "sources": [
+    "doc/evidencias/m02-stonekeep-cobertura/inventario.json",
+    "tmp/stonekeep-review/39699021-layers.json"
+  ],
+  "projection": "Map015=(3+3*(89-X),3+3Y); not the inventory historic crop/local proposal",
+  "asset": "img/characters/!$Arena_Fang_barrel_V02.png",
+  "assetSha256": "f7470b55e7fc4bb27f5d7f571056b3915857e0a8bb0eb48c069973daea17a866",
+  "records": [
+    {
+      "original": [
+        55,
+        30
+      ],
+      "map015": [
+        105,
+        93
+      ],
+      "eventId": 849,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": []
+    },
+    {
+      "original": [
+        56,
+        30
+      ],
+      "map015": [
+        102,
+        93
+      ],
+      "eventId": 850,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": []
+    },
+    {
+      "original": [
+        55,
+        32
+      ],
+      "map015": [
+        105,
+        99
+      ],
+      "eventId": 851,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.a2b2.door.mif56.34",
+          "center": [
+            102,
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        54,
+        33
+      ],
+      "map015": [
+        108,
+        102
+      ],
+      "eventId": 852,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x600",
+      "regions5x5": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.a2b2.door.mif56.34",
+          "center": [
+            102,
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        63,
+        69
+      ],
+      "map015": [
+        81,
+        210
+      ],
+      "eventId": 853,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x200",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 829,
+          "note": "MQ02.stonekeep.treasure.62.69",
+          "position": [
+            84,
+            210
+          ]
+        },
+        {
+          "id": 830,
+          "note": "MQ02.stonekeep.treasure.62.70",
+          "position": [
+            84,
+            213
+          ]
+        }
+      ],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.c1n.door.mif65.68",
+          "center": [
+            75,
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        66,
+        69
+      ],
+      "map015": [
+        72,
+        210
+      ],
+      "eventId": 854,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x300",
+      "regions5x5": [
+        [
+          1,
+          1,
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [
+        {
+          "id": 440,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            74,
+            206
+          ]
+        },
+        {
+          "id": 441,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            75,
+            206
+          ]
+        },
+        {
+          "id": 442,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            76,
+            206
+          ]
+        },
+        {
+          "id": 443,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            74,
+            207
+          ]
+        },
+        {
+          "id": 444,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            75,
+            207
+          ]
+        },
+        {
+          "id": 445,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            76,
+            207
+          ]
+        },
+        {
+          "id": 446,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            74,
+            208
+          ]
+        },
+        {
+          "id": 447,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            75,
+            208
+          ]
+        },
+        {
+          "id": 448,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            76,
+            208
+          ]
+        }
+      ],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.c1n.door.mif65.68",
+          "center": [
+            75,
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        66,
+        70
+      ],
+      "map015": [
+        72,
+        213
+      ],
+      "eventId": 855,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x200",
+      "regions5x5": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": [
+        {
+          "id": "stonekeep.c1n.door.mif65.68",
+          "center": [
+            75,
+            207
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        64,
+        72
+      ],
+      "map015": [
+        78,
+        219
+      ],
+      "eventId": 856,
+      "resource": "BARREL.IMG",
+      "flat": 23,
+      "map1": "0x8017",
+      "flor": "0x200",
+      "regions5x5": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents4": [],
+      "nearbyDoors6": []
+    }
+  ],
+  "scope": "Static one-tile bases, no interaction, loot or geometry changes. Individual local movement and visual inspection required before acceptance.",
+  "sourceOriginal": {
+    "file": "39699021.MIF",
+    "sha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "INF": "STKEEP1.INF flat23 -> BARREL.IMG",
+    "provenance": "Existing versioned inventory and cached MAP1/FLOR; no new extraction, emulator or original-write operation"
+  },
+  "cachedLayersSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "assetContract": {
+    "sheet": [
+      192,
+      384
+    ],
+    "cell": [
+      64,
+      96
+    ],
+    "frame0AlphaBBox": [
+      14,
+      52,
+      49,
+      94
+    ],
+    "physicalBase": "1 tile, solid; same event priority/anchor as active Fang asset",
+    "artChanged": false
+  }
+}
