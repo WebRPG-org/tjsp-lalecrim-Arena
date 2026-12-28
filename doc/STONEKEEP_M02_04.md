@@ -1,6 +1,33 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
+## Seis tochas restantes — colocação individual TORCHPST.DFA
+
+**Base develop `0953c291d33540a8046c50239f50ad78378c36b6`, feature `feature/m02-stonekeep-tochas-restantes`.** Recorte somente das seis ocorrências inventariadas restantes; a tocha842 foi preservada. Cada registro foi conferido no inventário, MAP1=0x8013/flat19, associação STKEEP1.INF→TORCHPST.DFA, FLOR e projeção `MV=(3+3*(89−X),3+3Y)`. Hash original/camadas/INF e levantamento local em [fontes](evidencias/stonekeep-tochas-restantes/fontes.json). Nenhum original ou save pessoal alterado, nenhum asset gerado.
+
+Todas as seis bases estão em piso seco/região4, sem evento prévio no centro; os oito tiles do anel imediato continuam secos e livres para circulação. A vizinhança de5×5 registra paredes/água, e eventos/portas até quatro tiles estão identificados no manifesto. As duas tochas de MIF(38,60)/(40,60) ficam fora da folha e da aproximação da porta MIF(39,61), centro(153,186). A tocha de MIF(72,24) fica perto do pergaminho: o contorno preserva a aproximação ao evento2, sem nova coleta/condição; o suplemento de flags/piso é estático, não execução da quest.
+
+| MIF original | Map015 | Evento | Verificação local | Estado | Capturas identificadas |
+| --- | --- | --- | --- | --- | --- |
+| (72,24) | (54,75) | 843 | Quatro lados; anel ida/volta; save/load e reparo | Integrada tecnicamente; visual adiado | [Norte](evidencias/stonekeep-tochas-restantes/mif72-24-norte.png) · [Sul](evidencias/stonekeep-tochas-restantes/mif72-24-sul.png) |
+| (36,38) | (162,117) | 844 | Quatro lados; anel ida/volta; save/load e reparo | Integrada tecnicamente; visual adiado | [Norte](evidencias/stonekeep-tochas-restantes/mif36-38-norte.png) · [Sul](evidencias/stonekeep-tochas-restantes/mif36-38-sul.png) |
+| (42,38) | (144,117) | 845 | Quatro lados; anel ida/volta; save/load e reparo | Integrada tecnicamente; visual adiado | [Norte](evidencias/stonekeep-tochas-restantes/mif42-38-norte.png) · [Sul](evidencias/stonekeep-tochas-restantes/mif42-38-sul.png) |
+| (25,58) | (195,177) | 846 | Quatro lados; anel ida/volta; save/load e reparo | Integrada tecnicamente; visual adiado | [Norte](evidencias/stonekeep-tochas-restantes/mif25-58-norte.png) · [Sul](evidencias/stonekeep-tochas-restantes/mif25-58-sul.png) |
+| (38,60) | (156,183) | 847 | Quatro lados; anel ida/volta; save/load e reparo | Integrada tecnicamente; visual adiado | [Norte](evidencias/stonekeep-tochas-restantes/mif38-60-norte.png) · [Sul](evidencias/stonekeep-tochas-restantes/mif38-60-sul.png) |
+| (40,60) | (150,183) | 848 | Quatro lados; anel ida/volta; save/load e reparo | Integrada tecnicamente; visual adiado | [Norte](evidencias/stonekeep-tochas-restantes/mif40-60-norte.png) · [Sul](evidencias/stonekeep-tochas-restantes/mif40-60-sul.png) |
+
+**Contrato e representação:** `M02_OBJETOS_DUNGEONS.json`, compilado pelo gerador oficial já usado na primeira ocorrência. Reuso de `!$Arena_Fang_torch_V02`, direção2/quadro estático, base física de um tile; imagem não define toda a colisão. Nenhuma deslocada arbitrariamente. Sem fala, interação funcional, concessão, dano, iluminação dinâmica ou animação nova. Diferença em relação ao DFA animado original já registrada como adaptação. Avaliação visual/manual não presumida.
+
+**Escopo preservado:** evento842, chave841/item12/cinco fechaduras e Forçar; MQ02/pergaminho, inventário, persistência/recompensas,180 encontros,70 portas,22 tesouros e seis refúgios. Acréscimo explícito de **seis objetos estáticos**, totalizando sete tochas; não entram nos totais de tesouros/refúgios/encontros. Map015.data e todos os eventos0–842 ficam idênticos; registros de Fang Lair no cadastro/runtime compartilhado também ficam idênticos. Não se alteram diagnósticos bloqueados, Rihad ou inventário.
+
+**Teste focal:** `node tools/test-stonekeep-torches.cjs`, servidor próprio e perfil descartável. Por posição: colisão nos quatro lados, anel percorrido nos dois sentidos com movimento nativo acelerado, ação Enter sem efeito/concessão; save/load nativo, fixture sintética com evento-alvo ausente e personagem sobre a nova base, hidratação/reparo seguro e reentrada sem duplicação. Os demais eventos da fixture permanecem; não é save histórico arquivado nem partida pessoal. Capturas ao norte/sul permitem inspecionar apoio/sobreposição, sem constituir aprovação do responsável. Ensaio inicial interrompido para evitar cold boot completo a cada caso; execução final usa o carregamento nativo pelo DataManager/onAfterLoad/Scene_Map, preservando a serialização real. Patrulhas pausadas somente no teste; não se repete campanha ou M02-BAL. Resultado final em [resultado](evidencias/stonekeep-tochas-restantes/resultado.json). A consulta de alcance usa os caches existentes em `ARENA_CONSULTATION_ROOT` (ou o checkout Arena), com portas consideradas abertas pelas regras existentes e água MAP1 não vazia excluída, salvo as rotas inferiores explícitas. Não é novo percurso nativo de campanha. Uma tentativa foi interrompida para conferir a ligação norte do nicho25,58, confirmada sem alterar geometria. O primeiro ensaio da porta falhou por ausência de refresh das páginas após avanço acelerado da animação; corrigido apenas no teste com o refresh nativo. A porta próxima identificada não é tratada como solução para o relato antigo de porta sem localização.
+
+**Resultado final:** seis ocorrências aprovadas nas verificações técnicas focais, nenhuma pendente de colocação. Chrome159.0.8154.113, sem erros JavaScript/recursos ausentes. A porta MIF(39,61) foi forçada pela API existente, atravessada nos dois sentidos, fechada/reaberta; novos suportes fora do envelope. Duas reconstruções determinísticas; o único delta de dados é seis eventos finais em Map015 e seis registros no runtime de objetos. Capturas ao norte/sul inspecionadas na escala real: base apoiada, personagem legível, profundidade de sobreposição coerente e sem corte do vão. Isso não representa aprovação visual do responsável ou avaliação de M02-BAL.
+
+Pages permanece `mq02-test-42bd59e`, fonte `42bd59eeae94b13a634d9976557a75d0b357252f`; propostas visuais/seleção do mapa mundial separadas, Claude pausado, testes manuais adiados. Sem tag/release, fechamento de Stonekeep/M02 ou outra tarefa iniciada.
+
 ## Objeto residual selecionado — suporte de tocha MIF(76,16)
+
+**Histórico da primeira ocorrência:** o plano/resultado abaixo preservam a entrega inicial; o estado vigente das seis restantes está na seção anterior.
 
 **Recorte registrado antes do código:** feature `feature/m02-stonekeep-residuais`, base develop `de3795afad511bdaf9096880beacd8d8ce63b415`. O inventário existente `evidencias/m02-stonekeep-cobertura/inventario.json`, seção decor, identifica TORCHPST.DFA em MIF(76,16), flat do poste de tocha. O contrato projeta Map015(42,51), piso seco, sem evento nessa posição. Há sete ocorrências inventariadas; **somente esta será integrada**. As outras seis não são incluídas por associação.
 
@@ -13,7 +40,7 @@ Reutilizar `!$Arena_Fang_torch_V02`, já aplicado ao mesmo recurso original em F
 | Estado residual | Alcance atual |
 | --- | --- |
 | Implementado | 180 encontros,70 portas,22 tesouros,seis refúgios, pergaminho/MQ02 e chave opcional/cinco fechaduras/Forçar; agora uma tocha estática confirmada |
-| Outros objetos executáveis em potencial | Seis TORCHPST.DFA inventariados restantes, com asset compatível disponível; exigem recortes próprios e conferência local de colisão/circulação antes de distribuir, não integrados nesta entrega |
+| Outros objetos executáveis em potencial | Na entrega inicial restavam seis TORCHPST.DFA; agora integrados individualmente conforme seção anterior (7/7). Não se estende a conclusão a outras famílias |
 | Evidência original insuficiente | A1, volumes seco/aquático, refúgio candidato e porta sem localização mantêm seus diagnósticos; nenhum foi reaberto |
 | Dependência visual/asset | Chave de ferro ainda usa chave dourada genérica; demais famílias de adereços do inventário não ganham compatibilidade ou função automaticamente pela aparência. Não foi produzido asset |
 | Avaliação adiada | Visual da tocha e demais conjuntos, percurso integrado e M02-BAL continuam sem aprovação presumida |

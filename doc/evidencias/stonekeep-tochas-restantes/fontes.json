@@ -1,0 +1,428 @@
+{
+  "base": "0953c291d33540a8046c50239f50ad78378c36b6",
+  "sourceSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "records": [
+    {
+      "original": [
+        72,
+        24
+      ],
+      "map015": [
+        54,
+        75
+      ],
+      "eventId": 843,
+      "resource": "TORCHPST.DFA",
+      "flat": 19,
+      "map1": "0x8013",
+      "flor": "0x600",
+      "support": "All9 local cells region4; no event at base",
+      "nearbyDoors": [],
+      "physicalBase": "one solid tile; other8 remain circulation",
+      "state": "technically verified; owner visual/manual approval deferred",
+      "nearbyRegionCounts5x5": {
+        "4": 16,
+        "1": 9
+      },
+      "nearbyEvents2Tiles": [],
+      "nearbyEvents4Tiles": [
+        {
+          "eventId": 2,
+          "name": "Pergaminho / stonekeep.parchment",
+          "position": [
+            54,
+            72
+          ]
+        },
+        {
+          "eventId": 825,
+          "name": "Tesouro de Stonekeep",
+          "position": [
+            51,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        36,
+        38
+      ],
+      "map015": [
+        162,
+        117
+      ],
+      "eventId": 844,
+      "resource": "TORCHPST.DFA",
+      "flat": 19,
+      "map1": "0x8013",
+      "flor": "0x300",
+      "support": "All9 local cells region4; no event at base",
+      "nearbyDoors": [],
+      "physicalBase": "one solid tile; other8 remain circulation",
+      "state": "technically verified; owner visual/manual approval deferred",
+      "nearbyRegionCounts5x5": {
+        "4": 17,
+        "1": 8
+      },
+      "nearbyEvents2Tiles": [],
+      "nearbyEvents4Tiles": []
+    },
+    {
+      "original": [
+        42,
+        38
+      ],
+      "map015": [
+        144,
+        117
+      ],
+      "eventId": 845,
+      "resource": "TORCHPST.DFA",
+      "flat": 19,
+      "map1": "0x8013",
+      "flor": "0x300",
+      "support": "All9 local cells region4; no event at base",
+      "nearbyDoors": [],
+      "physicalBase": "one solid tile; other8 remain circulation",
+      "state": "technically verified; owner visual/manual approval deferred",
+      "nearbyRegionCounts5x5": {
+        "1": 8,
+        "4": 17
+      },
+      "nearbyEvents2Tiles": [],
+      "nearbyEvents4Tiles": [
+        {
+          "eventId": 244,
+          "name": "goblin / stonekeep.b2.enemy.mif41.39",
+          "position": [
+            147,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        25,
+        58
+      ],
+      "map015": [
+        195,
+        177
+      ],
+      "eventId": 846,
+      "resource": "TORCHPST.DFA",
+      "flat": 19,
+      "map1": "0x8013",
+      "flor": "0x200",
+      "support": "All9 local cells region4; no event at base",
+      "nearbyDoors": [],
+      "physicalBase": "one solid tile; other8 remain circulation",
+      "state": "technically verified; owner visual/manual approval deferred",
+      "nearbyRegionCounts5x5": {
+        "1": 13,
+        "4": 12
+      },
+      "nearbyEvents2Tiles": [],
+      "nearbyEvents4Tiles": []
+    },
+    {
+      "original": [
+        38,
+        60
+      ],
+      "map015": [
+        156,
+        183
+      ],
+      "eventId": 847,
+      "resource": "TORCHPST.DFA",
+      "flat": 19,
+      "map1": "0x8013",
+      "flor": "0x200",
+      "support": "All9 local cells region4; no event at base",
+      "nearbyDoors": [
+        {
+          "id": "stonekeep.c2n.door.mif39.61",
+          "center": [
+            153,
+            186
+          ]
+        }
+      ],
+      "physicalBase": "one solid tile; other8 remain circulation",
+      "state": "technically verified; owner visual/manual approval deferred",
+      "nearbyRegionCounts5x5": {
+        "4": 17,
+        "1": 7,
+        "6": 1
+      },
+      "nearbyEvents2Tiles": [
+        {
+          "eventId": 479,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,0",
+          "position": [
+            154,
+            185
+          ]
+        }
+      ],
+      "nearbyEvents4Tiles": [
+        {
+          "eventId": 477,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,0",
+          "position": [
+            152,
+            185
+          ]
+        },
+        {
+          "eventId": 478,
+          "name": "stonekeep.c2n.door.mif39.61 / 1,0",
+          "position": [
+            153,
+            185
+          ]
+        },
+        {
+          "eventId": 479,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,0",
+          "position": [
+            154,
+            185
+          ]
+        },
+        {
+          "eventId": 480,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,1",
+          "position": [
+            152,
+            186
+          ]
+        },
+        {
+          "eventId": 481,
+          "name": "stonekeep.c2n.door.mif39.61 / 1,1",
+          "position": [
+            153,
+            186
+          ]
+        },
+        {
+          "eventId": 482,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,1",
+          "position": [
+            154,
+            186
+          ]
+        },
+        {
+          "eventId": 483,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,2",
+          "position": [
+            152,
+            187
+          ]
+        },
+        {
+          "eventId": 484,
+          "name": "stonekeep.c2n.door.mif39.61 / 1,2",
+          "position": [
+            153,
+            187
+          ]
+        },
+        {
+          "eventId": 485,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,2",
+          "position": [
+            154,
+            187
+          ]
+        }
+      ]
+    },
+    {
+      "original": [
+        40,
+        60
+      ],
+      "map015": [
+        150,
+        183
+      ],
+      "eventId": 848,
+      "resource": "TORCHPST.DFA",
+      "flat": 19,
+      "map1": "0x8013",
+      "flor": "0x200",
+      "support": "All9 local cells region4; no event at base",
+      "nearbyDoors": [
+        {
+          "id": "stonekeep.c2n.door.mif39.61",
+          "center": [
+            153,
+            186
+          ]
+        }
+      ],
+      "physicalBase": "one solid tile; other8 remain circulation",
+      "state": "technically verified; owner visual/manual approval deferred",
+      "nearbyRegionCounts5x5": {
+        "4": 17,
+        "1": 7,
+        "6": 1
+      },
+      "nearbyEvents2Tiles": [
+        {
+          "eventId": 477,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,0",
+          "position": [
+            152,
+            185
+          ]
+        }
+      ],
+      "nearbyEvents4Tiles": [
+        {
+          "eventId": 477,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,0",
+          "position": [
+            152,
+            185
+          ]
+        },
+        {
+          "eventId": 478,
+          "name": "stonekeep.c2n.door.mif39.61 / 1,0",
+          "position": [
+            153,
+            185
+          ]
+        },
+        {
+          "eventId": 479,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,0",
+          "position": [
+            154,
+            185
+          ]
+        },
+        {
+          "eventId": 480,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,1",
+          "position": [
+            152,
+            186
+          ]
+        },
+        {
+          "eventId": 481,
+          "name": "stonekeep.c2n.door.mif39.61 / 1,1",
+          "position": [
+            153,
+            186
+          ]
+        },
+        {
+          "eventId": 482,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,1",
+          "position": [
+            154,
+            186
+          ]
+        },
+        {
+          "eventId": 483,
+          "name": "stonekeep.c2n.door.mif39.61 / 0,2",
+          "position": [
+            152,
+            187
+          ]
+        },
+        {
+          "eventId": 484,
+          "name": "stonekeep.c2n.door.mif39.61 / 1,2",
+          "position": [
+            153,
+            187
+          ]
+        },
+        {
+          "eventId": 485,
+          "name": "stonekeep.c2n.door.mif39.61 / 2,2",
+          "position": [
+            154,
+            187
+          ]
+        }
+      ]
+    }
+  ],
+  "preservedFirstEvent": 842,
+  "asset": "!$Arena_Fang_torch_V02",
+  "original": "Existing verified inventory/layer consultation; original MIF read-only hash check, no fresh extraction or DOS observation",
+  "interpretation": "Same source resource; static art/one-tile solid base adapted from already active first torch. No new function/animation/light/reward.",
+  "infSha256": "1b8842b438e37d14bc9f9abeea7ff28e629d5b279dca313daa3eee0d58bebd5c",
+  "cachedLayersVerified": {
+    "MAP1": {
+      "decodedBytes": 16200,
+      "sha256": "7df7374862e107933652ed9e94069e66df252b9601d46d5347fb4e3bc5e804da"
+    },
+    "FLOR": {
+      "decodedBytes": 16200,
+      "sha256": "b05da0a6335a5166332b4decf83ee2d624a1b683577603ceecbd51be1694f449"
+    }
+  },
+  "flat19Association": "TORCHPST.DFA",
+  "parchmentApproachSupplement": {
+    "path": [
+      [
+        54,
+        76
+      ],
+      [
+        53,
+        76
+      ],
+      [
+        53,
+        75
+      ],
+      [
+        53,
+        74
+      ],
+      [
+        54,
+        74
+      ],
+      [
+        54,
+        73
+      ]
+    ],
+    "goal": "One tile from source at54,72; original source/event/interaction unchanged",
+    "verification": "Static dry-floor/flags and event-base check, not a new native walk or parchment collection; complements runtime ring traversal",
+    "avoidsNewBase": [
+      54,
+      75
+    ]
+  },
+  "captureSha256": {
+    "mif25-58-norte.png": "70303ea3ec2cb5e812180489fc8f270f983e4ac8a9eeafab9471f343623f490c",
+    "mif25-58-sul.png": "03f6dc7e3d6bd744c64cb47fa126bc2a312a87bc845d13ed3b76d70406e05d1a",
+    "mif36-38-norte.png": "98c2018f3a54bff6a3a9a5d1cda620ae23b1753b423566b79aab8a302ade3ec7",
+    "mif36-38-sul.png": "d81855f9e0ea359c1ee19cf41e10e3bdfd630aabeecb7f94c6a9e240212468bc",
+    "mif38-60-norte.png": "4f77031a2582267d14a2c40a4d594ade1035b60e5c4714902809ca89c4f67d33",
+    "mif38-60-sul.png": "3e21e8a07d77d6ac93cf0f555e5a0376b58f488ddb3a5155661c478322c1a5ab",
+    "mif40-60-norte.png": "9c6072a02b95cdfb69b01365a8343d35b3fbe8ff0dbb7d15d26fe651ece26aea",
+    "mif40-60-sul.png": "edca7c2417f04c4a2013afb36f4f15ef80d6071b833bc3196dfb4b14e4477b86",
+    "mif42-38-norte.png": "608b63868226cc2b16050e5b937ccb57676ac5ca855f3e9e774eadd457d08d69",
+    "mif42-38-sul.png": "c480708027286e5cf384e09f42496fc700e73a8821b00a04cf042d2d2b60b9d2",
+    "mif72-24-norte.png": "8a128b2632d6bfe136c483bb8fd7e659316662c57c938ff72b591dc0513fe338",
+    "mif72-24-sul.png": "a7c1a00cf8ca2498845e7a54c3f29f67eba0dd47fb3257c8b7d5a66c5e254644"
+  }
+}
