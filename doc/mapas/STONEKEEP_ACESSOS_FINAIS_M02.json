@@ -863,5 +863,68 @@
     "blockedCandidates": "Unchanged; not reinvestigated",
     "previousEvidence": "doc/evidencias/stonekeep-tocha-7616/resultado.json",
     "validation": "Per-position four approaches/ring/round trip/save/hydration/repair/reentry; nearby door; two rebuilds. Synthetic isolated fixtures, not archived personal saves"
+  },
+  "residualCoverageReview": {
+    "baseDevelop": "5c6051656b08127bd0176eed94a5035f0eb981d6",
+    "report": "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+    "evidence": "doc/evidencias/stonekeep-revisao-residual/revisao.json",
+    "counts": {
+      "inventoriedDecor": 194,
+      "representedDecor": 7,
+      "withoutSpecificRepresentation": 187,
+      "activeReuseCandidates": 11,
+      "conditionalFountainReuse": 1,
+      "assetOrUnconfirmedReuse": 175,
+      "deliveredSources": 24,
+      "triggerReferences": 55,
+      "adaptedKeyTrigger": 1,
+      "otherTriggersWithoutNominalMapping": 54
+    },
+    "nextSingleRecommendation": {
+      "resource": "BARREL.IMG",
+      "count": 8,
+      "asset": "!$Arena_Fang_barrel_V02",
+      "coordinates": [
+        [
+          55,
+          30
+        ],
+        [
+          56,
+          30
+        ],
+        [
+          55,
+          32
+        ],
+        [
+          54,
+          33
+        ],
+        [
+          63,
+          69
+        ],
+        [
+          66,
+          69
+        ],
+        [
+          66,
+          70
+        ],
+        [
+          64,
+          72
+        ]
+      ],
+      "reason": "Largest uniform source-exact active reuse family confirmed here; static physical placement without a new service, translation, loot or image",
+      "scope": "Future single delivery: preflight8original positions individually, reserve IDs then, register only coherent static placements; no geometry or loot. Not implemented here.",
+      "artBrief": "Not prepared: next delivery has a compatible active asset; no image generation sequence"
+    },
+    "runtimeChanged": false,
+    "blockedCasesReopened": false,
+    "manual": "Deferred; no presumed approval",
+    "closure": "Stonekeep/M02 remain open"
   }
 }

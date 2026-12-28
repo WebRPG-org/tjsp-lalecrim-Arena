@@ -1,0 +1,4333 @@
+{
+  "baseDevelop": "5c6051656b08127bd0176eed94a5035f0eb981d6",
+  "scope": "Documentary comparison of existing inventory with active consumers; no geometry review, original execution, reconstruction or campaign test",
+  "sources": [
+    "doc/evidencias/m02-stonekeep-cobertura/inventario.json",
+    "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+    "data/ArenaM02DungeonObjects.json",
+    "data/ArenaStonekeepWhole.json",
+    "data/Map015.json",
+    "doc/mapas/M02_CENARIO_CONFIRMADO_V01.json",
+    "tools/m02-scenery.cjs"
+  ],
+  "counts": {
+    "inventoriedDecor": 194,
+    "representedDecor": 7,
+    "withoutSpecificRepresentation": 187,
+    "activeReuseCandidates": 11,
+    "conditionalFountainReuse": 1,
+    "assetOrUnconfirmedReuse": 175,
+    "deliveredSources": 24,
+    "triggerReferences": 55,
+    "adaptedKeyTrigger": 1,
+    "otherTriggersWithoutNominalMapping": 54
+  },
+  "families": [
+    {
+      "resource": "BAGAGE1.IMG",
+      "count": 3,
+      "category": "reuso_ativo",
+      "activeAsset": "!$Arena_Fang_baggage_V02",
+      "dependency": "Adaptação ativa de sacos/caixas em Fang; não reprodução literal de couro. Falta colocação/validação.",
+      "positions": [
+        {
+          "original": [
+            13,
+            5
+          ],
+          "map015": [
+            231,
+            18
+          ],
+          "flat": 0,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            54,
+            30
+          ],
+          "map015": [
+            108,
+            93
+          ],
+          "flat": 0,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            57,
+            31
+          ],
+          "map015": [
+            99,
+            96
+          ],
+          "flat": 0,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "BARREL.IMG",
+      "count": 8,
+      "category": "reuso_ativo",
+      "activeAsset": "!$Arena_Fang_barrel_V02",
+      "dependency": "Recurso ativo correspondente em Fang. Falta cadastro/validação local; sem loot por parecer recipiente.",
+      "positions": [
+        {
+          "original": [
+            55,
+            30
+          ],
+          "map015": [
+            105,
+            93
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            56,
+            30
+          ],
+          "map015": [
+            102,
+            93
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            55,
+            32
+          ],
+          "map015": [
+            105,
+            99
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            54,
+            33
+          ],
+          "map015": [
+            108,
+            102
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            63,
+            69
+          ],
+          "map015": [
+            81,
+            210
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            66,
+            69
+          ],
+          "map015": [
+            72,
+            210
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            66,
+            70
+          ],
+          "map015": [
+            72,
+            213
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            64,
+            72
+          ],
+          "map015": [
+            78,
+            219
+          ],
+          "flat": 23,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "BOOKS1.IMG",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Livros/estantes ativos são candidatos, não vínculo demonstrado; não autoriza ensinar habilidade.",
+      "positions": [
+        {
+          "original": [
+            44,
+            56
+          ],
+          "map015": [
+            138,
+            171
+          ],
+          "flat": 24,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "CHAIR3.IMG",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Cadeira específica sem vínculo ativo; trono não equivale a cadeira comum.",
+      "positions": [
+        {
+          "original": [
+            39,
+            19
+          ],
+          "map015": [
+            153,
+            60
+          ],
+          "flat": 35,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "CLOTHES.IMG",
+      "count": 11,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            73,
+            49
+          ],
+          "map015": [
+            51,
+            150
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            33,
+            51
+          ],
+          "map015": [
+            171,
+            156
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            52,
+            51
+          ],
+          "map015": [
+            114,
+            156
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            50,
+            57
+          ],
+          "map015": [
+            120,
+            174
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            58,
+            57
+          ],
+          "map015": [
+            96,
+            174
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            45,
+            58
+          ],
+          "map015": [
+            135,
+            177
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            63
+          ],
+          "map015": [
+            147,
+            192
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            75,
+            63
+          ],
+          "map015": [
+            45,
+            192
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            63,
+            65
+          ],
+          "map015": [
+            81,
+            198
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            71,
+            83
+          ],
+          "map015": [
+            57,
+            252
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            69,
+            86
+          ],
+          "map015": [
+            63,
+            261
+          ],
+          "flat": 36,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "COFFIN1.IMG",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            57,
+            4
+          ],
+          "map015": [
+            99,
+            15
+          ],
+          "flat": 14,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            70,
+            20
+          ],
+          "map015": [
+            60,
+            63
+          ],
+          "flat": 14,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "COFFIN2.IMG",
+      "count": 4,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            87,
+            2
+          ],
+          "map015": [
+            9,
+            9
+          ],
+          "flat": 15,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            74,
+            16
+          ],
+          "map015": [
+            48,
+            51
+          ],
+          "flat": 15,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            71,
+            19
+          ],
+          "map015": [
+            57,
+            60
+          ],
+          "flat": 15,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            76,
+            21
+          ],
+          "map015": [
+            42,
+            66
+          ],
+          "flat": 15,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "CRYSTAFF.DFA",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Decoração específica, não fragmento do Cajado do Caos; não inferir coleta.",
+      "positions": [
+        {
+          "original": [
+            38,
+            18
+          ],
+          "map015": [
+            156,
+            57
+          ],
+          "flat": 37,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            40,
+            18
+          ],
+          "map015": [
+            150,
+            57
+          ],
+          "flat": 37,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "DALTAR1.DFA",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            44,
+            81
+          ],
+          "map015": [
+            138,
+            246
+          ],
+          "flat": 12,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "FIREPIT1.DFA",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Fogueira distinta de TORCHPST/BRAZIER; validar aparência/base antes de reuso ou arte.",
+      "positions": [
+        {
+          "original": [
+            59,
+            39
+          ],
+          "map015": [
+            93,
+            120
+          ],
+          "flat": 25,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "FLAG.IMG",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Bandeiras/tapeçarias ativas não comprovam desenho/cor/orientação da FLAG original.",
+      "positions": [
+        {
+          "original": [
+            37,
+            4
+          ],
+          "map015": [
+            159,
+            15
+          ],
+          "flat": 4,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            4
+          ],
+          "map015": [
+            147,
+            15
+          ],
+          "flat": 4,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "HOOKAH.IMG",
+      "count": 4,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            23,
+            34
+          ],
+          "map015": [
+            201,
+            105
+          ],
+          "flat": 38,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            43,
+            50
+          ],
+          "map015": [
+            141,
+            153
+          ],
+          "flat": 38,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            29,
+            58
+          ],
+          "map015": [
+            183,
+            177
+          ],
+          "flat": 38,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            67
+          ],
+          "map015": [
+            147,
+            204
+          ],
+          "flat": 38,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "IMAIDEN.IMG",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            11,
+            32
+          ],
+          "map015": [
+            237,
+            99
+          ],
+          "flat": 13,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            20,
+            45
+          ],
+          "map015": [
+            210,
+            138
+          ],
+          "flat": 13,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NALTAR1.IMG",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            44,
+            74
+          ],
+          "map015": [
+            138,
+            225
+          ],
+          "flat": 26,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NBARREL.IMG",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Variante distinta de BARREL; reutilização do barril ativo não demonstrada.",
+      "positions": [
+        {
+          "original": [
+            74,
+            24
+          ],
+          "map015": [
+            48,
+            75
+          ],
+          "flat": 27,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            72,
+            26
+          ],
+          "map015": [
+            54,
+            81
+          ],
+          "flat": 27,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NBONES1.IMG",
+      "count": 16,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            55,
+            4
+          ],
+          "map015": [
+            105,
+            15
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            13,
+            8
+          ],
+          "map015": [
+            231,
+            27
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            11,
+            14
+          ],
+          "map015": [
+            237,
+            45
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            4,
+            17
+          ],
+          "map015": [
+            258,
+            54
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            12,
+            20
+          ],
+          "map015": [
+            234,
+            63
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            60,
+            20
+          ],
+          "map015": [
+            90,
+            63
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            11,
+            29
+          ],
+          "map015": [
+            237,
+            90
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            13,
+            33
+          ],
+          "map015": [
+            231,
+            102
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            20,
+            38
+          ],
+          "map015": [
+            210,
+            117
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            23,
+            41
+          ],
+          "map015": [
+            201,
+            126
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            12,
+            44
+          ],
+          "map015": [
+            234,
+            135
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            8,
+            45
+          ],
+          "map015": [
+            246,
+            138
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            3,
+            55
+          ],
+          "map015": [
+            261,
+            168
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            8,
+            59
+          ],
+          "map015": [
+            246,
+            180
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            4,
+            60
+          ],
+          "map015": [
+            258,
+            183
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            18,
+            61
+          ],
+          "map015": [
+            216,
+            186
+          ],
+          "flat": 3,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NCOLUMN1.IMG",
+      "count": 8,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            37,
+            8
+          ],
+          "map015": [
+            159,
+            27
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            8
+          ],
+          "map015": [
+            147,
+            27
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            32,
+            15
+          ],
+          "map015": [
+            174,
+            48
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            46,
+            15
+          ],
+          "map015": [
+            132,
+            48
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            36,
+            16
+          ],
+          "map015": [
+            162,
+            51
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            42,
+            16
+          ],
+          "map015": [
+            144,
+            51
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            32,
+            19
+          ],
+          "map015": [
+            174,
+            60
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            46,
+            19
+          ],
+          "map015": [
+            132,
+            60
+          ],
+          "flat": 6,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NCOLUMN5.IMG",
+      "count": 4,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            24,
+            39
+          ],
+          "map015": [
+            198,
+            120
+          ],
+          "flat": 28,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            26,
+            39
+          ],
+          "map015": [
+            192,
+            120
+          ],
+          "flat": 28,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            24,
+            45
+          ],
+          "map015": [
+            198,
+            138
+          ],
+          "flat": 28,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            26,
+            45
+          ],
+          "map015": [
+            192,
+            138
+          ],
+          "flat": 28,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NCOLUMN6.IMG",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            37,
+            59
+          ],
+          "map015": [
+            159,
+            180
+          ],
+          "flat": 29,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            59
+          ],
+          "map015": [
+            147,
+            180
+          ],
+          "flat": 29,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NFOUNT1D.DFA",
+      "count": 1,
+      "category": "reuso_condicional",
+      "activeAsset": "!$Arena_Rihad_Fountain_Reuse_V01",
+      "dependency": "Imagem ativa correspondente em Rihad; montagem/base/escala de Stonekeep não validadas. Confirmação manual da fonte em Rihad permanece pendente.",
+      "positions": [
+        {
+          "original": [
+            39,
+            30
+          ],
+          "map015": [
+            153,
+            93
+          ],
+          "flat": 30,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NFOUNT1M.DFA",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Variante M não demonstrada pelo reuso D de Rihad.",
+      "positions": [
+        {
+          "original": [
+            39,
+            21
+          ],
+          "map015": [
+            153,
+            66
+          ],
+          "flat": 31,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NFOUNT1T.DFA",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Variante T não demonstrada pelo reuso D de Rihad.",
+      "positions": [
+        {
+          "original": [
+            27,
+            30
+          ],
+          "map015": [
+            189,
+            93
+          ],
+          "flat": 32,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            51,
+            30
+          ],
+          "map015": [
+            117,
+            93
+          ],
+          "flat": 32,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "NSTATUE3.IMG",
+      "count": 6,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            28,
+            29
+          ],
+          "map015": [
+            186,
+            90
+          ],
+          "flat": 42,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            50,
+            29
+          ],
+          "map015": [
+            120,
+            90
+          ],
+          "flat": 42,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            28,
+            31
+          ],
+          "map015": [
+            186,
+            96
+          ],
+          "flat": 42,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            50,
+            31
+          ],
+          "map015": [
+            120,
+            96
+          ],
+          "flat": 42,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            36,
+            61
+          ],
+          "map015": [
+            162,
+            186
+          ],
+          "flat": 42,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            42,
+            61
+          ],
+          "map015": [
+            144,
+            186
+          ],
+          "flat": 42,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "PILOBONS.IMG",
+      "count": 6,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            74,
+            18
+          ],
+          "map015": [
+            48,
+            57
+          ],
+          "flat": 43,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            8,
+            35
+          ],
+          "map015": [
+            246,
+            108
+          ],
+          "flat": 43,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            12,
+            36
+          ],
+          "map015": [
+            234,
+            111
+          ],
+          "flat": 43,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            12,
+            40
+          ],
+          "map015": [
+            234,
+            123
+          ],
+          "flat": 43,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            33,
+            56
+          ],
+          "map015": [
+            171,
+            171
+          ],
+          "flat": 43,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            70,
+            82
+          ],
+          "map015": [
+            60,
+            249
+          ],
+          "flat": 43,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "RUBBLE.IMG",
+      "count": 15,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            60,
+            2
+          ],
+          "map015": [
+            90,
+            9
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            18,
+            29
+          ],
+          "map015": [
+            216,
+            90
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            60,
+            30
+          ],
+          "map015": [
+            90,
+            93
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            8,
+            32
+          ],
+          "map015": [
+            246,
+            99
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            17,
+            34
+          ],
+          "map015": [
+            219,
+            105
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            82,
+            35
+          ],
+          "map015": [
+            24,
+            108
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            15,
+            36
+          ],
+          "map015": [
+            225,
+            111
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            17,
+            41
+          ],
+          "map015": [
+            219,
+            126
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            82,
+            47
+          ],
+          "map015": [
+            24,
+            144
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            86,
+            50
+          ],
+          "map015": [
+            12,
+            153
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            85,
+            54
+          ],
+          "map015": [
+            15,
+            165
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            40,
+            67
+          ],
+          "map015": [
+            150,
+            204
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            63,
+            71
+          ],
+          "map015": [
+            81,
+            216
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            58,
+            72
+          ],
+          "map015": [
+            96,
+            219
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            42,
+            78
+          ],
+          "map015": [
+            144,
+            237
+          ],
+          "flat": 16,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "SKEL01.IMG",
+      "count": 10,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            12,
+            6
+          ],
+          "map015": [
+            234,
+            21
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            39,
+            18
+          ],
+          "map015": [
+            153,
+            57
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            6,
+            22
+          ],
+          "map015": [
+            252,
+            69
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            21,
+            30
+          ],
+          "map015": [
+            207,
+            93
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            20,
+            33
+          ],
+          "map015": [
+            210,
+            102
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            26,
+            43
+          ],
+          "map015": [
+            192,
+            132
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            15,
+            49
+          ],
+          "map015": [
+            225,
+            150
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            21,
+            51
+          ],
+          "map015": [
+            207,
+            156
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            70,
+            85
+          ],
+          "map015": [
+            60,
+            258
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            68,
+            87
+          ],
+          "map015": [
+            66,
+            264
+          ],
+          "flat": 44,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "SKEL03.IMG",
+      "count": 9,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            38,
+            10
+          ],
+          "map015": [
+            156,
+            33
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            34,
+            12
+          ],
+          "map015": [
+            168,
+            39
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            35,
+            18
+          ],
+          "map015": [
+            165,
+            57
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            12,
+            28
+          ],
+          "map015": [
+            234,
+            87
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            17,
+            43
+          ],
+          "map015": [
+            219,
+            132
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            40,
+            54
+          ],
+          "map015": [
+            150,
+            165
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            25,
+            57
+          ],
+          "map015": [
+            195,
+            174
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            69,
+            79
+          ],
+          "map015": [
+            63,
+            240
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            71,
+            87
+          ],
+          "map015": [
+            57,
+            264
+          ],
+          "flat": 45,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "TABLE1.IMG",
+      "count": 32,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Há mesas modulares ativas na pousada/Guilda; forma e orientações TABLE1 precisam comparação antes de reuso ou peça própria.",
+      "positions": [
+        {
+          "original": [
+            43,
+            10
+          ],
+          "map015": [
+            141,
+            33
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            32,
+            13
+          ],
+          "map015": [
+            174,
+            42
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            26,
+            34
+          ],
+          "map015": [
+            192,
+            105
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            58,
+            35
+          ],
+          "map015": [
+            96,
+            108
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            48,
+            38
+          ],
+          "map015": [
+            126,
+            117
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            49,
+            38
+          ],
+          "map015": [
+            123,
+            117
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            50,
+            38
+          ],
+          "map015": [
+            120,
+            117
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            52,
+            38
+          ],
+          "map015": [
+            114,
+            117
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            38,
+            39
+          ],
+          "map015": [
+            156,
+            120
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            40
+          ],
+          "map015": [
+            147,
+            123
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            39,
+            41
+          ],
+          "map015": [
+            153,
+            126
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            40,
+            41
+          ],
+          "map015": [
+            150,
+            126
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            50,
+            41
+          ],
+          "map015": [
+            120,
+            126
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            52,
+            41
+          ],
+          "map015": [
+            114,
+            126
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            36,
+            42
+          ],
+          "map015": [
+            162,
+            129
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            42,
+            42
+          ],
+          "map015": [
+            144,
+            129
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            51,
+            50
+          ],
+          "map015": [
+            117,
+            153
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            58,
+            50
+          ],
+          "map015": [
+            96,
+            153
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            29,
+            51
+          ],
+          "map015": [
+            183,
+            156
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            63,
+            52
+          ],
+          "map015": [
+            81,
+            159
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            45,
+            53
+          ],
+          "map015": [
+            135,
+            162
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            67,
+            53
+          ],
+          "map015": [
+            69,
+            162
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            43,
+            55
+          ],
+          "map015": [
+            141,
+            168
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            75,
+            55
+          ],
+          "map015": [
+            45,
+            168
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            34,
+            57
+          ],
+          "map015": [
+            168,
+            174
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            52,
+            58
+          ],
+          "map015": [
+            114,
+            177
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            54,
+            59
+          ],
+          "map015": [
+            108,
+            180
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            62,
+            59
+          ],
+          "map015": [
+            84,
+            180
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            67,
+            62
+          ],
+          "map015": [
+            69,
+            189
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            53,
+            64
+          ],
+          "map015": [
+            111,
+            195
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            58,
+            66
+          ],
+          "map015": [
+            96,
+            201
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            65,
+            72
+          ],
+          "map015": [
+            75,
+            219
+          ],
+          "flat": 46,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "TABLE3.IMG",
+      "count": 5,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Variante3 não equivale automaticamente a TABLE1; comparar com mesas ativas e original.",
+      "positions": [
+        {
+          "original": [
+            46,
+            13
+          ],
+          "map015": [
+            132,
+            42
+          ],
+          "flat": 47,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            72,
+            21
+          ],
+          "map015": [
+            54,
+            66
+          ],
+          "flat": 47,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            23,
+            37
+          ],
+          "map015": [
+            201,
+            114
+          ],
+          "flat": 47,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            32,
+            50
+          ],
+          "map015": [
+            174,
+            153
+          ],
+          "flat": 47,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            43,
+            65
+          ],
+          "map015": [
+            141,
+            198
+          ],
+          "flat": 47,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "TORCHPST.DFA",
+      "count": 7,
+      "category": "entregue_adaptado",
+      "activeAsset": "!$Arena_Fang_torch_V02",
+      "dependency": "7/7 técnicos; visual/manual adiados.",
+      "positions": [
+        {
+          "original": [
+            76,
+            16
+          ],
+          "map015": [
+            42,
+            51
+          ],
+          "flat": 19,
+          "eventId": 842,
+          "current": "Tocha estática adaptada, base1tile"
+        },
+        {
+          "original": [
+            72,
+            24
+          ],
+          "map015": [
+            54,
+            75
+          ],
+          "flat": 19,
+          "eventId": 843,
+          "current": "Tocha estática adaptada, base1tile"
+        },
+        {
+          "original": [
+            36,
+            38
+          ],
+          "map015": [
+            162,
+            117
+          ],
+          "flat": 19,
+          "eventId": 844,
+          "current": "Tocha estática adaptada, base1tile"
+        },
+        {
+          "original": [
+            42,
+            38
+          ],
+          "map015": [
+            144,
+            117
+          ],
+          "flat": 19,
+          "eventId": 845,
+          "current": "Tocha estática adaptada, base1tile"
+        },
+        {
+          "original": [
+            25,
+            58
+          ],
+          "map015": [
+            195,
+            177
+          ],
+          "flat": 19,
+          "eventId": 846,
+          "current": "Tocha estática adaptada, base1tile"
+        },
+        {
+          "original": [
+            38,
+            60
+          ],
+          "map015": [
+            156,
+            183
+          ],
+          "flat": 19,
+          "eventId": 847,
+          "current": "Tocha estática adaptada, base1tile"
+        },
+        {
+          "original": [
+            40,
+            60
+          ],
+          "map015": [
+            150,
+            183
+          ],
+          "flat": 19,
+          "eventId": 848,
+          "current": "Tocha estática adaptada, base1tile"
+        }
+      ]
+    },
+    {
+      "resource": "VASE.IMG",
+      "count": 2,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Vasos/jarros ativos são candidatos; correspondência com VASE original não demonstrada.",
+      "positions": [
+        {
+          "original": [
+            37,
+            47
+          ],
+          "map015": [
+            159,
+            144
+          ],
+          "flat": 22,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            41,
+            47
+          ],
+          "map015": [
+            147,
+            144
+          ],
+          "flat": 22,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "WARDROBE.IMG",
+      "count": 14,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Armário específico sem vínculo ativo; uma estante genérica não comprova compatibilidade.",
+      "positions": [
+        {
+          "original": [
+            26,
+            11
+          ],
+          "map015": [
+            192,
+            36
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            29,
+            11
+          ],
+          "map015": [
+            183,
+            36
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            49,
+            11
+          ],
+          "map015": [
+            123,
+            36
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            51,
+            11
+          ],
+          "map015": [
+            117,
+            36
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            55,
+            11
+          ],
+          "map015": [
+            105,
+            36
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            22,
+            16
+          ],
+          "map015": [
+            204,
+            51
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            58,
+            16
+          ],
+          "map015": [
+            96,
+            51
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            27,
+            23
+          ],
+          "map015": [
+            189,
+            72
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            29,
+            23
+          ],
+          "map015": [
+            183,
+            72
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            48,
+            23
+          ],
+          "map015": [
+            126,
+            72
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            52,
+            23
+          ],
+          "map015": [
+            114,
+            72
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            55,
+            23
+          ],
+          "map015": [
+            105,
+            72
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            43,
+            61
+          ],
+          "map015": [
+            141,
+            186
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            35,
+            67
+          ],
+          "map015": [
+            165,
+            204
+          ],
+          "flat": 48,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "WCOLUMN1.DFA",
+      "count": 4,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            63,
+            4
+          ],
+          "map015": [
+            81,
+            15
+          ],
+          "flat": 49,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            87,
+            10
+          ],
+          "map015": [
+            9,
+            33
+          ],
+          "flat": 49,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            38,
+            31
+          ],
+          "map015": [
+            156,
+            96
+          ],
+          "flat": 20,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            40,
+            31
+          ],
+          "map015": [
+            150,
+            96
+          ],
+          "flat": 20,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "WCOLUMN2.DFA",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            9,
+            5
+          ],
+          "map015": [
+            243,
+            18
+          ],
+          "flat": 21,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "WSTATUE1.DFA",
+      "count": 3,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            38,
+            29
+          ],
+          "map015": [
+            156,
+            90
+          ],
+          "flat": 33,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            40,
+            29
+          ],
+          "map015": [
+            150,
+            90
+          ],
+          "flat": 33,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        },
+        {
+          "original": [
+            69,
+            38
+          ],
+          "map015": [
+            63,
+            117
+          ],
+          "flat": 51,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    },
+    {
+      "resource": "WSTATUE2.DFA",
+      "count": 1,
+      "category": "asset_especifico_ou_reuso_a_validar",
+      "activeAsset": null,
+      "dependency": "Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência.",
+      "positions": [
+        {
+          "original": [
+            79,
+            13
+          ],
+          "map015": [
+            33,
+            42
+          ],
+          "flat": 34,
+          "eventId": null,
+          "current": "Piso/material genérico; sem evento ou overlay específico"
+        }
+      ]
+    }
+  ],
+  "deliveredSources": [
+    {
+      "resource": "TREASRE3.IMG",
+      "original": [
+        21,
+        4
+      ],
+      "map015": [
+        207,
+        15
+      ],
+      "eventId": 837,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE3.IMG",
+      "original": [
+        12,
+        5
+      ],
+      "map015": [
+        234,
+        18
+      ],
+      "eventId": 838,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE3.IMG",
+      "original": [
+        57,
+        5
+      ],
+      "map015": [
+        99,
+        18
+      ],
+      "eventId": 813,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE3.IMG",
+      "original": [
+        55,
+        8
+      ],
+      "map015": [
+        105,
+        27
+      ],
+      "eventId": 814,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "EQUIPMEN.IMG",
+      "original": [
+        32,
+        10
+      ],
+      "map015": [
+        174,
+        33
+      ],
+      "eventId": 815,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "EQUIPMEN.IMG",
+      "original": [
+        33,
+        10
+      ],
+      "map015": [
+        171,
+        33
+      ],
+      "eventId": 816,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "EQUIPMEN.IMG",
+      "original": [
+        46,
+        10
+      ],
+      "map015": [
+        132,
+        33
+      ],
+      "eventId": 817,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE1.IMG",
+      "original": [
+        11,
+        13
+      ],
+      "map015": [
+        237,
+        42
+      ],
+      "eventId": 839,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE3.IMG",
+      "original": [
+        16,
+        13
+      ],
+      "map015": [
+        222,
+        42
+      ],
+      "eventId": 840,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE2.IMG",
+      "original": [
+        30,
+        13
+      ],
+      "map015": [
+        180,
+        42
+      ],
+      "eventId": 818,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "DEADBODY.IMG",
+      "original": [
+        72,
+        15
+      ],
+      "map015": [
+        54,
+        48
+      ],
+      "eventId": 819,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "CHESTC.IMG",
+      "original": [
+        75,
+        18
+      ],
+      "map015": [
+        45,
+        57
+      ],
+      "eventId": 820,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE2.IMG",
+      "original": [
+        30,
+        20
+      ],
+      "map015": [
+        180,
+        63
+      ],
+      "eventId": 821,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "CHESTO.IMG",
+      "original": [
+        73,
+        20
+      ],
+      "map015": [
+        51,
+        63
+      ],
+      "eventId": 822,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "TREASRE2.IMG",
+      "original": [
+        48,
+        22
+      ],
+      "map015": [
+        126,
+        69
+      ],
+      "eventId": 823,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "CHESTC.IMG",
+      "original": [
+        72,
+        22
+      ],
+      "map015": [
+        54,
+        69
+      ],
+      "eventId": 824,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "PARCHFLT.IMG",
+      "original": [
+        72,
+        23
+      ],
+      "map015": [
+        54,
+        72
+      ],
+      "eventId": 2,
+      "status": "Pergaminho/MQ02 implementado"
+    },
+    {
+      "resource": "TREASRE3.IMG",
+      "original": [
+        73,
+        24
+      ],
+      "map015": [
+        51,
+        75
+      ],
+      "eventId": 825,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "DEADBODY.IMG",
+      "original": [
+        78,
+        25
+      ],
+      "map015": [
+        36,
+        78
+      ],
+      "eventId": 826,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "KEY.IMG",
+      "original": [
+        40,
+        30
+      ],
+      "map015": [
+        150,
+        93
+      ],
+      "eventId": 841,
+      "status": "Chave opcional implementada; cor dourada genérica provisória"
+    },
+    {
+      "resource": "CHESTC.IMG",
+      "original": [
+        35,
+        61
+      ],
+      "map015": [
+        165,
+        186
+      ],
+      "eventId": 827,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "CHESTC.IMG",
+      "original": [
+        38,
+        67
+      ],
+      "map015": [
+        156,
+        204
+      ],
+      "eventId": 828,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "CHESTC.IMG",
+      "original": [
+        62,
+        69
+      ],
+      "map015": [
+        84,
+        210
+      ],
+      "eventId": 829,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    },
+    {
+      "resource": "CHESTO.IMG",
+      "original": [
+        62,
+        70
+      ],
+      "map015": [
+        84,
+        213
+      ],
+      "eventId": 830,
+      "status": "Tesouro adaptado: pilha/tabela/garantia/recibo atuais; não falta fonte"
+    }
+  ],
+  "triggers": [
+    {
+      "original": [
+        30,
+        42
+      ],
+      "map015": [
+        180,
+        129
+      ],
+      "textIndex": 0,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        20,
+        42
+      ],
+      "map015": [
+        210,
+        129
+      ],
+      "textIndex": 1,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        63,
+        70
+      ],
+      "map015": [
+        81,
+        213
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        62,
+        71
+      ],
+      "map015": [
+        84,
+        216
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        35,
+        62
+      ],
+      "map015": [
+        165,
+        189
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        36,
+        62
+      ],
+      "map015": [
+        162,
+        189
+      ],
+      "textIndex": 2,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        36,
+        51
+      ],
+      "map015": [
+        162,
+        156
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        35,
+        56
+      ],
+      "map015": [
+        165,
+        171
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        32,
+        50
+      ],
+      "map015": [
+        174,
+        153
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        45,
+        50
+      ],
+      "map015": [
+        135,
+        153
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        43,
+        52
+      ],
+      "map015": [
+        141,
+        159
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        42,
+        57
+      ],
+      "map015": [
+        144,
+        174
+      ],
+      "textIndex": 3,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        56,
+        40
+      ],
+      "map015": [
+        102,
+        123
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        65,
+        63
+      ],
+      "map015": [
+        75,
+        192
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        39,
+        67
+      ],
+      "map015": [
+        153,
+        204
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        27,
+        58
+      ],
+      "map015": [
+        189,
+        177
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        66,
+        71
+      ],
+      "map015": [
+        72,
+        216
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        12,
+        49
+      ],
+      "map015": [
+        234,
+        150
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        8,
+        22
+      ],
+      "map015": [
+        246,
+        69
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        17,
+        13
+      ],
+      "map015": [
+        219,
+        42
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        26,
+        20
+      ],
+      "map015": [
+        192,
+        63
+      ],
+      "textIndex": 4,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        79,
+        75
+      ],
+      "map015": [
+        33,
+        228
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        72,
+        70
+      ],
+      "map015": [
+        54,
+        213
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        71,
+        80
+      ],
+      "map015": [
+        57,
+        243
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        63,
+        83
+      ],
+      "map015": [
+        81,
+        252
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        79,
+        86
+      ],
+      "map015": [
+        33,
+        261
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        77,
+        55
+      ],
+      "map015": [
+        39,
+        168
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        68,
+        49
+      ],
+      "map015": [
+        66,
+        150
+      ],
+      "textIndex": 5,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        39,
+        4
+      ],
+      "map015": [
+        153,
+        15
+      ],
+      "textIndex": 6,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        39,
+        45
+      ],
+      "map015": [
+        153,
+        138
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        80,
+        72
+      ],
+      "map015": [
+        30,
+        219
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        39,
+        76
+      ],
+      "map015": [
+        153,
+        231
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        32,
+        81
+      ],
+      "map015": [
+        174,
+        246
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        46,
+        81
+      ],
+      "map015": [
+        132,
+        246
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        22,
+        64
+      ],
+      "map015": [
+        204,
+        195
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        20,
+        32
+      ],
+      "map015": [
+        210,
+        99
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        25,
+        49
+      ],
+      "map015": [
+        195,
+        150
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        60,
+        55
+      ],
+      "map015": [
+        90,
+        168
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        69,
+        58
+      ],
+      "map015": [
+        63,
+        177
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        49,
+        30
+      ],
+      "map015": [
+        123,
+        93
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        29,
+        33
+      ],
+      "map015": [
+        183,
+        102
+      ],
+      "textIndex": 255,
+      "soundIndex": 18,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        26,
+        71
+      ],
+      "map015": [
+        192,
+        216
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        30,
+        76
+      ],
+      "map015": [
+        180,
+        231
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        51,
+        79
+      ],
+      "map015": [
+        117,
+        240
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        60,
+        77
+      ],
+      "map015": [
+        90,
+        234
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        54,
+        71
+      ],
+      "map015": [
+        108,
+        216
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        14,
+        6
+      ],
+      "map015": [
+        228,
+        21
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        20,
+        9
+      ],
+      "map015": [
+        210,
+        30
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        39,
+        14
+      ],
+      "map015": [
+        153,
+        45
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        77,
+        21
+      ],
+      "map015": [
+        39,
+        66
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        78,
+        50
+      ],
+      "map015": [
+        36,
+        153
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        85,
+        49
+      ],
+      "map015": [
+        15,
+        150
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        58,
+        6
+      ],
+      "map015": [
+        96,
+        21
+      ],
+      "textIndex": 255,
+      "soundIndex": 19,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        39,
+        60
+      ],
+      "map015": [
+        153,
+        183
+      ],
+      "textIndex": 7,
+      "soundIndex": 255,
+      "existingSource": null,
+      "status": "Sem vínculo nominal TRIG→bloco/áudio encontrado nos contratos ativos. Port/identificação/ativação ainda a especificar; não é nova fonte de loot."
+    },
+    {
+      "original": [
+        40,
+        30
+      ],
+      "map015": [
+        150,
+        93
+      ],
+      "textIndex": 8,
+      "soundIndex": 255,
+      "existingSource": {
+        "resource": "KEY.IMG",
+        "original": [
+          40,
+          30
+        ],
+        "map015": [
+          150,
+          93
+        ],
+        "eventId": 841,
+        "status": "Chave opcional implementada; cor dourada genérica provisória"
+      },
+      "status": "Concessão +2 adaptada pela chave"
+    }
+  ],
+  "recommendation": {
+    "resource": "BARREL.IMG",
+    "count": 8,
+    "asset": "!$Arena_Fang_barrel_V02",
+    "coordinates": [
+      [
+        55,
+        30
+      ],
+      [
+        56,
+        30
+      ],
+      [
+        55,
+        32
+      ],
+      [
+        54,
+        33
+      ],
+      [
+        63,
+        69
+      ],
+      [
+        66,
+        69
+      ],
+      [
+        66,
+        70
+      ],
+      [
+        64,
+        72
+      ]
+    ],
+    "reason": "Largest uniform source-exact active reuse family confirmed here; static physical placement without a new service, translation, loot or image",
+    "scope": "Future single delivery: preflight8original positions individually, reserve IDs then, register only coherent static placements; no geometry or loot. Not implemented here.",
+    "artBrief": "Not prepared: next delivery has a compatible active asset; no image generation sequence"
+  },
+  "limits": "No nominal binding found does not prove absence of all generic atmosphere. Generic furniture/pots/books/banners are reuse candidates, not confirmed bindings or automatic demand for new art. Visual proposal branches not counted as delivered. No old blocked investigation reopened.",
+  "sourceHashesUtf8Lf": {
+    "doc/evidencias/m02-stonekeep-cobertura/inventario.json": "71175c38681b7e6e854e917ec6d65321ea0aab3d6d18a921a82ccd593b8833df",
+    "doc/mapas/M02_OBJETOS_DUNGEONS.json": "7f0e05cfc04d7b4aff52ae1fa092d23706b8fb1f5953b1c75bf9a67c124ec57c",
+    "data/ArenaM02DungeonObjects.json": "42affe76a4c5a1cdfddf79a0e0fb5d42cd4d51091d538421568e8edf0f30286e",
+    "data/ArenaStonekeepWhole.json": "b4150d4f324b2cd354bee651b78769735b7f8481186362bbe5fc8ece865d53fc",
+    "data/Map015.json": "59b81550faef3f5ffc6cc8190fef0ff95ab9f1007e1f7e880e252e758f525cf8",
+    "doc/mapas/M02_CENARIO_CONFIRMADO_V01.json": "a761a60fe84931f9f5f0e8b46d78979d97882e84002c58b9d5f92b7ae196a0aa",
+    "tools/m02-scenery.cjs": "2ced2ac61fbfa872e83e1d812f2796c821753b2d9a8e59fb4c09204c58bdc560"
+  },
+  "originalMifHashInherited": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "activeConsumerEvidence": {
+    "BARREL.IMG": [
+      {
+        "id": "fang.prop.barrel.mif54.92",
+        "eventId": 912,
+        "original": [
+          54,
+          92
+        ],
+        "origin": [
+          138,
+          279
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "barrel.img",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.barrel.mif46.91",
+        "eventId": 914,
+        "original": [
+          46,
+          91
+        ],
+        "origin": [
+          162,
+          276
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "barrel.img",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.barrel.mif45.91",
+        "eventId": 915,
+        "original": [
+          45,
+          91
+        ],
+        "origin": [
+          165,
+          276
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "barrel.img",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.barrel.mif24.89",
+        "eventId": 918,
+        "original": [
+          24,
+          89
+        ],
+        "origin": [
+          228,
+          270
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "barrel.img",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.barrel.mif24.90",
+        "eventId": 920,
+        "original": [
+          24,
+          90
+        ],
+        "origin": [
+          228,
+          273
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "barrel.img",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.barrel.mif24.91",
+        "eventId": 921,
+        "original": [
+          24,
+          91
+        ],
+        "origin": [
+          228,
+          276
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "barrel.img",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.barrel.mif3.60",
+        "eventId": 922,
+        "original": [
+          3,
+          60
+        ],
+        "origin": [
+          291,
+          183
+        ],
+        "file": "!$Arena_Fang_barrel_V02",
+        "direction": 2,
+        "source": "BARREL.IMG / MAP1 0x801C / flat28",
+        "kind": "barrel",
+        "collision": "solid",
+        "function": "Existing one-MV-tile physical base reused, no loot. Original static flat at restored niche.",
+        "status": "integrated"
+      }
+    ],
+    "BAGAGE1.IMG": [
+      {
+        "id": "fang.prop.baggage.mif70.76",
+        "eventId": 904,
+        "original": [
+          70,
+          76
+        ],
+        "origin": [
+          90,
+          231
+        ],
+        "file": "!$Arena_Fang_baggage_V02",
+        "direction": 2,
+        "source": "bagage1.img     F:1",
+        "kind": "baggage",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.baggage.mif68.86",
+        "eventId": 905,
+        "original": [
+          68,
+          86
+        ],
+        "origin": [
+          96,
+          261
+        ],
+        "file": "!$Arena_Fang_baggage_V02",
+        "direction": 2,
+        "source": "bagage1.img     F:1",
+        "kind": "baggage",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.baggage.mif72.92",
+        "eventId": 907,
+        "original": [
+          72,
+          92
+        ],
+        "origin": [
+          84,
+          279
+        ],
+        "file": "!$Arena_Fang_baggage_V02",
+        "direction": 2,
+        "source": "bagage1.img     F:1",
+        "kind": "baggage",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.baggage.mif55.87",
+        "eventId": 911,
+        "original": [
+          55,
+          87
+        ],
+        "origin": [
+          135,
+          264
+        ],
+        "file": "!$Arena_Fang_baggage_V02",
+        "direction": 2,
+        "source": "bagage1.img     F:1",
+        "kind": "baggage",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      },
+      {
+        "id": "fang.prop.baggage.mif59.85",
+        "eventId": 913,
+        "original": [
+          59,
+          85
+        ],
+        "origin": [
+          123,
+          258
+        ],
+        "file": "!$Arena_Fang_baggage_V02",
+        "direction": 2,
+        "source": "bagage1.img     F:1",
+        "kind": "baggage",
+        "collision": "solid",
+        "function": "Static scene prop; one MV tile physical base is an adaptation, not the entire visual extent"
+      }
+    ]
+  },
+  "authorizedRefuges": [
+    {
+      "id": "MQ02.stonekeep.refuge.87.44",
+      "eventId": 831,
+      "x": 9,
+      "y": 135,
+      "sourceOriginal": [
+        87,
+        44
+      ],
+      "mapId": 15,
+      "technical": false,
+      "authorizedRefuge": true,
+      "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
+    },
+    {
+      "id": "MQ02.stonekeep.refuge.82.51",
+      "eventId": 832,
+      "x": 24,
+      "y": 156,
+      "sourceOriginal": [
+        82,
+        51
+      ],
+      "mapId": 15,
+      "technical": false,
+      "authorizedRefuge": true,
+      "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
+    },
+    {
+      "id": "MQ02.stonekeep.refuge.19.65",
+      "eventId": 833,
+      "x": 213,
+      "y": 198,
+      "sourceOriginal": [
+        19,
+        65
+      ],
+      "mapId": 15,
+      "technical": false,
+      "authorizedRefuge": true,
+      "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
+    },
+    {
+      "id": "MQ02.stonekeep.refuge.3.66",
+      "eventId": 834,
+      "x": 261,
+      "y": 201,
+      "sourceOriginal": [
+        3,
+        66
+      ],
+      "mapId": 15,
+      "technical": false,
+      "authorizedRefuge": true,
+      "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
+    },
+    {
+      "id": "MQ02.stonekeep.refuge.31.70",
+      "eventId": 835,
+      "x": 177,
+      "y": 213,
+      "sourceOriginal": [
+        31,
+        70
+      ],
+      "mapId": 15,
+      "technical": false,
+      "authorizedRefuge": true,
+      "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
+    },
+    {
+      "id": "MQ02.stonekeep.refuge.82.77",
+      "eventId": 836,
+      "x": 24,
+      "y": 234,
+      "sourceOriginal": [
+        82,
+        77
+      ],
+      "mapId": 15,
+      "technical": false,
+      "authorizedRefuge": true,
+      "source": "STKEEP1 0x1808. Refúgio adaptado com apoio seco e acesso auditado."
+    }
+  ]
+}
