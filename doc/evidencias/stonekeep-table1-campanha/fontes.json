@@ -1,0 +1,2543 @@
+{
+  "baseDevelop": "bded0fc3dee8caec24670fa83f18cb9479e44c1d",
+  "original": "39699021.MIF / STKEEP1.INF TABLE1.IMG",
+  "sourceSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "infCacheSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+  "flatRegistry": {
+    "TABLE1.IMG": 46,
+    "TABLE3.IMG": 47
+  },
+  "method": "Read-only installed MIF MAP1/FLOR with existing decoder, equal to previous cached layers; no executable/emulator or blocked-geometry reinvestigation",
+  "records": [
+    {
+      "original": [
+        43,
+        10
+      ],
+      "map015": [
+        141,
+        33
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          141,
+          33
+        ],
+        [
+          142,
+          33
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 16,
+          "note": "ArenaEncounter:stonekeep.apartments.rat.01",
+          "position": [
+            138,
+            36
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        860,
+        861
+      ]
+    },
+    {
+      "original": [
+        32,
+        13
+      ],
+      "map015": [
+        174,
+        42
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          174,
+          42
+        ],
+        [
+          175,
+          42
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        862,
+        863
+      ]
+    },
+    {
+      "original": [
+        26,
+        34
+      ],
+      "map015": [
+        192,
+        105
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          192,
+          105
+        ],
+        [
+          193,
+          105
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        864,
+        865
+      ]
+    },
+    {
+      "original": [
+        58,
+        35
+      ],
+      "map015": [
+        96,
+        108
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          96,
+          108
+        ],
+        [
+          97,
+          108
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        866,
+        867
+      ]
+    },
+    {
+      "original": [
+        48,
+        38
+      ],
+      "map015": [
+        126,
+        117
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x300",
+      "baseCells": [
+        [
+          126,
+          117
+        ],
+        [
+          127,
+          117
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 340,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif48.37",
+          "position": [
+            126,
+            114
+          ]
+        },
+        {
+          "id": 341,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif49.37",
+          "position": [
+            123,
+            114
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        868,
+        869
+      ]
+    },
+    {
+      "original": [
+        49,
+        38
+      ],
+      "map015": [
+        123,
+        117
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          123,
+          117
+        ],
+        [
+          124,
+          117
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 340,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif48.37",
+          "position": [
+            126,
+            114
+          ]
+        },
+        {
+          "id": 341,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif49.37",
+          "position": [
+            123,
+            114
+          ]
+        },
+        {
+          "id": 342,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif50.37",
+          "position": [
+            120,
+            114
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        870,
+        871
+      ]
+    },
+    {
+      "original": [
+        50,
+        38
+      ],
+      "map015": [
+        120,
+        117
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          120,
+          117
+        ],
+        [
+          121,
+          117
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 341,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif49.37",
+          "position": [
+            123,
+            114
+          ]
+        },
+        {
+          "id": 342,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif50.37",
+          "position": [
+            120,
+            114
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        872,
+        873
+      ]
+    },
+    {
+      "original": [
+        52,
+        38
+      ],
+      "map015": [
+        114,
+        117
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          114,
+          117
+        ],
+        [
+          115,
+          117
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        874,
+        875
+      ]
+    },
+    {
+      "original": [
+        38,
+        39
+      ],
+      "map015": [
+        156,
+        120
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          156,
+          120
+        ],
+        [
+          157,
+          120
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        876,
+        877
+      ]
+    },
+    {
+      "original": [
+        41,
+        40
+      ],
+      "map015": [
+        147,
+        123
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x800",
+      "baseCells": [
+        [
+          147,
+          123
+        ],
+        [
+          148,
+          123
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 244,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif41.39",
+          "position": [
+            147,
+            120
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        878,
+        879
+      ]
+    },
+    {
+      "original": [
+        39,
+        41
+      ],
+      "map015": [
+        153,
+        126
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          153,
+          126
+        ],
+        [
+          154,
+          126
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        880,
+        881
+      ]
+    },
+    {
+      "original": [
+        40,
+        41
+      ],
+      "map015": [
+        150,
+        126
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          150,
+          126
+        ],
+        [
+          151,
+          126
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        882,
+        883
+      ]
+    },
+    {
+      "original": [
+        50,
+        41
+      ],
+      "map015": [
+        120,
+        126
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          120,
+          126
+        ],
+        [
+          121,
+          126
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        884,
+        885
+      ]
+    },
+    {
+      "original": [
+        52,
+        41
+      ],
+      "map015": [
+        114,
+        126
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x300",
+      "baseCells": [
+        [
+          114,
+          126
+        ],
+        [
+          115,
+          126
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        886,
+        887
+      ]
+    },
+    {
+      "original": [
+        36,
+        42
+      ],
+      "map015": [
+        162,
+        129
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          162,
+          129
+        ],
+        [
+          163,
+          129
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        888,
+        889
+      ]
+    },
+    {
+      "original": [
+        42,
+        42
+      ],
+      "map015": [
+        144,
+        129
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          144,
+          129
+        ],
+        [
+          145,
+          129
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        890,
+        891
+      ]
+    },
+    {
+      "original": [
+        51,
+        50
+      ],
+      "map015": [
+        117,
+        153
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          117,
+          153
+        ],
+        [
+          118,
+          153
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        892,
+        893
+      ]
+    },
+    {
+      "original": [
+        58,
+        50
+      ],
+      "map015": [
+        96,
+        153
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          96,
+          153
+        ],
+        [
+          97,
+          153
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        894,
+        895
+      ]
+    },
+    {
+      "original": [
+        29,
+        51
+      ],
+      "map015": [
+        183,
+        156
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          183,
+          156
+        ],
+        [
+          184,
+          156
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        896,
+        897
+      ]
+    },
+    {
+      "original": [
+        63,
+        52
+      ],
+      "map015": [
+        81,
+        159
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          81,
+          159
+        ],
+        [
+          82,
+          159
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          6,
+          6
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 358,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            83,
+            161
+          ]
+        },
+        {
+          "id": 359,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            84,
+            161
+          ]
+        },
+        {
+          "id": 361,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            83,
+            162
+          ]
+        },
+        {
+          "id": 362,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            84,
+            162
+          ]
+        }
+      ],
+      "nearbyDoors5": [
+        {
+          "id": "stonekeep.b1.door.mif62.53",
+          "center": [
+            84,
+            162
+          ]
+        }
+      ],
+      "eventIds": [
+        898,
+        899
+      ]
+    },
+    {
+      "original": [
+        45,
+        53
+      ],
+      "map015": [
+        135,
+        162
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          135,
+          162
+        ],
+        [
+          136,
+          162
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 254,
+          "note": "ArenaEncounter:stonekeep.b2.enemy.mif44.52",
+          "position": [
+            138,
+            159
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        900,
+        901
+      ]
+    },
+    {
+      "original": [
+        67,
+        53
+      ],
+      "map015": [
+        69,
+        162
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x300",
+      "baseCells": [
+        [
+          69,
+          162
+        ],
+        [
+          70,
+          162
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 388,
+          "note": "ArenaEncounter:stonekeep.b1.enemy.mif67.54",
+          "position": [
+            69,
+            165
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        902,
+        903
+      ]
+    },
+    {
+      "original": [
+        43,
+        55
+      ],
+      "map015": [
+        141,
+        168
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          141,
+          168
+        ],
+        [
+          142,
+          168
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        904,
+        905
+      ]
+    },
+    {
+      "original": [
+        75,
+        55
+      ],
+      "map015": [
+        45,
+        168
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          45,
+          168
+        ],
+        [
+          46,
+          168
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        906,
+        907
+      ]
+    },
+    {
+      "original": [
+        34,
+        57
+      ],
+      "map015": [
+        168,
+        174
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          168,
+          174
+        ],
+        [
+          169,
+          174
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        908,
+        909
+      ]
+    },
+    {
+      "original": [
+        52,
+        58
+      ],
+      "map015": [
+        114,
+        177
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          114,
+          177
+        ],
+        [
+          115,
+          177
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        910,
+        911
+      ]
+    },
+    {
+      "original": [
+        54,
+        59
+      ],
+      "map015": [
+        108,
+        180
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          108,
+          180
+        ],
+        [
+          109,
+          180
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        912,
+        913
+      ]
+    },
+    {
+      "original": [
+        62,
+        59
+      ],
+      "map015": [
+        84,
+        180
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          84,
+          180
+        ],
+        [
+          85,
+          180
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          6,
+          6
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 395,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            86,
+            182
+          ]
+        },
+        {
+          "id": 396,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            87,
+            182
+          ]
+        },
+        {
+          "id": 398,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            86,
+            183
+          ]
+        },
+        {
+          "id": 399,
+          "note": "A2 central native door / no LOCK",
+          "position": [
+            87,
+            183
+          ]
+        }
+      ],
+      "nearbyDoors5": [
+        {
+          "id": "stonekeep.c1n.door.mif61.60",
+          "center": [
+            87,
+            183
+          ]
+        }
+      ],
+      "eventIds": [
+        914,
+        915
+      ]
+    },
+    {
+      "original": [
+        67,
+        62
+      ],
+      "map015": [
+        69,
+        189
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          69,
+          189
+        ],
+        [
+          70,
+          189
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        916,
+        917
+      ]
+    },
+    {
+      "original": [
+        53,
+        64
+      ],
+      "map015": [
+        111,
+        195
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          111,
+          195
+        ],
+        [
+          112,
+          195
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        918,
+        919
+      ]
+    },
+    {
+      "original": [
+        58,
+        66
+      ],
+      "map015": [
+        96,
+        201
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x200",
+      "baseCells": [
+        [
+          96,
+          201
+        ],
+        [
+          97,
+          201
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [],
+      "nearbyDoors5": [],
+      "eventIds": [
+        920,
+        921
+      ]
+    },
+    {
+      "original": [
+        65,
+        72
+      ],
+      "map015": [
+        75,
+        219
+      ],
+      "resource": "TABLE1.IMG",
+      "flat": 46,
+      "map1": "0x802e",
+      "flor": "0x300",
+      "baseCells": [
+        [
+          75,
+          219
+        ],
+        [
+          76,
+          219
+        ]
+      ],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents3": [
+        {
+          "id": 856,
+          "note": "stonekeep.prop.barrel.mif64.72",
+          "position": [
+            78,
+            219
+          ]
+        }
+      ],
+      "nearbyDoors5": [],
+      "eventIds": [
+        922,
+        923
+      ]
+    }
+  ],
+  "connectivity": {
+    "method": "Existing region graph, doors open, old solid props blocked, uncertain wet MAP1 excluded except approved routes",
+    "before": 32637,
+    "after": 32573,
+    "newBaseCells": 64,
+    "lostOtherCells": 0,
+    "lostOtherCoordinates": []
+  }
+}

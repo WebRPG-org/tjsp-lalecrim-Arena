@@ -29,11 +29,17 @@ module.exports=function(name,map){
  }
   const template=map.events[1].pages[0];
   for(const b of (area.braces||[]).concat(area.decorations||[])){
-   if(map.events[b.eventId])throw Error('Dungeon objects: reserved decoration ID occupied '+b.eventId);
-   const p=JSON.parse(JSON.stringify(template));p.conditions={actorId:1,actorValid:false,itemId:1,itemValid:false,selfSwitchCh:'A',selfSwitchValid:false,switch1Id:1,switch1Valid:false,switch2Id:1,switch2Valid:false,variableId:1,variableValid:false,variableValue:0};
+   const ids=b.baseEventIds||[b.eventId],cells=b.baseCells||[[0,0]];
+   if(ids.length!==cells.length||ids[0]!==b.eventId||cells[0][0]!==0||cells[0][1]!==0)throw Error('Dungeon objects: invalid explicit base '+b.id);
    if(b.collision&&!['solid','flat','passable'].includes(b.collision))throw Error('Dungeon objects: unknown physical base '+b.id);
-   Object.assign(p,{priorityType:b.collision==='flat'?0:1,through:b.collision!=='solid',trigger:0,walkAnime:false,stepAnime:false,directionFix:true,moveType:0,image:{tileId:0,characterName:b.file,characterIndex:0,direction:b.direction,pattern:0},list:[{code:0,indent:0,parameters:[]}]});
-   map.events[b.eventId]={id:b.eventId,name:(id===15?'Objeto de Stonekeep / ':b.kind==='static-interior-up-exit'?'Face interna da saída / ':b.kind&&b.kind!=='brace'?'Objeto da mina / ':'Suporte da mina / ')+b.id,note:b.id,x:b.origin[0],y:b.origin[1],pages:[p]};
+   ids.forEach((eventId,i)=>{
+    if(map.events[eventId])throw Error('Dungeon objects: reserved decoration ID occupied '+eventId);
+    const x=b.origin[0]+cells[i][0],y=b.origin[1]+cells[i][1];
+    if(b.baseCells&&map.data[(5*map.height+y)*map.width+x]!==4)throw Error('Dungeon objects: multicell base outside dry floor '+b.id);
+    const p=JSON.parse(JSON.stringify(template));p.conditions={actorId:1,actorValid:false,itemId:1,itemValid:false,selfSwitchCh:'A',selfSwitchValid:false,switch1Id:1,switch1Valid:false,switch2Id:1,switch2Valid:false,variableId:1,variableValid:false,variableValue:0};
+    Object.assign(p,{priorityType:b.collision==='flat'?0:1,through:b.collision!=='solid',trigger:0,walkAnime:false,stepAnime:false,directionFix:true,moveType:0,image:{tileId:0,characterName:i?'':b.file,characterIndex:0,direction:b.direction,pattern:0},list:[{code:0,indent:0,parameters:[]}]});
+    map.events[eventId]={id:eventId,name:(id===15?'Objeto de Stonekeep / ':b.kind==='static-interior-up-exit'?'Face interna da saída / ':b.kind&&b.kind!=='brace'?'Objeto da mina / ':'Suporte da mina / ')+b.id+(i?' / base'+i:''),note:b.id+(i?'.base.'+i:''),x,y,pages:[p]};
+   });
   }
  const runtime={schemaVersion:1,maps:[plan.stonekeep,...plan.fang].map(a=>({mapId:a.mapId,sprites:a.doors,decorations:(a.braces||[]).concat(a.decorations||[])}))};
  fs.writeFileSync(path.join(R,'data/ArenaM02DungeonObjects.json'),JSON.stringify(runtime,null,2)+'\n');
