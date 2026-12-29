@@ -1765,6 +1765,226 @@
           "kind": "table1",
           "collision": "solid",
           "function": "Approved2x1 static table; original logical point at west cell, exact approved bitmap, no interaction/loot/reward/animation"
+        },
+        {
+          "id": "MQ02.stonekeep.table3.46.13",
+          "kind": "table3",
+          "original": [
+            46,
+            13
+          ],
+          "origin": [
+            132,
+            42
+          ],
+          "eventId": 924,
+          "baseEventIds": [
+            924,
+            925,
+            926
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "baseAnchor": "logical-center",
+          "file": "!Arena_Stonekeep_Table3_V01",
+          "direction": 2,
+          "collision": "solid",
+          "singleFrame": [
+            144,
+            96
+          ],
+          "renderOffset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "MQ02.stonekeep.table3.72.21",
+          "kind": "table3",
+          "original": [
+            72,
+            21
+          ],
+          "origin": [
+            54,
+            66
+          ],
+          "eventId": 927,
+          "baseEventIds": [
+            927,
+            928,
+            929
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "baseAnchor": "logical-center",
+          "file": "!Arena_Stonekeep_Table3_V01",
+          "direction": 2,
+          "collision": "solid",
+          "singleFrame": [
+            144,
+            96
+          ],
+          "renderOffset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "MQ02.stonekeep.table3.23.37",
+          "kind": "table3",
+          "original": [
+            23,
+            37
+          ],
+          "origin": [
+            201,
+            114
+          ],
+          "eventId": 930,
+          "baseEventIds": [
+            930,
+            931,
+            932
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "baseAnchor": "logical-center",
+          "file": "!Arena_Stonekeep_Table3_V01",
+          "direction": 2,
+          "collision": "solid",
+          "singleFrame": [
+            144,
+            96
+          ],
+          "renderOffset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "MQ02.stonekeep.table3.32.50",
+          "kind": "table3",
+          "original": [
+            32,
+            50
+          ],
+          "origin": [
+            174,
+            153
+          ],
+          "eventId": 933,
+          "baseEventIds": [
+            933,
+            934,
+            935
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "baseAnchor": "logical-center",
+          "file": "!Arena_Stonekeep_Table3_V01",
+          "direction": 2,
+          "collision": "solid",
+          "singleFrame": [
+            144,
+            96
+          ],
+          "renderOffset": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "MQ02.stonekeep.table3.43.65",
+          "kind": "table3",
+          "original": [
+            43,
+            65
+          ],
+          "origin": [
+            141,
+            198
+          ],
+          "eventId": 936,
+          "baseEventIds": [
+            936,
+            937,
+            938
+          ],
+          "baseCells": [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "baseAnchor": "logical-center",
+          "file": "!Arena_Stonekeep_Table3_V01",
+          "direction": 2,
+          "collision": "solid",
+          "singleFrame": [
+            144,
+            96
+          ],
+          "renderOffset": [
+            0,
+            0
+          ]
         }
       ]
     },

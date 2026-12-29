@@ -1,0 +1,58 @@
+{
+  "baseDevelop": "459ab1674a27c5eed96c5fc18fa26956954955f4",
+  "imageAndContractOwnerApproved": true,
+  "runtimeAssetSha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974",
+  "importedFromPrototype": false,
+  "pixelSource": "8a808481998227d85b3487c8d21c13049c77cfe3:art/candidates/stonekeep-table3-v01/table3-ew.png",
+  "contractReference": "99f23ab100551def1f2425f07f930190f6756f8f",
+  "newEventIds": [
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938
+  ],
+  "idOrder": "centre visual, west, east per source occurrence; distinct from prototype",
+  "sourceEvents0to923AndSixTilePlanesUnchanged": true,
+  "otherDataFilesUnchanged": true,
+  "TABLE1PNGAnd32ContractsUnchanged": true,
+  "reconstructionBeforeChange": "Matched integrated baseline; line endings normalized only",
+  "retention": "One worktree. Selected evidence versioned; browser context/server disposed by test. Approved reference worktrees/caches retained. Remove integrated checkout only after post-publication inspection and external manifest.",
+  "manualIntegratedTest": "Pending, no owner approval inferred",
+  "pagesFrozen": "mq02-test-42bd59e / 42bd59eeae94b13a634d9976557a75d0b357252f",
+  "verified": {
+    "cases": 5,
+    "blockedCells": 15,
+    "syntheticRepairs": 15,
+    "normalSaveLoadPairs": 15,
+    "oldProps": 50,
+    "TABLE1": 32,
+    "fangRepresentatives": 8,
+    "reentryNewEvents": 15,
+    "reconstructions": 2,
+    "errors": [],
+    "missing": []
+  },
+  "generatedSha256": {
+    "data/Map015.json": "8b5c9223a6c52d72b41169e567a3cb03cb81721bc2777153e84b58964745210d",
+    "data/ArenaM02DungeonObjects.json": "79914df768d5cc6af2f64d9f456a4bd96d92389ec158a9f5ef7f0d003d2e0373"
+  },
+  "toolsSha256": {
+    "tools/check-stonekeep-table3-source.py": "6499653a1479f9ab638125118598b75031e400c5d59144a161cb72535bcb2066",
+    "tools/test-stonekeep-table3.cjs": "0a5c3c069684d658508e8123c239d4c513f379b0e1ca25e8fdc3ad8585d2f007",
+    "tools/m02-dungeon-objects.cjs": "b130a4d83b8e4b7da79d235b42011b489dbbeb10509dcb7542f65387e13359fe",
+    "tools/review-stonekeep-table-captures.py": "47b6b6eba924a18468d99d384d48674c457b92a3d2f8bd26f6b759c1a4e6e71a",
+    "js/plugins/Arena_M02DungeonObjects.js": "1cf4f1d76074f9f0b9582274bd37e787f92e80591224ddcb21ac32e4f9a10557"
+  },
+  "setupNotes": "New checker output path and a transcribed SHA corrected before final execution; historical TABLE1 evidence restored exactly. Auxiliary read check corrected to explicit UTF-8. No game-data correction needed for these test setup issues."
+}
