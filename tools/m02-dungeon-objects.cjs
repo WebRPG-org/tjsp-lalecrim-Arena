@@ -31,6 +31,8 @@ module.exports=function(name,map){
   for(const b of (area.braces||[]).concat(area.decorations||[])){
    const ids=b.baseEventIds||[b.eventId],cells=b.baseCells||[[0,0]];
    if(ids.length!==cells.length||ids[0]!==b.eventId||cells[0][0]!==0||cells[0][1]!==0)throw Error('Dungeon objects: invalid explicit base '+b.id);
+   // TABLE3 keeps the visual event at the logical centre, never the west edge.
+   if(b.kind==='table3'&&(b.baseAnchor!=='logical-center'||JSON.stringify(cells)!=='[[0,0],[-1,0],[1,0]]'||ids.length!==3))throw Error('Dungeon objects: invalid centred TABLE3 base '+b.id);
    if(b.collision&&!['solid','flat','passable'].includes(b.collision))throw Error('Dungeon objects: unknown physical base '+b.id);
    ids.forEach((eventId,i)=>{
     if(map.events[eventId])throw Error('Dungeon objects: reserved decoration ID occupied '+eventId);

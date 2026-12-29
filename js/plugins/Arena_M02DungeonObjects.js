@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.3.0 Artes e bases explícitas multicélula M02; retomada segura.
+ * @plugindesc v0.3.1 Artes e bases explícitas multicélula M02; retomada segura.
  * @author Codex
  * @help IDs/quests/recibos preservados. Bases novas no cadastro, não na extensão visual.
  * Não troca namespace, concede loot ou reabre portas. Fonte: M02_OBJETOS_DUNGEONS.
@@ -22,7 +22,12 @@ var ArenaM02DungeonObjects;
    var a=ids(s),b=cells(s);
    if(!s.file||s.collision&&['solid','flat','passable'].indexOf(s.collision)<0||a.length!==b.length||a[0]!==s.eventId||b[0][0]!==0||b[0][1]!==0)throw Error('Objetos M02: vínculo visual/base inválido no mapa'+m.mapId);
    a.forEach(function(id,i){if(!Number.isInteger(id)||used[id]||b[i].length!==2||!b[i].every(Number.isInteger))throw Error('Objetos M02: base duplicada/inválida.');used[id]=true;});
-   if(s.singleFrame){if(s.singleFrame[0]!==96||s.singleFrame[1]!==96||!s.renderOffset||s.renderOffset[0]!==24||s.renderOffset[1]!==0)throw Error('Objetos M02: quadro TABLE1 fora do contrato aprovado.');visualIndex[m.mapId][s.eventId]=s;}
+   if(s.kind==='table3'&&(s.baseAnchor!=='logical-center'||JSON.stringify(b)!=='[[0,0],[-1,0],[1,0]]'||a.length!==3))throw Error('Objetos M02: base central TABLE3 inválida.');
+   if(s.singleFrame){
+    var table1=s.kind==='table1'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0;
+    var table3=s.kind==='table3'&&s.singleFrame[0]===144&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===0&&s.renderOffset[1]===0;
+    if(!table1&&!table3)throw Error('Objetos M02: quadro/offset fora do contrato aprovado.');visualIndex[m.mapId][s.eventId]=s;
+   }
   });});
   return true;
  };
@@ -35,7 +40,7 @@ var ArenaM02DungeonObjects;
  Sprite_Character.prototype.updateCharacterFrame=function(){
   var s=visual(this);if(!s)return frame.apply(this,arguments);
   if(!this.bitmap||!this.bitmap.isReady()){this.setFrame(0,0,0,0);return;}
-  if(this.bitmap.width!==s.singleFrame[0]||this.bitmap.height!==s.singleFrame[1])throw Error('Objetos M02: dimensão da imagem TABLE1 inválida.');
+  if(this.bitmap.width!==s.singleFrame[0]||this.bitmap.height!==s.singleFrame[1])throw Error('Objetos M02: dimensão da imagem de quadro único inválida.');
   if(this._upperBody)this._upperBody.visible=false;if(this._lowerBody)this._lowerBody.visible=false;
   this.setFrame(0,0,s.singleFrame[0],s.singleFrame[1]);
  };

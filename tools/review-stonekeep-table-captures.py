@@ -2,7 +2,22 @@
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 import json, sys
-R=Path(__file__).resolve().parents[1];O=R/'doc/evidencias/stonekeep-table1-campanha'
+R=Path(__file__).resolve().parents[1]
+if '--table3' in sys.argv:
+ O=R/'doc/evidencias/stonekeep-table3-campanha'
+ rs=json.loads((O/'fontes.json').read_text(encoding='utf8'))['records']
+ font=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',13)
+ panel=Image.new('RGB',(1200,610),'#202a33');d=ImageDraw.Draw(panel)
+ d.text((12,10),'TABLE3 / CAMPANHA — recortes nativos 1:1; imagem e contrato aprovados; teste manual integrado pendente',font=font,fill='white')
+ for row,side in enumerate(['norte','sul']):
+  for i,r in enumerate(rs):
+   f=O/('mif'+'-'.join(map(str,r['original']))+'-'+side+'.png');im=Image.open(f);assert im.size==(816,624)
+   x=i*240;y=42+row*280
+   d.text((x+4,y),side.upper()+' MIF'+str(tuple(r['original']))+' MV'+str(tuple(r['map015'])),font=font,fill='#f0d9ae')
+   d.text((x+4,y+17),'IDs centro/oeste/leste '+ '/'.join(map(str,r['eventIds'])),font=font,fill='#ced8df')
+   panel.paste(im.crop((288,192,528,432)),(x,y+36))
+ panel.save(O/'comparacao-norte-sul.png');print('TABLE3 native 1:1 board; no artwork change');sys.exit(0)
+O=R/'doc/evidencias/stonekeep-table1-campanha'
 rs=json.loads((O/'fontes.json').read_text(encoding='utf8'))['records']
 font=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',13)
 for side in ['norte','sul']:
