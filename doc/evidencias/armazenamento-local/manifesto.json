@@ -1,0 +1,2166 @@
+{
+  "measuredBefore": "2026-12-29T06:35:16.340310-03:00",
+  "verifiedAfter": "2026-12-29T06:55:09.898608-03:00",
+  "scope": "Manual local storage maintenance only; no game/asset/code changes",
+  "baseDevelop": "3dd1621ad7574705bbaa979f5f827217baa8e761",
+  "baseMain": "251fa95c99e36a1b1c72106fb80028c3755e9d63",
+  "externalAuditDirectory": "D:\\RPG Maker MV\\storage-review-arena\\2026-12-28",
+  "worktreesBeforeIncludingOwnSparse": 147,
+  "preexistingWorktreesBefore": 146,
+  "removedPreexistingWorktrees": 72,
+  "worktreesAfterCleanupIncludingOwnSparse": 75,
+  "ownSparseCheckout": "Retained during cleanup; retire only after documentation is clean/published/integrated, record final retirement in external audit",
+  "removedLogicalBytes": 90021627123,
+  "areas": {
+    "D:\\RPG Maker MV\\Projects\\Arena-worktrees": {
+      "beforeBytes": 63826089216,
+      "afterBytes": 45122835220,
+      "beforeWorktrees": 46,
+      "afterWorktrees": 33
+    },
+    "D:\\RPG Maker MV\\Projects\\Arena\\tmp": {
+      "beforeBytes": 29303692999,
+      "afterBytes": 5442787927,
+      "beforeWorktrees": 28,
+      "afterWorktrees": 4
+    },
+    "C:/Users/hplea/.codex/worktrees (registered Arena checkouts only)": {
+      "beforeBytes": 97686381391,
+      "afterBytes": 50228918132,
+      "beforeWorktrees": 72,
+      "afterWorktrees": 37
+    }
+  },
+  "diskFreeBefore": {
+    "C:/": 47114326016,
+    "D:/": 15757848576
+  },
+  "diskFreeAfterCleanup": {
+    "C:/": 94697013248,
+    "D:/": 58705899520
+  },
+  "refsPreservedDuringCleanup": {
+    "count": 867,
+    "localBranches": 432,
+    "tags": 1,
+    "beforeSha256": "dc13f8e0b5fc103e7877e0a31440c7dbae8c84c9e0a537e6c4cc5301027dee83",
+    "afterSha256": "dc13f8e0b5fc103e7877e0a31440c7dbae8c84c9e0a537e6c4cc5301027dee83",
+    "equal": true
+  },
+  "checks": {
+    "freshPerRemovalStatusHEADBranchReachabilityAndIgnoredFiles": true,
+    "packageChecksumsAndSourceRecipeCompared": true,
+    "gitFsckConnectivityOnlyPassed": true,
+    "noPrunableOrLockedEntriesObserved": true,
+    "retainedFileCountAndSizePreservedExceptOwnDocs": true,
+    "saveMetadataEntriesPreserved": 3,
+    "saveContentRead": false,
+    "browserStorageAccessed": false,
+    "TABLE3FileHashesPreserved": true,
+    "cacheAndOriginalHashesPreserved": true,
+    "noGameTestsRebuildsExtractionsDeployTagRelease": true,
+    "unanchoredOrigHeadObjectResolved": false
+  },
+  "consumerReview": {
+    "retainedToolAndArtFileCopiesRead": 55041,
+    "uniqueContents": 1789,
+    "literalAbsolutePathHits": 0,
+    "otherAgentOrServerProcessesStopped": 0
+  },
+  "frozenPages": {
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "testVersion": "mq02-test-42bd59e",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "namespace": "arena:m01:save-v1",
+    "debugEnabled": false
+  },
+  "auditFiles": {
+    "inventory-before.json": "eb700765dbe8c9183b010a90573328b96c25a9166acd5faf6061a0859a455a03",
+    "inventory-final-plan.json": "ebf2b28ca67dc3760062290b1964a721242779552f4a29d06b5cc5ab4af98f12",
+    "manifest-plan.json": "5ace150062cfa544a35c0049400e4311454467919ebf10de8263b01b0a61eb1f",
+    "refs-before.json": "dc13f8e0b5fc103e7877e0a31440c7dbae8c84c9e0a537e6c4cc5301027dee83",
+    "refs-after-cleanup.json": "dc13f8e0b5fc103e7877e0a31440c7dbae8c84c9e0a537e6c4cc5301027dee83",
+    "package-review.json": "7aeeb8ebf15099e63f445965633c08dce31ea7013602d6f5c967d10b0bc9da14",
+    "consumer-path-review.json": "d351c0a6643e5b10d859fdea22b686f6ca6d02a4c687f133beb52bb724b76020",
+    "git-metadata-review.json": "1ded18e1dbcadc1371ef4dbd2b02b9ebd78aad47f91d4e4489e3eaf0652303d2",
+    "approved-plan.json": "c31d8d1dd8a99a502418c3389003d4d369a4b23a2f9925ef59fb9590c938c5ec",
+    "cleanup-results.json": "f8336767bc58c8c6cd58186a76e8d840f7924dabde5eddc18604e077b9912ebd",
+    "cleanup-journal.jsonl": "192bf8077df5bacd20ffe0bdad999ddc5850b5481adeed7e6b52b47d85e9a119",
+    "after-cleanup.json": "0e342a00dd5241fac029f9e4e1ba80a3ed3c9d733a8a1b53e5642003c6260018"
+  },
+  "worktrees": [
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena",
+      "category": "trabalho_ativo",
+      "HEAD": "5e340caa1f2ab7ed593ac2bbf0abbd3f957b7b91",
+      "branch": "refs/heads/feature/m02-integracao-qualidade-claude",
+      "preservationOrRemovalCondition": "Canonical repository/cache and other nested worktrees; never removed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-integracao-qualidade-claude",
+      "approxGiB": 4.618,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "dist": 4544,
+        "doc": 154,
+        "save": 3,
+        "tmp": 8015,
+        "tools": 25
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\ajuda-inventario\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "423f55033fc1c9c17d9f897d15a3b79ee95289e0",
+      "branch": "refs/heads/feature/qualidade-ajuda-inventario",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-ajuda-inventario",
+      "approxGiB": 1.337,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\consulta-habilidades\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "4b6194fa68303bdf4c0fdda02849379a655792a5",
+      "branch": "refs/heads/feature/qualidade-consulta-habilidades",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-consulta-habilidades",
+      "approxGiB": 1.204,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\m02-fang-geometria\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "159c9e2853b93398cb20cb02f40fd258465f0a4a",
+      "branch": "refs/heads/feature/m02-fang-geometria-restante",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.26,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 14
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\m02-favoritos-adagas\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "a2bf25259517d5a80e7d2d1939e38f4eecbf8931",
+      "branch": "refs/heads/feature/m02-favoritos-adagas-pages",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "",
+      "approxGiB": 1.301,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 71
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\m02-favoritos-pages\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "d976d655c233321d654b989bdb1aec4c8459406c",
+      "branch": null,
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.315,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "dist": 515,
+        "tmp": 1
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\m02-quality-pages\\Arena",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "205e472cae9f146af6514963b0601e26d232774b",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.277,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 515
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\m02-quatro-testes\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "10a6df84f3bc603465a04024b09c0e8a40da924f",
+      "branch": "refs/heads/feature/m02-integracao-quatro-testes",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.263,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 32
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\m02-validadores-pesquisa\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "9bf262f2d410200f5e8f562cd8b3daf590fc74e6",
+      "branch": "refs/heads/feature/m02-integracao-validadores-pesquisa",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.257,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 2
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell-dungeon-39\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "e80cc95a3a38c106b913a0a58e5f47a82be75630",
+      "branch": "refs/heads/feature/opcional-hammerfell-dungeon-39",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell-dungeon-39",
+      "approxGiB": 1.267,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-coluna\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "3c5ea8cb154aa9d55369db51eb9f97316621fb8a",
+      "branch": "refs/heads/feature/opcional-hammerfell39-coluna",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-coluna",
+      "approxGiB": 1.274,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-dano-magico\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "e057d533b09704f8c15e0540d97a776b55362616",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-dano-magico",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-dano-magico",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-defensivas\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "adb86c57059b859430ada9e41676ea68f1238e41",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-magias-defensivas",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-magias-defensivas",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-defesas-save\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "32496562cfa0b7a2d44962f19f0b2f57d05e9fa1",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-defesas-save",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-defesas-save",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-estados\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "f4d8ec5d1d178d55a90007147888fba8624d70e5",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-estados",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-estados",
+      "approxGiB": 1.272,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-magias\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "b64ea7cd3917e0676d5b9bffbfce4e1ad433303e",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-magias",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-magias",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-pesquisa\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "5d7a847322162015eb59937838396e9a97c76329",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-pesquisa",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-pesquisa",
+      "approxGiB": 1.273,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 113
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-mage-recuperacao\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "9467eb2b8dead663aace8034a1adf1d06806854a",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-recuperacao-magia",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-recuperacao-magia",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-piso-rfloorc2\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "b388ec801423bcee75032284c90f2244dec5bc34",
+      "branch": "refs/heads/feature/opcional-hammerfell39-piso-rfloorc2",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-piso-rfloorc2",
+      "approxGiB": 1.276,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-roots1\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "671baaaf4cb4e24221a8fac5b488fd4fd5281d75",
+      "branch": "refs/heads/feature/opcional-hammerfell39-roots1",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-roots1",
+      "approxGiB": 1.275,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-roots2\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "66c2587be28fc682bc27d9a2b7748f1eceee8173",
+      "branch": "refs/heads/feature/opcional-hammerfell39-roots2",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-roots2",
+      "approxGiB": 1.275,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-saida-stairup\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "d133ad1bd6c024b670f69b16891dc7dc46c33210",
+      "branch": "refs/heads/feature/opcional-hammerfell39-saida-stairup",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-saida-stairup",
+      "approxGiB": 1.275,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-spellsword-alinhamento\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "248cf16c623e165d14689d842e6df37dd8429ea8",
+      "branch": "refs/heads/feature/opcional-hammerfell39-spellsword-alinhamento",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-alinhamento",
+      "approxGiB": 1.322,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-hammerfell39-spellsword-arma\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "97e21e4d3d84bc0b1ec5b9056796339ab4080f38",
+      "branch": "refs/heads/feature/opcional-hammerfell39-spellsword-arma",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-arma",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-humanos-extracao-camadas\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "f5bb37f82e59c59e9fd42a362bf301d5f9b54a98",
+      "branch": "refs/heads/feature/opcional-referencia-humanos-extracao-camadas",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-referencia-humanos-extracao-camadas",
+      "approxGiB": 1.322,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 36
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-mage-consolidacao\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "d6e87ad60e44b480bf4a0c320e7930b69464f8b2",
+      "branch": "refs/heads/feature/opcional-referencia-mage-consolidacao",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-referencia-mage-consolidacao",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-referencia-humanos\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "63846223b71f61ddf75530151aae7310c5e34c05",
+      "branch": "refs/heads/feature/opcional-referencia-humanos-mage-spellsword",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-referencia-humanos-mage-spellsword",
+      "approxGiB": 1.273,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-chn\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "aab9461d070cd28479d3fd00e11686f44909373b",
+      "branch": "refs/heads/feature/opcional-referencia-spellsword-extracao-chn",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-referencia-spellsword-extracao-chn",
+      "approxGiB": 1.322,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 72
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\opcional-spellsword-extracao-ltr\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "22096f27e5aaf15e6502ea93d7ebeaaa24982eb1",
+      "branch": "refs/heads/feature/opcional-referencia-spellsword-extracao-ltr",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-referencia-spellsword-extracao-ltr",
+      "approxGiB": 1.322,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 72
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-analise-menu\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "e25e9a51cb69e57da6bacba558a35d82ccbd521c",
+      "branch": "refs/heads/feature/qualidade-analise-menu",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-analise-menu",
+      "approxGiB": 1.204,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 12
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-aranha-geracoes\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "899b71a77cdd940ae0baa44f8945f84d47a30c97",
+      "branch": "refs/heads/feature/qualidade-aranha-geracoes",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-aranha-geracoes",
+      "approxGiB": 1.224,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-arma-maos\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "98b6588dbcba7ca71b873ece249759fa6c2a2ea6",
+      "branch": "refs/heads/feature/qualidade-arma-maos",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-arma-maos",
+      "approxGiB": 1.242,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-auditoria-rihad\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "77b985f4ee4ccb650d60685e822fdfcde86f7e48",
+      "branch": "refs/heads/feature/qualidade-auditoria-rihad",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-auditoria-rihad",
+      "approxGiB": 1.326,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-avisos-quests\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "be5cd5f52730eb154e8636b6fd609b92a4e44853",
+      "branch": "refs/heads/feature/qualidade-avisos-quests",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-avisos-quests",
+      "approxGiB": 1.204,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-blocos-narrativos\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "d7d974ed5b5b0c9afe9a691300fa09368505bbaf",
+      "branch": "refs/heads/feature/qualidade-blocos-narrativos",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-blocos-narrativos",
+      "approxGiB": 1.22,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-composicao-narrativa\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "e57055d7a3852e6a2ab021c80f0b2c7c4add9af5",
+      "branch": "refs/heads/feature/qualidade-composicao-narrativa",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-composicao-narrativa",
+      "approxGiB": 1.224,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-contraste-pisos-stonekeep\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "a02ccb45265eafd5329fa37655f9c5fefc1135b8",
+      "branch": "refs/heads/feature/qualidade-contraste-pisos-stonekeep",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-contraste-pisos-stonekeep",
+      "approxGiB": 1.221,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-destaque-loot\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "ebcca51b75c3b13decfbc29eb3691006893755e4",
+      "branch": "refs/heads/feature/qualidade-destaque-loot",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-destaque-loot",
+      "approxGiB": 1.204,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-diagnostico-menus\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "97b70e58936652d537c4546324d1425cf82bdd7c",
+      "branch": "refs/heads/feature/qualidade-diagnostico-menus",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-diagnostico-menus",
+      "approxGiB": 1.325,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-equipamentos\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "992749c1fdd0fc4f9cc2395075caa59b647c7c0b",
+      "branch": "refs/heads/feature/qualidade-comparacao-equipamentos",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-comparacao-equipamentos",
+      "approxGiB": 1.209,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-estado-operacional\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "7227130be135b9d709f86b70322e6e4eea72d6ee",
+      "branch": "refs/heads/feature/qualidade-estado-operacional",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-estado-operacional",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-estocada-adaga\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "bf4d794f4ca0a260159529067c046c7603e59a63",
+      "branch": "refs/heads/feature/qualidade-estocada-adaga",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-estocada-adaga",
+      "approxGiB": 1.231,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-estudo-comercio\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "9b0b0e42163b374b5dc1423da621f7c62b0e45a3",
+      "branch": "refs/heads/feature/qualidade-estudo-compra-venda",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-estudo-compra-venda",
+      "approxGiB": 1.325,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-estudo-diario\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "0c9a2353a83d3746e032b7f221010eef34b1fab0",
+      "branch": "refs/heads/feature/qualidade-estudo-diario",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-estudo-diario",
+      "approxGiB": 1.325,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-estudo-grimorio\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "788d8509fd9bbc7ffda233c518f2dfc7252c523e",
+      "branch": "refs/heads/feature/qualidade-estudo-grimorio",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-estudo-grimorio",
+      "approxGiB": 1.325,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 7
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-estudo-mapas-viagem\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "b00c97fa5e4f796622797be38cd57bd603f042eb",
+      "branch": "refs/heads/feature/qualidade-estudo-mapas-viagem",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-estudo-mapas-viagem",
+      "approxGiB": 1.325,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 7
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-favoritos-atalhos\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "d70072285114e1ab64b5852f6090b0242a55c70f",
+      "branch": "refs/heads/feature/qualidade-favoritos-atalhos",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-favoritos-atalhos",
+      "approxGiB": 1.221,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-fundo-batalha-imperial\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "f4eaa8ef4dee21c9b75774fc2b08d1683a7941d7",
+      "branch": "refs/heads/feature/qualidade-fundo-batalha-imperial",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-fundo-batalha-imperial",
+      "approxGiB": 1.21,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-janela-desktop\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "89af1812514fce29b591a8a8f988f5c7850f90a7",
+      "branch": "refs/heads/feature/qualidade-janela-desktop",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-janela-desktop",
+      "approxGiB": 1.222,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-mapa-mundial-selecao\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "b32de9eb5ec68d6d954798f2f899488b27b5898e",
+      "branch": "refs/heads/feature/qualidade-mapa-mundial-selecao",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "approxGiB": 1.327,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-materiais-rihad\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "c9714124df9c0822a7aca7a4df26fef8831987b0",
+      "branch": "refs/heads/feature/qualidade-materiais-rihad",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-materiais-rihad",
+      "approxGiB": 1.328,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-paleta-menus\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "9d36e340a8f7603604b48b79f4825f4d26add9c8",
+      "branch": "refs/heads/feature/qualidade-paleta-menus",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-paleta-menus",
+      "approxGiB": 1.222,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-pesquisa-fang-lair\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "791cf4ea1abc5e99fa91e735c13662d1ee253ca7",
+      "branch": "refs/heads/feature/qualidade-pesquisa-fang-lair",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-pesquisa-fang-lair",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-porta-inicial-shift-gate\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "db6f1e13aed2cc41f29cdfb78ece0f75922f154d",
+      "branch": "refs/heads/feature/qualidade-porta-inicial-shift-gate",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-porta-inicial-shift-gate",
+      "approxGiB": 1.227,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-porta-lateral\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "4b29bcd7fc0137af6dd7343990b3f572086a84fe",
+      "branch": "refs/heads/feature/qualidade-porta-lateral",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-porta-lateral",
+      "approxGiB": 1.222,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-prototipo-menu\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "529350a274c5dedddb8ada58397c13951e985475",
+      "branch": "refs/heads/feature/qualidade-prototipo-menu",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-prototipo-menu",
+      "approxGiB": 1.221,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-ref05-dados-originais\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "f3cbe74308af30f1909489bf7e106315b4f2697c",
+      "branch": "refs/heads/feature/qualidade-ref05-dados-originais",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-ref05-dados-originais",
+      "approxGiB": 1.26,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-ref05-drops-ghoul\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "ff49d02d21e7116d3148b66d922c54dd1a036b81",
+      "branch": "refs/heads/feature/qualidade-ref05-drops-ghoul",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-ref05-drops-ghoul",
+      "approxGiB": 1.26,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-ref05-drops-lobo\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "ebd1a8aeb12cf747ef209bdcf635dc0ebcae1b60",
+      "branch": "refs/heads/feature/qualidade-ref05-drops-lobo",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-ref05-drops-lobo",
+      "approxGiB": 1.26,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-ref05-drops-orc\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "e454165d358fcfc5b7aa271915f957f56bd99ae7",
+      "branch": "refs/heads/feature/qualidade-ref05-drops-orc",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-ref05-drops-orc",
+      "approxGiB": 1.26,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-retratos-raciais\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "bdc36277680a7c99dc20addd9cd96388f250b2d7",
+      "branch": "refs/heads/feature/qualidade-retratos-raciais",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-retratos-raciais",
+      "approxGiB": 1.222,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-revisao-loot\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "a9bb28db682a501d2858e84dc4f83f36a81c87d6",
+      "branch": "refs/heads/feature/qualidade-revisao-loot",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-revisao-loot",
+      "approxGiB": 1.221,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-rihad-placas\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "9602f91f26d247da50f1c900bc749d84adafa381",
+      "branch": "refs/heads/feature/qualidade-rihad-placas",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-rihad-placas",
+      "approxGiB": 1.328,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-rihad-portao-palmeiras\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "8b02a6a591f36626b741ca9e109534b1436faf02",
+      "branch": "refs/heads/feature/qualidade-rihad-portao-palmeiras",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-rihad-portao-palmeiras",
+      "approxGiB": 1.326,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-tela-atributos\\Arena",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "ff3fece121ab4b85a2b91ec95aacf8da9e68dafd",
+      "branch": "refs/heads/feature/qualidade-tela-atributos",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-tela-atributos",
+      "approxGiB": 1.205,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 20
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-teste-grupos-locais\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "a515162338ebf9182d4582873243749815090af7",
+      "branch": "refs/heads/feature/qualidade-teste-grupos-locais",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-teste-grupos-locais",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-teste-habilidades\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "5066931076b760feebe203cc6415ea7cf45b4be3",
+      "branch": "refs/heads/feature/qualidade-teste-habilidades",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-teste-habilidades",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-teste-inventario\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "1bd0393c0c7e38f394bc4dbb6d19b71b096c7ef9",
+      "branch": "refs/heads/feature/qualidade-teste-inventario",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-teste-inventario",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-teste-persistencia\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "61464191d43ec6b0120466f39bc9faeb12285499",
+      "branch": "refs/heads/feature/qualidade-teste-persistencia",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-teste-persistencia",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-titulo-modernizacao\\Arena",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "ab30ecaebc568d8de5997cddc8c3533c8834b725",
+      "branch": "refs/heads/feature/qualidade-titulo-modernizacao",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/qualidade-titulo-modernizacao",
+      "approxGiB": 1.223,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-transicao-descanso\\Arena",
+      "category": "trabalho_ativo",
+      "HEAD": "2dd57bd4dc27c81628a3d0f1e81bf896554e9d93",
+      "branch": "refs/heads/feature/qualidade-transicao-descanso",
+      "preservationOrRemovalCondition": "Tracked changes, untracked unique files or unavailable status; preserve all",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-transicao-descanso",
+      "approxGiB": 1.205,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 6
+      }
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\qualidade-validadores\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "d6e017209f111cdccef77e47b7c1f153eb38c1b4",
+      "branch": "refs/heads/feature/qualidade-validadores",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-validadores",
+      "approxGiB": 1.257,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "C:\\Users\\hplea\\.codex\\worktrees\\roteiro-avaliacao-qualidade\\Arena",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "404818bd19bb6f26b210cf4c79cd4d0dc2c28d16",
+      "branch": "refs/heads/feature/qualidade-roteiro-avaliacao",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/qualidade-roteiro-avaliacao",
+      "approxGiB": 1.203,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m01-delivery-source",
+      "category": "metadados_git_unicos_a_preservar",
+      "HEAD": "e407a69193e168c6c1a160ab5809b1781b4a6478",
+      "branch": null,
+      "preservationOrRemovalCondition": "Local worktree config or reflog commits outside permanent refs; preserve without changing history",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.071,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "dist": 322
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\m02-tilesets\\fang-stage",
+      "category": "metadados_git_unicos_a_preservar",
+      "HEAD": "fd2b382cb79b24d24ae6cdbcc5988adc38198f87",
+      "branch": "refs/heads/feature/m02-fang-atlas",
+      "preservationOrRemovalCondition": "Local worktree config or reflog commits outside permanent refs; preserve without changing history",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "",
+      "approxGiB": 0.812,
+      "outcome": "preserved",
+      "ignoredGroups": {},
+      "unanchoredOrigHeadIdentifier": [
+        "e6ebdfda8ff240456c808a9f52c96a4f86cbeb02"
+      ],
+      "objectAvailability": "git cat-file -t did not resolve this ORIG_HEAD identifier in post-cleanup check; checkout and pointer retained, no recovery/prune attempted"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-fang-ilha-7798d59",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "7798d59081993cda97c7fae948c86c2c4243eb3f",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.031,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 455
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-fang-oeste-d4f1d40",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "d4f1d400f5e2d9a2f5f106900e5cc0eb1ab1fce1",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.02,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 450
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-fang-primeiro-d783e99",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "d783e99ad8b4fb50968da8d3a1acb3153fee5ea9",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.028,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 450
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-gate-level2",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "42e36b0ecf7dc391179ea55449b89fa626d1e9ef",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.901,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 409
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-hammerfell-d04cc5a",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "d04cc5a8a65ca18796dd196dfd097faf4e4aaf7d",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.93,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 434
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-inn-0d8f209",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "0d8f2095257ca5e5f4ffd2cbdb3f140d493b61a3",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.867,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 393
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-m02-cenario-2c53bd0",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "2c53bd0dc55a5f7e67a0587618ff0060766b3700",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.909,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 416
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-mq02-0bbc74c",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "0bbc74ccb2889bf33ced31dcca13e92742e3964c",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.862,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 391
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-mq02-assets-01f9915",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "01f9915657329d47c922a1d1c78583bb625d3698",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.899,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 409
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-mq02-package-check",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "f78de8d3e4c138c9eacf00c622e1721940b79781",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.848,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 387
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-normalization-check",
+      "category": "trabalho_ativo",
+      "HEAD": "e407a69193e168c6c1a160ab5809b1781b4a6478",
+      "branch": null,
+      "preservationOrRemovalCondition": "Tracked changes, untracked unique files or unavailable status; preserve all",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.004,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-npc-dialogues-a38f390",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "a38f39082fb0a0f535c495ffd3158128b9079891",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.954,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 441
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-policy-rc1-check",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "e407a69193e168c6c1a160ab5809b1781b4a6478",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.636,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 322
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rc1-infra",
+      "category": "trabalho_ativo",
+      "HEAD": "251fa95c99e36a1b1c72106fb80028c3755e9d63",
+      "branch": "refs/heads/main",
+      "preservationOrRemovalCondition": "Main integration checkout required by current Git Flow",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/main",
+      "approxGiB": 1.439,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "dist": 515
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-architecture-93adf9a",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "93adf9a730a258e17604a19b7b79f67a2198bb8d",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.069,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 900
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-decor-bcf3d3c",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "bcf3d3c63d1b0536860af1a4c5b52d02ddd82411",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.966,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 444
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-decor-fcd6601",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "fcd66011e448637d5f10ea9a5008b0802da0d672",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.938,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 436
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-directions-3234adc",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "3234adc4b06b9ea7d90a23d7c6bb0e1bf9b790d4",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.96,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 443
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-ec6ad3c",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "ec6ad3c3aec7a69937f1d23605b592b5f8599d51",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.863,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 391
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-fonte-3070ee2",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "3070ee2c078d1515c2b8c4e1202b02a8fbc24063",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.972,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 444
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-fonte-3070ee2-lf-recipe",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "3070ee2c078d1515c2b8c4e1202b02a8fbc24063",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.972,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 444
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-interiors-1339e2a",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "1339e2aa07a9b04282509e84b97c43c7c7c1f30d",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.873,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 395
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-lateral-3741159",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "37411592b0cdd1f34f874e5d89ad6cf93e9019c0",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.951,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 439
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-progression",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "2f3686e9bb3a4b039216e8a3b3711ef6554f5a44",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.9,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 409
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-rihad-short-64f727b",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "64f727b258c2f7c0aa1ae733659afad9137f0ada",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.962,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 443
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\pages-world-7597fd7",
+      "category": "previa_build_reproduzivel",
+      "HEAD": "7597fd7de672132c866947a961ea335b5e874264",
+      "branch": null,
+      "preservationOrRemovalCondition": "Clean published source checkout; ignored content exclusively verified package inventories, matching tracked source/recipe and declared profile; no consumer observed",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 0.912,
+      "outcome": "removed",
+      "ignoredGroups": {
+        "dist": 418
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\hammerfell39-visuais-combinados",
+      "category": "proposta_pendente",
+      "HEAD": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+      "branch": "refs/heads/review/hammerfell39-visuais-combinados",
+      "preservationOrRemovalCondition": "Explicit pending visual evaluation; preserve checkout and artifacts",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "approxGiB": 1.294,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 2
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-ajuda-inventario",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "f906f88f002fcdc1b8ec4db8b99cfb39bb7e5e45",
+      "branch": "refs/heads/feature/integracao-ajuda-inventario",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.355,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 99
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-diario-mq02-textos",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "fcf1d6d164acdb7bc791919ba942b350c667ec6a",
+      "branch": "refs/heads/feature/integracao-diario-mq02-textos",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.327,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 6
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-documental-mage-consolidacao",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "6cba9e5ca58686b3b1fbdd57454ffd0299a87c53",
+      "branch": "refs/heads/feature/integracao-documental-mage-consolidacao",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-documental-mage-consolidacao",
+      "approxGiB": 1.322,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-hammerfell-dungeon39",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "3dac4a26f2e5bc8683d74d1e8ddc93a182dc05bc",
+      "branch": "refs/heads/feature/integracao-hammerfell-dungeon39",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-hammerfell-dungeon39",
+      "approxGiB": 1.273,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-hammerfell39-mage",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "fd1fe0c911b2e4c0ec4f285b67dd0ee6cf23f664",
+      "branch": "refs/heads/feature/integracao-hammerfell39-mage",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-hammerfell39-mage",
+      "approxGiB": 1.321,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-materiais-rihad",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "79d7f686f5ba9d84194384bbcb825398284433ae",
+      "branch": "refs/heads/feature/integracao-materiais-rihad",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.343,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 42
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-pesquisas-mage-humanos",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "3033f6504f9dbbc15e1d5b2a6f12ce3d13df13ed",
+      "branch": "refs/heads/feature/integracao-pesquisas-mage-humanos",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-pesquisas-mage-humanos",
+      "approxGiB": 1.273,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 2
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-referencia-camadas-humanas",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "f2555275ed046bb336b700bc5e6009a824eac626",
+      "branch": "refs/heads/feature/integracao-referencia-camadas-humanas",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-referencia-camadas-humanas",
+      "approxGiB": 1.322,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 78
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-referencia-chn",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "0ebc0c5f2cd763557278a929effb9f229c0bc318",
+      "branch": "refs/heads/feature/integracao-referencia-chn",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-referencia-chn",
+      "approxGiB": 1.338,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 225
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-referencia-ltr",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "904bb07e5dc876b301e259b95d791bd43e714d2a",
+      "branch": "refs/heads/feature/integracao-referencia-ltr",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/integracao-referencia-ltr",
+      "approxGiB": 1.322,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 228
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-rihad-placas",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "8a0c284cdbcd2f584382bae86552a4e252772d1f",
+      "branch": "refs/heads/feature/integracao-rihad-placas",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.33,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 25
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-rihad-portao-palmeiras",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "64868bd9e5084949e74c0a05f3cd0cbb1b275a24",
+      "branch": "refs/heads/feature/integracao-rihad-portao-palmeiras",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.327,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 20
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\integracao-spellsword-alinhamento-docs",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "afbffbfc6f49b9bde65376e064bcf39e6922f9c8",
+      "branch": "refs/heads/feature/integracao-spellsword-alinhamento-docs",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.325,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-fang-ramo-seco-norte",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "a97a885c0b4692e77824b5cdb1ff88f56fb9e715",
+      "branch": "refs/heads/feature/m02-fang-ramo-seco-norte",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-fang-ramo-seco-norte",
+      "approxGiB": 1.273,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-fang-ramo-seco-sul",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "f3f70706249401d9a973dcbb357988f93e6f8290",
+      "branch": "refs/heads/feature/m02-fang-ramo-seco-sul",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-fang-ramo-seco-sul",
+      "approxGiB": 1.273,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 3
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-pesquisas-drops",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "71ab13e4277f20fd3d842329db162416c34d44b5",
+      "branch": "refs/heads/feature/m02-integracao-pesquisas-drops",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.26,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 7
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-ref05-evidencias",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "9e125054fec66f5eeaee31e1270e05740fa29cde",
+      "branch": "refs/heads/feature/m02-ref05-evidencias-originais",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.26,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 13
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-a1-diagnostico",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "541c59a5aef04507dd65fe86984d19d64b7b12c3",
+      "branch": "refs/heads/feature/m02-stonekeep-a1-diagnostico",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.325,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-a1-observacao-original",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "642baad1e742c4f1682093eb95c20dde2a06064b",
+      "branch": "refs/heads/feature/m02-stonekeep-a1-observacao-original",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.367,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 151
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-a3-tesouros",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "42f9e83e3ef713fd535a3f05da5b9328f9c4ba07",
+      "branch": "refs/heads/feature/m02-stonekeep-a3-tesouros",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.26,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 1
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-bagagens",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "6354ab921a47cabd636fab0f6c8b3f4666c3027e",
+      "branch": "refs/heads/feature/m02-stonekeep-bagagens",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-bagagens",
+      "approxGiB": 1.351,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-barris",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "aaa4d80eb595bf5662e54aa72873b54b450d1f41",
+      "branch": "refs/heads/feature/m02-stonekeep-barris",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-barris",
+      "approxGiB": 1.349,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-chave-diagnostico",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "839a274baea894fb733415e8b9cabbfa9d2c8f0f",
+      "branch": "refs/heads/feature/m02-stonekeep-chave-diagnostico",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.325,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 2
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-chave-opcional",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "0dd1f9fb5c31e700a93f89ce426e90cb1e38aeb1",
+      "branch": "refs/heads/feature/m02-stonekeep-chave-opcional",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-chave-opcional",
+      "approxGiB": 1.339,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-chave-regra-original",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "f151bc1eba8aab3b935ef8ca48822db95a96acab",
+      "branch": "refs/heads/feature/m02-stonekeep-chave-regra-original",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.333,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 146
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-refugio-5060",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "ea1bd7e09dcfc9cd12dd0b44531e6fdafd35ce28",
+      "branch": "refs/heads/feature/m02-stonekeep-refugio-5060",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 1.26,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 3
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-residuais",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "16afcb8969471caf3a0cda2d020d8d1276d6ecb2",
+      "branch": "refs/heads/feature/m02-stonekeep-residuais",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-residuais",
+      "approxGiB": 1.34,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-revisao-residual",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "2852be54669d05628ffa12a8e68c7bc1e880f176",
+      "branch": "refs/heads/feature/m02-stonekeep-revisao-residual",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-revisao-residual",
+      "approxGiB": 1.344,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-table1-amostra",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "fb9a9f8500b3011ba92e994d64f65b204b7c78a1",
+      "branch": "refs/heads/feature/m02-stonekeep-table1-amostra",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-table1-amostra",
+      "approxGiB": 1.354,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 5
+      },
+      "classificationDetail": "Approved image/contract sources, masters/prototype retained as reference; not a newly pending image approval"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-table1-campanha",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "a6aad38f4074821aa139e8f3acb553fb8fc1da8f",
+      "branch": "refs/heads/feature/m02-stonekeep-table1-campanha",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-table1-campanha",
+      "approxGiB": 1.38,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-table1-prototipo",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "fb5a632e0d96892a545e41b201ef18ea3b4565a9",
+      "branch": "refs/heads/feature/m02-stonekeep-table1-prototipo",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-table1-prototipo",
+      "approxGiB": 1.358,
+      "outcome": "preserved",
+      "ignoredGroups": {},
+      "classificationDetail": "Approved image/contract sources, masters/prototype retained as reference; not a newly pending image approval"
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-table3-amostra",
+      "category": "proposta_pendente",
+      "HEAD": "8a808481998227d85b3487c8d21c13049c77cfe3",
+      "branch": "refs/heads/feature/m02-stonekeep-table3-amostra",
+      "preservationOrRemovalCondition": "Explicit pending visual evaluation; preserve checkout and artifacts",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-table3-amostra",
+      "approxGiB": 1.383,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-tochas-restantes",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "014a6151b619c5edca29910f0d72238e0c4168f6",
+      "branch": "refs/heads/feature/m02-stonekeep-tochas-restantes",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-tochas-restantes",
+      "approxGiB": 1.344,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-volume-aquatico-6726",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "340bbeb997cf81330cb55a15929e4e39606c707b",
+      "branch": "refs/heads/feature/m02-stonekeep-volume-aquatico-6726",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-volume-aquatico-6726",
+      "approxGiB": 1.339,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\m02-stonekeep-volume-seco-1579",
+      "category": "entrega_concluida_integrada",
+      "HEAD": "01a50d29ee6305fd1015966b04313902fbc0dd4b",
+      "branch": "refs/heads/feature/m02-stonekeep-volume-seco-1579",
+      "preservationOrRemovalCondition": "Clean checkout, no ignored/untracked content, HEAD retained by published permanent refs",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/m02-stonekeep-volume-seco-1579",
+      "approxGiB": 1.339,
+      "outcome": "removed",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-amostra-v01",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "0eb7f7e4300033609ee0944932a33d7586fa74f6",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-amostra",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-amostra",
+      "approxGiB": 1.276,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 3
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-ataque-cajado-v01",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "75115c069f3ca87c0b896949b7440cf98a0ee2f3",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-ataque-cajado",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-ataque-cajado",
+      "approxGiB": 1.296,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4,
+        "tools": 2
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-caminhada-v01",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "a8ad2fb497c1f01eb08e776db93b9128866e9cf5",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-caminhada",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-caminhada",
+      "approxGiB": 1.288,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 1,
+        "tools": 1
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-conjuracao-v01",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "a95c3673550be0c00c20300090a16ce9f9a968c9",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-conjuracao",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-conjuracao",
+      "approxGiB": 1.299,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4,
+        "tools": 2
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-dano-v01",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "ff04d69ebddfd2d8143fb4383388cfb84c8c8ce2",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-dano",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-dano",
+      "approxGiB": 1.303,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4,
+        "tools": 1
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mage-queda-v01",
+      "category": "cache_referencia_ou_conteudo_a_classificar",
+      "HEAD": "aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6",
+      "branch": "refs/heads/feature/opcional-hammerfell39-mage-queda",
+      "preservationOrRemovalCondition": "Ignored content requires individual review; not presumed disposable",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-mage-queda",
+      "approxGiB": 1.315,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 5,
+        "tools": 1
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\manutencao-armazenamento-local",
+      "category": "trabalho_ativo",
+      "HEAD": "3dd1621ad7574705bbaa979f5f827217baa8e761",
+      "branch": "refs/heads/feature/manutencao-armazenamento-local",
+      "preservationOrRemovalCondition": "Own sparse documentation checkout for this maintenance",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/develop",
+      "approxGiB": 0.0,
+      "outcome": "preserved",
+      "ignoredGroups": {}
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mq02-preview-42bd59e",
+      "category": "previa_congelada_necessaria",
+      "HEAD": "8ac7fd89377d1b45ca22c1544d3be2cfca721092",
+      "branch": "refs/heads/feature/mq02-preview-42bd59e",
+      "preservationOrRemovalCondition": "Frozen Pages source/infrastructure retained for reproducibility",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": "refs/remotes/origin/main",
+      "approxGiB": 1.378,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 557
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\mq02-preview-source-42bd59e",
+      "category": "previa_congelada_necessaria",
+      "HEAD": "42bd59eeae94b13a634d9976557a75d0b357252f",
+      "branch": null,
+      "preservationOrRemovalCondition": "Frozen Pages source/infrastructure retained for reproducibility",
+      "published": true,
+      "integratedDevelop": true,
+      "upstream": null,
+      "approxGiB": 1.381,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "dist": 526
+      }
+    },
+    {
+      "path": "D:\\RPG Maker MV\\Projects\\Arena-worktrees\\spellsword-v02",
+      "category": "proposta_ou_trabalho_nao_integrado",
+      "HEAD": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+      "branch": "refs/heads/feature/opcional-hammerfell39-spellsword-v02",
+      "preservationOrRemovalCondition": "Not ancestor of current develop; no automatic retirement",
+      "published": true,
+      "integratedDevelop": false,
+      "upstream": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+      "approxGiB": 1.277,
+      "outcome": "preserved",
+      "ignoredGroups": {
+        "tmp": 4
+      }
+    }
+  ]
+}
