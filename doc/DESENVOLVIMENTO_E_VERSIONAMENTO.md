@@ -24,6 +24,29 @@ Quando o responsável autorizar a integração de etapas dependentes, reunir o t
 
 A partir de M02-03E2, integrar cada trecho jogável à campanha. Promover trechos com verificações essenciais aprovadas de feature para develop e depois para main por branch de estabilização. Avaliar trechos independentes separadamente quando outro estiver bloqueado. Registrar o alcance técnico, ressalvas e teste manual pendente. Tag, release pública e Pages seguem em etapas próprias.
 
+## Worktrees, saídas temporárias e retenção — diretiva de 29/12/2026
+
+Worktree é ambiente temporário de execução, não substitui branch, mestre de arte, referência ou evidência. Ao encerrar uma entrega, registrar branch/commit e retirar o checkout quando estiver limpo, publicado, integrado e sem conteúdo único necessário. Preservar branches, tags, commits e histórico; a retirada da cópia não autoriza apagá-los. Propostas pendentes e trabalhos ativos permanecem protegidos, mesmo com o agente pausado. Testes manuais adiados não equivalem a aprovação.
+
+Antes da retirada, conferir HEAD/branch/upstream, publicação e referências permanentes, alterações rastreadas, arquivos não rastreados **e ignorados**, configurações próprias, reflogs/ORIG_HEAD, consumidores e tamanho. Para detached, comprovar que o HEAD continua alcançável por referência preservada. Não eliminar um reflog com commits sem outra referência permanente. Se houver dúvida ou conteúdo único, manter o caso e registrar a dependência, sem impedir a limpeza dos demais casos seguros.
+
+Usar `git worktree remove` para checkouts registrados, sem `--force`, `git clean -fdx`, `reset --hard` ou stash como substituto da inspeção. Não mudar o checkout, mover trabalho ativo ou interromper processos de outro agente. Para pastas comuns, validar o caminho absoluto dentro do escopo autorizado antes de excluir; não seguir links/junctions nem combinar exclusões entre shells. Um manifesto fora das pastas candidatas deve registrar caminho, categoria, HEAD/branch, condição de preservação e tamanho; revalidar o estado antes de cada remoção.
+
+Testes, screenshots e publicações devem reutilizar o ambiente da entrega e uma pasta de saída isolada quando isso bastar. Não criar uma cópia completa por captura ou caso de teste. Quando uma fonte exata exigir checkout separado, usar uma cópia temporária identificada pelo SHA e registrar seu ciclo de retenção. Para mudanças somente documentais, preferir checkout reduzido/sparse, sem copiar assets e dependências desnecessários.
+
+| Conteúdo | Retenção e condição de retirada |
+| --- | --- |
+| Trabalho ativo, alterações locais ou proposta pendente | Preservar até conclusão/decisão explícita; pausa ou idade não autorizam exclusão |
+| Entrega integrada e publicada | Retirar worktree limpa após verificar conteúdo único, referências e consumidores; manter branch/commit/evidências necessárias |
+| Build/export reproduzível | Identificar fonte, ferramenta/receita, perfil, manifesto/checksums e consumidores; retirar cópia redundante após validação, sem apagar a versão de avaliação selecionada |
+| Perfil/fixture de teste | Identificar finalidade e prazo; preservar fixtures necessárias. Saves pessoais e armazenamento do navegador ficam fora da limpeza |
+| Referências, extrações e caches usados | Reutilizar a cópia verificada; não duplicar extrações sem necessidade. Registrar consumidores antes de qualquer migração, atualizar caminhos explicitamente e validar o uso antes de retirar a origem |
+| Evidência autoral ou aprovada | Manter o suficiente para rastrear e reproduzir decisões; não remover evidência única/aprovada por regra automática de idade |
+
+Cada destino temporário deve ter finalidade, fonte/versão, produtor/consumidores, estado de preservação e condição de encerramento identificáveis. `tmp/` ou gitignore não significam descartabilidade. Caches legados como `tmp/original-review`, `tmp/stonekeep-review` e `tmp/warrior` continuam protegidos até migração explícita e validada; não apagar tmp inteira. Ambientes e dependências necessários também permanecem protegidos.
+
+Revisar armazenamento ao fim de cada marco e quando houver crescimento significativo. Esta diretiva não instala limpeza automática destrutiva, agendamento, quota ou expiração de evidências. A manutenção local não altera gameplay, saves, Pages ou o estado de aprovação dos marcos. [Registro da limpeza controlada e exceções](MANUTENCAO_ARMAZENAMENTO_LOCAL.md).
+
 ## Retrospectiva aprovada — 30/10/2026
 
 Regras permanentes autorizadas pelo responsável; esta seção é a fonte do processo, sem decisão de encerramento/release:
