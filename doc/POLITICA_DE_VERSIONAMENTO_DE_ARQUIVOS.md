@@ -1,5 +1,11 @@
 # Avaliação de arquivos para o Git e gitignore
 
+## Vigência operacional — 29/12/2026
+
+O texto de inspeção de 25/10 abaixo permanece como histórico, não como inventário atual: hoje já existem mestres/candidatos em art/ e registros/evidências em doc/ versionados conforme suas entregas. Ignorar temporários no Git **não autoriza apagá-los**. A retirada de worktrees/builds depende da [diretiva vigente de retenção](DESENVOLVIMENTO_E_VERSIONAMENTO.md#worktrees-saídas-temporárias-e-retenção--diretiva-de-29122026), com manifesto, consumidores e preservação de conteúdo único, referências e saves. [Manutenção local realizada](MANUTENCAO_ARMAZENAMENTO_LOCAL.md).
+
+## Inspeção histórica de 25/10/2026
+
 Inspeção em 25/10/2026. Na inspeção inicial não havia .gitignore; posteriormente ele foi aplicado na raiz conforme a proposta aprovada. O Git já rastreia os dados e scripts do projeto; doc/ ainda aparece como não rastreada. A proposta foi aplicada nesta atualização. GITIGNORE_PROPOSTO.txt é mantido como registro da especificação original; .gitignore na raiz é o arquivo efetivo.
 
 ## Recomendações
