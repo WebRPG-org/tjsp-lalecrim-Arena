@@ -2,19 +2,25 @@
 
 Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Na revisão original, cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
 
-## Estado vigente — 32 TABLE1.IMG acrescentadas
+## Estado vigente — cinco TABLE3.IMG acrescentadas
+
+[Tabela das cinco posições e IDs](STONEKEEP_TABLE3_CAMPANHA.md) · [fontes e conectividade](evidencias/stonekeep-table3-campanha/fontes.json) · [verificação focal](evidencias/stonekeep-table3-campanha/resultado.json). Base develop `459ab16`, feature `feature/m02-stonekeep-table3-campanha`. Imagem aprovada em `8a80848` e contrato em `99f23ab`: 144×96, evento visual central, base explícita (x−1,y)/(x,y)/(x+1,y), offset zero. Cinco objetos/15 eventos acrescentados, IDs 924–938, sem ocorrência pendente por encaixe. Sem interação, loot, recompensa ou animação.
+
+Estado residual vigente: **55/194 adereços representados; 139 sem representação específica**. Permanecem 32 TABLE1/64 células com seu contrato 96×96/offset(+24,0), sete tochas, oito barris e três bagagens. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e conteúdos de Fang Lair. Aprovação de imagem/contrato não equivale à avaliação manual integrada; testes manuais e M02-BAL seguem adiados. Não reabre diagnósticos, não inicia outra família, não altera Pages ou propostas separadas.
+
+## Histórico — 32 TABLE1.IMG acrescentadas
 
 [Tabela das 32 posições, IDs das duas células, contrato e capturas](STONEKEEP_TABLE1_CAMPANHA.md) · [conferência original e conectividade](evidencias/stonekeep-table1-campanha/fontes.json) · [verificações focais](evidencias/stonekeep-table1-campanha/resultado.json). Base develop `bded0fc`, feature `feature/m02-stonekeep-table1-campanha`. Imagem aprovada em `fb9a9f8` e contrato em `fb5a632`, preservados: 96×96, ponto lógico no tile oeste, base sólida 2×1, offset (+24,0). São 32 objetos/64 eventos novos, IDs 860–923; nenhuma ocorrência TABLE1 pendente por encaixe. Sem interação, loot, recompensa ou animação.
 
-Estado residual vigente: **50/194 adereços representados; 144 sem representação específica**. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, sete tochas, oito barris, três bagagens, chave/cinco fechaduras/Forçar, pergaminho e MQ02. Conferências locais, hidratação/reparo nas 64 células, saves normais de fixtures controladas e duas reconstruções estão no resultado. Não são saves históricos, testes manuais ou M02-BAL. Imagem/contrato aprovados; avaliação manual integrada continua adiada. Demais propostas/seleção do mapa mundial separadas, Claude pausado, Pages congelado em mq02-test-42bd59e. Stonekeep/M02 continuam abertos; nenhuma outra tarefa iniciada.
+Estado residual naquela entrega: **50/194 adereços representados; 144 sem representação específica**. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, sete tochas, oito barris, três bagagens, chave/cinco fechaduras/Forçar, pergaminho e MQ02. Conferências locais, hidratação/reparo nas 64 células, saves normais de fixtures controladas e duas reconstruções estão no resultado. Não são saves históricos, testes manuais ou M02-BAL. Imagem/contrato aprovados; avaliação manual integrada continua adiada. Demais propostas/seleção do mapa mundial separadas, Claude pausado, Pages congelado em mq02-test-42bd59e. Stonekeep/M02 continuam abertos; nenhuma outra tarefa iniciada.
 
 ### Histórico anterior às mesas
 
 As seções cronológicas abaixo preservam os totais de suas respectivas entregas; o total vigente é o informado acima.
 
-## Estado vigente — três BAGAGE1.IMG acrescentadas
+## Histórico — três BAGAGE1.IMG acrescentadas
 
-Registro histórico anterior às mesas; o estado vigente está na seção TABLE1 acima.
+Registro histórico anterior às mesas; o estado vigente está na seção TABLE3 acima.
 
 Base develop `12ac188`, feature `feature/m02-stonekeep-bagagens`. As três referências BAGAGE1.IMG/flat0 foram conferidas no inventário e em MAP1=0x8000/FLOR=0x600. Posições preservadas, eventos 857–859 anexados pelo cadastro/gerador M02. Agora **18/194 adereços representados e 176 sem representação específica**, sem alterar as 24 fontes de itens existentes. [Fontes e decisão por ocorrência](evidencias/stonekeep-bagagens/fontes.json) · [verificação focal](evidencias/stonekeep-bagagens/resultado.json).
 
@@ -32,7 +38,7 @@ Verificação reproduzível: `node tools/test-stonekeep-baggage.cjs`, Playwright
 
 ## Estado após colocação dos oito barris
 
-Registro anterior às bagagens; estado vigente na seção TABLE1 acima.
+Registro anterior às bagagens; estado vigente na seção TABLE3 acima.
 
 A revisão original documentou 7 tochas e 187 posições sem representação específica. A entrega baseada em develop `ea8641c`, feature `feature/m02-stonekeep-barris`, acrescenta oito BARREL.IMG: **15/194 posições representadas; 179 sem representação específica**. Conferência original→Map015 e vizinhanças em [fontes dos barris](evidencias/stonekeep-barris/fontes.json); resultados focais e capturas em [verificação](evidencias/stonekeep-barris/resultado.json).
 
@@ -57,16 +63,16 @@ A recomendação anterior de BARREL foi atendida neste recorte, sem iniciar outr
 
 | Classe | Recursos/quantidades | Dependência concreta |
 | --- | --- | --- |
-| Reuso específico confirmado ainda não colocado | Nenhuma outra família confirmada neste recorte | As três BAGAGE1 e 32 TABLE1 foram colocadas; não presumir adequação de outros assets ou iniciar produção por associação |
+| Reuso específico confirmado ainda não colocado | Nenhuma outra família confirmada neste recorte | As três BAGAGE1, 32 TABLE1 e cinco TABLE3 foram colocadas; não presumir adequação de outros assets ou iniciar produção por associação |
 | Reuso condicional | NFOUNT1D(1) | Há imagem correspondente ativa em Rihad; escala/montagem/base de Stonekeep não validadas. Confirmação manual da fonte de Rihad segue pendente, sem reabertura |
-| Arte específica ou reuso ainda a validar | 143 ocorrências nas demais famílias abaixo | Não há vínculo específico de Stonekeep. Mesas, vasos, livros e bandeiras genéricos ativos são candidatos, não compatibilidade comprovada nem obrigação automática de gerar tudo de novo |
+| Arte específica ou reuso ainda a validar | 138 ocorrências nas demais famílias abaixo | Não há vínculo específico de Stonekeep. Mesas, vasos, livros e bandeiras genéricos ativos são candidatos, não compatibilidade comprovada nem obrigação automática de gerar tudo de novo |
 | Textos/ambientação sem port nominal | TEXT0–7: 30 referências; sons 18/19: 24 | Falta vincular/traduzir/configurar por origem e verificar equivalente adaptado. Não são 54 novas fontes/recompensas. TEXT8 já está adaptado pela chave |
 | Evidência de função/acesso bloqueada | A1,15,79,67,26,refúgio50,60 e porta sem localização | Manter os diagnósticos existentes; nenhum reaberto. Altares, livros, fontes, caixões e roupas não autorizam efeitos pelo nome |
 | Avaliação adiada | Campanha integrada, artes/representações provisórias, M02-BAL | Não inferir aprovação manual/visual a partir da automação. Stonekeep/M02 permanecem abertos |
 
 ## Famílias: todas as coordenadas e dependências
 
-MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, barris, bagagens e TABLE1, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 143 imagens automaticamente necessárias.
+MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, barris, bagagens, TABLE1 e TABLE3, representação atual: piso/material genérico, sem evento/overlay desse objeto. `Arte/reuso a validar` significa ausência de vínculo específico: conferir referência e candidatos ativos antes de decidir produção, não 138 imagens automaticamente necessárias.
 
 | Recurso original | Qtde | Coordenadas MIF→Map015 | Classe | Dependência |
 | --- | ---: | --- | --- | --- |
@@ -98,7 +104,7 @@ MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, barris, baga
 | `SKEL01.IMG` | 10 | (12, 6)→(234, 21); (39, 18)→(153, 57); (6, 22)→(252, 69); (21, 30)→(207, 93); (20, 33)→(210, 102); (26, 43)→(192, 132); (15, 49)→(225, 150); (21, 51)→(207, 156); (70, 85)→(60, 258); (68, 87)→(66, 264) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
 | `SKEL03.IMG` | 9 | (38, 10)→(156, 33); (34, 12)→(168, 39); (35, 18)→(165, 57); (12, 28)→(234, 87); (17, 43)→(219, 132); (40, 54)→(150, 165); (25, 57)→(195, 174); (69, 79)→(63, 240); (71, 87)→(57, 264) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
 | `TABLE1.IMG` | 32 | (43, 10)→(141, 33); (32, 13)→(174, 42); (26, 34)→(192, 105); (58, 35)→(96, 108); (48, 38)→(126, 117); (49, 38)→(123, 117); (50, 38)→(120, 117); (52, 38)→(114, 117); (38, 39)→(156, 120); (41, 40)→(147, 123); (39, 41)→(153, 126); (40, 41)→(150, 126); (50, 41)→(120, 126); (52, 41)→(114, 126); (36, 42)→(162, 129); (42, 42)→(144, 129); (51, 50)→(117, 153); (58, 50)→(96, 153); (29, 51)→(183, 156); (63, 52)→(81, 159); (45, 53)→(135, 162); (67, 53)→(69, 162); (43, 55)→(141, 168); (75, 55)→(45, 168); (34, 57)→(168, 174); (52, 58)→(114, 177); (54, 59)→(108, 180); (62, 59)→(84, 180); (67, 62)→(69, 189); (53, 64)→(111, 195); (58, 66)→(96, 201); (65, 72)→(75, 219) | Entregue/adaptado | 32 objetos, eventos 860–923 em pares oeste/leste; imagem/contrato aprovados, base 2×1 e offset (+24,0), sem interação/loot. Tabela/capturas em STONEKEEP_TABLE1_CAMPANHA.md; avaliação manual integrada adiada. |
-| `TABLE3.IMG` | 5 | (46, 13)→(132, 42); (72, 21)→(54, 66); (23, 37)→(201, 114); (32, 50)→(174, 153); (43, 65)→(141, 198) | Arte/reuso a validar | Variante3 não equivale automaticamente a TABLE1; comparar com mesas ativas e original. |
+| `TABLE3.IMG` | 5 | (46, 13)→(132, 42); (72, 21)→(54, 66); (23, 37)→(201, 114); (32, 50)→(174, 153); (43, 65)→(141, 198) | Entregue/adaptado | Cinco objetos/15 eventos 924–938, principal central e bases oeste/leste; imagem e contrato aprovados, base 3×1/offset zero. Tabela/capturas em STONEKEEP_TABLE3_CAMPANHA.md. Avaliação manual integrada adiada. |
 | `TORCHPST.DFA` | 7 | (76, 16)→(42, 51); (72, 24)→(54, 75); (36, 38)→(162, 117); (42, 38)→(144, 117); (25, 58)→(195, 177); (38, 60)→(156, 183); (40, 60)→(150, 183) | Entregue/adaptado | 7/7 técnicos; visual/manual adiados. |
 | `VASE.IMG` | 2 | (37, 47)→(159, 144); (41, 47)→(147, 144) | Arte/reuso a validar | Vasos/jarros ativos são candidatos; correspondência com VASE original não demonstrada. |
 | `WARDROBE.IMG` | 14 | (26, 11)→(192, 36); (29, 11)→(183, 36); (49, 11)→(123, 36); (51, 11)→(117, 36); (55, 11)→(105, 36); (22, 16)→(204, 51); (58, 16)→(96, 51); (27, 23)→(189, 72); (29, 23)→(183, 72); (48, 23)→(126, 72); (52, 23)→(114, 72); (55, 23)→(105, 72); (43, 61)→(141, 186); (35, 67)→(165, 204) | Arte/reuso a validar | Armário específico sem vínculo ativo; uma estante genérica não comprova compatibilidade. |

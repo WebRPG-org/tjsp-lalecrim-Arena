@@ -1,0 +1,2884 @@
+{
+  "base": "459ab1674a27c5eed96c5fc18fa26956954955f4",
+  "browser": "159.0.8154.113",
+  "results": [
+    {
+      "original": [
+        46,
+        13
+      ],
+      "origin": [
+        132,
+        42
+      ],
+      "eventIds": [
+        924,
+        925,
+        926
+      ],
+      "base": [
+        [
+          132,
+          42
+        ],
+        [
+          131,
+          42
+        ],
+        [
+          133,
+          42
+        ]
+      ],
+      "sides": [
+        {
+          "from": [
+            132,
+            41
+          ],
+          "to": [
+            132,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            132,
+            43
+          ],
+          "to": [
+            132,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            131,
+            41
+          ],
+          "to": [
+            131,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            130,
+            42
+          ],
+          "to": [
+            131,
+            42
+          ],
+          "d": 6,
+          "accessible": false
+        },
+        {
+          "from": [
+            131,
+            43
+          ],
+          "to": [
+            131,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            133,
+            41
+          ],
+          "to": [
+            133,
+            42
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            134,
+            42
+          ],
+          "to": [
+            133,
+            42
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            133,
+            43
+          ],
+          "to": [
+            133,
+            42
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            131,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ],
+          [
+            133,
+            43
+          ],
+          [
+            132,
+            43
+          ],
+          [
+            131,
+            43
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ],
+          [
+            133,
+            43
+          ],
+          [
+            132,
+            43
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ],
+          [
+            133,
+            43
+          ]
+        ],
+        [
+          [
+            131,
+            41
+          ],
+          [
+            132,
+            41
+          ],
+          [
+            133,
+            41
+          ],
+          [
+            134,
+            41
+          ],
+          [
+            134,
+            42
+          ],
+          [
+            134,
+            43
+          ]
+        ]
+      ],
+      "captures": {
+        "norte": [
+          132,
+          41
+        ],
+        "sul": [
+          132,
+          43
+        ]
+      },
+      "norte": {
+        "player": [
+          132,
+          41
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 85,
+        "playerIndex": 78
+      },
+      "sul": {
+        "player": [
+          132,
+          43
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 81,
+        "playerIndex": 86
+      }
+    },
+    {
+      "original": [
+        72,
+        21
+      ],
+      "origin": [
+        54,
+        66
+      ],
+      "eventIds": [
+        927,
+        928,
+        929
+      ],
+      "base": [
+        [
+          54,
+          66
+        ],
+        [
+          53,
+          66
+        ],
+        [
+          55,
+          66
+        ]
+      ],
+      "sides": [
+        {
+          "from": [
+            54,
+            65
+          ],
+          "to": [
+            54,
+            66
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            54,
+            67
+          ],
+          "to": [
+            54,
+            66
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            53,
+            65
+          ],
+          "to": [
+            53,
+            66
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            52,
+            66
+          ],
+          "to": [
+            53,
+            66
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            53,
+            67
+          ],
+          "to": [
+            53,
+            66
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            55,
+            65
+          ],
+          "to": [
+            55,
+            66
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            56,
+            66
+          ],
+          "to": [
+            55,
+            66
+          ],
+          "d": 4,
+          "accessible": false
+        },
+        {
+          "from": [
+            55,
+            67
+          ],
+          "to": [
+            55,
+            66
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            52,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            53,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            53,
+            65
+          ],
+          [
+            54,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            53,
+            65
+          ],
+          [
+            54,
+            65
+          ],
+          [
+            55,
+            65
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            53,
+            67
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            53,
+            67
+          ],
+          [
+            54,
+            67
+          ]
+        ],
+        [
+          [
+            52,
+            65
+          ],
+          [
+            52,
+            66
+          ],
+          [
+            52,
+            67
+          ],
+          [
+            53,
+            67
+          ],
+          [
+            54,
+            67
+          ],
+          [
+            55,
+            67
+          ]
+        ]
+      ],
+      "captures": {
+        "norte": [
+          54,
+          65
+        ],
+        "sul": [
+          54,
+          67
+        ]
+      },
+      "norte": {
+        "player": [
+          54,
+          65
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 254,
+        "playerIndex": 247
+      },
+      "sul": {
+        "player": [
+          54,
+          67
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 250,
+        "playerIndex": 255
+      }
+    },
+    {
+      "original": [
+        23,
+        37
+      ],
+      "origin": [
+        201,
+        114
+      ],
+      "eventIds": [
+        930,
+        931,
+        932
+      ],
+      "base": [
+        [
+          201,
+          114
+        ],
+        [
+          200,
+          114
+        ],
+        [
+          202,
+          114
+        ]
+      ],
+      "sides": [
+        {
+          "from": [
+            201,
+            113
+          ],
+          "to": [
+            201,
+            114
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            201,
+            115
+          ],
+          "to": [
+            201,
+            114
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            200,
+            113
+          ],
+          "to": [
+            200,
+            114
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            199,
+            114
+          ],
+          "to": [
+            200,
+            114
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            200,
+            115
+          ],
+          "to": [
+            200,
+            114
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            202,
+            113
+          ],
+          "to": [
+            202,
+            114
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            203,
+            114
+          ],
+          "to": [
+            202,
+            114
+          ],
+          "d": 4,
+          "accessible": false
+        },
+        {
+          "from": [
+            202,
+            115
+          ],
+          "to": [
+            202,
+            114
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            199,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            200,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            200,
+            113
+          ],
+          [
+            201,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            200,
+            113
+          ],
+          [
+            201,
+            113
+          ],
+          [
+            202,
+            113
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            200,
+            115
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            200,
+            115
+          ],
+          [
+            201,
+            115
+          ]
+        ],
+        [
+          [
+            199,
+            113
+          ],
+          [
+            199,
+            114
+          ],
+          [
+            199,
+            115
+          ],
+          [
+            200,
+            115
+          ],
+          [
+            201,
+            115
+          ],
+          [
+            202,
+            115
+          ]
+        ]
+      ],
+      "captures": {
+        "norte": [
+          201,
+          113
+        ],
+        "sul": [
+          201,
+          115
+        ]
+      },
+      "norte": {
+        "player": [
+          201,
+          113
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 358,
+        "playerIndex": 348
+      },
+      "sul": {
+        "player": [
+          201,
+          115
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 354,
+        "playerIndex": 360
+      }
+    },
+    {
+      "original": [
+        32,
+        50
+      ],
+      "origin": [
+        174,
+        153
+      ],
+      "eventIds": [
+        933,
+        934,
+        935
+      ],
+      "base": [
+        [
+          174,
+          153
+        ],
+        [
+          173,
+          153
+        ],
+        [
+          175,
+          153
+        ]
+      ],
+      "sides": [
+        {
+          "from": [
+            174,
+            152
+          ],
+          "to": [
+            174,
+            153
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            174,
+            154
+          ],
+          "to": [
+            174,
+            153
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            173,
+            152
+          ],
+          "to": [
+            173,
+            153
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            172,
+            153
+          ],
+          "to": [
+            173,
+            153
+          ],
+          "d": 6,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            173,
+            154
+          ],
+          "to": [
+            173,
+            153
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            175,
+            152
+          ],
+          "to": [
+            175,
+            153
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            176,
+            153
+          ],
+          "to": [
+            175,
+            153
+          ],
+          "d": 4,
+          "accessible": false
+        },
+        {
+          "from": [
+            175,
+            154
+          ],
+          "to": [
+            175,
+            153
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            172,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            173,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            173,
+            152
+          ],
+          [
+            174,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            173,
+            152
+          ],
+          [
+            174,
+            152
+          ],
+          [
+            175,
+            152
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ],
+          [
+            173,
+            154
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ],
+          [
+            173,
+            154
+          ],
+          [
+            174,
+            154
+          ]
+        ],
+        [
+          [
+            172,
+            152
+          ],
+          [
+            172,
+            153
+          ],
+          [
+            172,
+            154
+          ],
+          [
+            173,
+            154
+          ],
+          [
+            174,
+            154
+          ],
+          [
+            175,
+            154
+          ]
+        ]
+      ],
+      "captures": {
+        "norte": [
+          174,
+          152
+        ],
+        "sul": [
+          174,
+          154
+        ]
+      },
+      "norte": {
+        "player": [
+          174,
+          152
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 598,
+        "playerIndex": 591
+      },
+      "sul": {
+        "player": [
+          174,
+          154
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 594,
+        "playerIndex": 598
+      }
+    },
+    {
+      "original": [
+        43,
+        65
+      ],
+      "origin": [
+        141,
+        198
+      ],
+      "eventIds": [
+        936,
+        937,
+        938
+      ],
+      "base": [
+        [
+          141,
+          198
+        ],
+        [
+          140,
+          198
+        ],
+        [
+          142,
+          198
+        ]
+      ],
+      "sides": [
+        {
+          "from": [
+            141,
+            197
+          ],
+          "to": [
+            141,
+            198
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            141,
+            199
+          ],
+          "to": [
+            141,
+            198
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            140,
+            197
+          ],
+          "to": [
+            140,
+            198
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            139,
+            198
+          ],
+          "to": [
+            140,
+            198
+          ],
+          "d": 6,
+          "accessible": false
+        },
+        {
+          "from": [
+            140,
+            199
+          ],
+          "to": [
+            140,
+            198
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            142,
+            197
+          ],
+          "to": [
+            142,
+            198
+          ],
+          "d": 2,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            143,
+            198
+          ],
+          "to": [
+            142,
+            198
+          ],
+          "d": 4,
+          "accessible": true,
+          "blocked": true
+        },
+        {
+          "from": [
+            142,
+            199
+          ],
+          "to": [
+            142,
+            198
+          ],
+          "d": 8,
+          "accessible": true,
+          "blocked": true
+        }
+      ],
+      "routes": [
+        [
+          [
+            140,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ],
+          [
+            142,
+            199
+          ],
+          [
+            141,
+            199
+          ],
+          [
+            140,
+            199
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ],
+          [
+            142,
+            199
+          ],
+          [
+            141,
+            199
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ],
+          [
+            142,
+            199
+          ]
+        ],
+        [
+          [
+            140,
+            197
+          ],
+          [
+            141,
+            197
+          ],
+          [
+            142,
+            197
+          ],
+          [
+            143,
+            197
+          ],
+          [
+            143,
+            198
+          ],
+          [
+            143,
+            199
+          ]
+        ]
+      ],
+      "captures": {
+        "norte": [
+          141,
+          197
+        ],
+        "sul": [
+          141,
+          199
+        ]
+      },
+      "norte": {
+        "player": [
+          141,
+          197
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 872,
+        "playerIndex": 866
+      },
+      "sul": {
+        "player": [
+          141,
+          199
+        ],
+        "frame": [
+          144,
+          96
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "tableIndex": 868,
+        "playerIndex": 873
+      }
+    }
+  ],
+  "repairs": [
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          132,
+          42
+        ],
+        "to": [
+          132,
+          43
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        46,
+        13
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          131,
+          42
+        ],
+        "to": [
+          131,
+          43
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        46,
+        13
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          133,
+          42
+        ],
+        "to": [
+          133,
+          43
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        46,
+        13
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          54,
+          66
+        ],
+        "to": [
+          54,
+          67
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        72,
+        21
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          53,
+          66
+        ],
+        "to": [
+          53,
+          67
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        72,
+        21
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          55,
+          66
+        ],
+        "to": [
+          55,
+          67
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        72,
+        21
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          201,
+          114
+        ],
+        "to": [
+          201,
+          115
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        23,
+        37
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          200,
+          114
+        ],
+        "to": [
+          200,
+          115
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        23,
+        37
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          202,
+          114
+        ],
+        "to": [
+          202,
+          115
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        23,
+        37
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          174,
+          153
+        ],
+        "to": [
+          174,
+          154
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        32,
+        50
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          173,
+          153
+        ],
+        "to": [
+          173,
+          154
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        32,
+        50
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          175,
+          153
+        ],
+        "to": [
+          175,
+          154
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        32,
+        50
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          141,
+          198
+        ],
+        "to": [
+          141,
+          199
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        43,
+        65
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          140,
+          198
+        ],
+        "to": [
+          140,
+          199
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        43,
+        65
+      ]
+    },
+    {
+      "repair": {
+        "mapId": 15,
+        "from": [
+          142,
+          198
+        ],
+        "to": [
+          142,
+          199
+        ]
+      },
+      "count": 15,
+      "lab": false,
+      "technical": false,
+      "original": [
+        43,
+        65
+      ]
+    }
+  ],
+  "saves": [
+    {
+      "original": [
+        46,
+        13
+      ],
+      "column": 0,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        46,
+        13
+      ],
+      "column": 1,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        46,
+        13
+      ],
+      "column": 2,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        72,
+        21
+      ],
+      "column": 0,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        72,
+        21
+      ],
+      "column": 1,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        72,
+        21
+      ],
+      "column": 2,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        23,
+        37
+      ],
+      "column": 0,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        23,
+        37
+      ],
+      "column": 1,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        23,
+        37
+      ],
+      "column": 2,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        32,
+        50
+      ],
+      "column": 0,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        32,
+        50
+      ],
+      "column": 1,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        32,
+        50
+      ],
+      "column": 2,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        43,
+        65
+      ],
+      "column": 0,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        43,
+        65
+      ],
+      "column": 1,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    },
+    {
+      "original": [
+        43,
+        65
+      ],
+      "column": 2,
+      "normalOldFormatFixtureSlot": 18,
+      "normalAfterHydrationSlot": 19,
+      "loaded": true
+    }
+  ],
+  "ordinary": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "file": "!$Arena_Fang_torch_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "file": "!$Arena_Fang_barrel_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "file": "!$Arena_Fang_baggage_V02",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "file": "!Arena_Stonekeep_Table1_V01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    }
+  ],
+  "fang": [
+    {
+      "id": 904,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 905,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 906,
+      "file": "!$Arena_Fang_torch_V02"
+    },
+    {
+      "id": 907,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 908,
+      "file": "!$Arena_Fang_torch_V02"
+    },
+    {
+      "id": 910,
+      "file": "!$Arena_Fang_torch_V02"
+    },
+    {
+      "id": 911,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 912,
+      "file": "!$Arena_Fang_barrel_V02"
+    }
+  ],
+  "reentryCount": 15,
+  "rebuilds": 2,
+  "connectivity": {
+    "method": "Existing region graph, doors open, old solid props blocked, uncertain wet MAP1 excluded except approved routes",
+    "before": 32573,
+    "after": 32558,
+    "newBaseCells": 15,
+    "lostOtherCells": 0,
+    "lostOtherCoordinates": []
+  },
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "torches": 7,
+    "barrels": 8,
+    "baggage": 3,
+    "table1": 32,
+    "table3": 5,
+    "newBaseEvents": 15
+  },
+  "limits": "Controlled ordinary campaign fixtures, native accelerated local movement with patrols paused;15synthetic pre-TABLE3 serialized maps,15real browser save/load cases before/after hydration. No archived/personal saves, whole campaign run, original movement observation or presumed owner manual integrated approval.",
+  "captures": {
+    "comparacao-norte-sul.png": "d552fa22a4125c2bc5ba788e08215ed6e09867bfeb5f90cc7946ce1059459b1c",
+    "mif23-37-norte.png": "58eb232071cd892556fc75e2b265472f9eca817de2ec58a55c71611b06b03c6e",
+    "mif23-37-sul.png": "7ffaa75587b9b18974e3338e94b621e12efac48f3037b0092fa24142ce123d82",
+    "mif32-50-norte.png": "3a20fe1aaeed9ddd09b51af9faaa0e753d3d41889745728bffe411c7f74d647e",
+    "mif32-50-sul.png": "1012431e7db5c3d5ddb36b30d38d64ec133aa7d4ae8b2b319a0352235b3afc67",
+    "mif43-65-norte.png": "f8a62cc7566aa3e90d4eff4bbbf41fa5a4dce450c2cbecaeed009f0c457d828b",
+    "mif43-65-sul.png": "78c5b9a6e3011bd1c855c5c9fc3f591b2eece2c87bf0c44655f304fa91711ef3",
+    "mif46-13-norte.png": "bb3190033e36ddc0cbd0444399b3cffb5f764d5da65680f416aeabf8cdb5b71f",
+    "mif46-13-sul.png": "9808cca3d4f942ccb97017a5b7660708aee414ef3d3fe0368286c5c5faadaf4b",
+    "mif72-21-norte.png": "890ea918ba6874e0161011b46e1e3acd9678a7951c5189cbfb75c6466f0a3651",
+    "mif72-21-sul.png": "2cdec72e2d624cea23fb367c6d5cb64ddd68b04fa127c6d1bc9284cc51978786"
+  }
+}

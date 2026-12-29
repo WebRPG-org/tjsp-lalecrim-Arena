@@ -1,0 +1,13 @@
+{
+  "imageApproved": true,
+  "contractApproved": true,
+  "approvalSource": "Responsável, instrução desta entrega",
+  "sampleCommit": "8a808481998227d85b3487c8d21c13049c77cfe3",
+  "prototypeCommit": "99f23ab100551def1f2425f07f930190f6756f8f",
+  "candidate": "art/candidates/stonekeep-table3-v01/table3-ew.png",
+  "runtime": "img/characters/!Arena_Stonekeep_Table3_V01.png",
+  "sha256": "0e585fab732f80e7c857c193c40bfa95532f6570e8b8ab13310cd6c5545e4974",
+  "sourceBase": "459ab1674a27c5eed96c5fc18fa26956954955f4",
+  "imported": "Approved PNG bytes and explicit physical/visual contract only; no prototype server, controls, save guards, adapter or lab",
+  "manualIntegratedTest": "Pending, not inferred from image/contract approval"
+}
