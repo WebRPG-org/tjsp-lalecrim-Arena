@@ -1,0 +1,7 @@
+Arena delivery: technical_pass
+Base d543449085c291de6ef8005e7c9e4397e0b72050
+Delivery d178aefcfc7bd5e11ba3734463c4c6454af94ee2
+Checks 13/14 passed;required divergences 0
+Manual tests integrated-M02=deferred, M02-BAL=pending, WARDROBE-niches=pending
+Pages online: not_executed
+Limits: static/declared scope; no gameplay, reconstruction or personal saves.

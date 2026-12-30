@@ -47,6 +47,10 @@ Cada destino temporário deve ter finalidade, fonte/versão, produtor/consumidor
 
 Revisar armazenamento ao fim de cada marco e quando houver crescimento significativo. Esta diretiva não instala limpeza automática destrutiva, agendamento, quota ou expiração de evidências. A manutenção local não altera gameplay, saves, Pages ou o estado de aprovação dos marcos. [Registro da limpeza controlada e exceções](MANUTENCAO_ARMAZENAMENTO_LOCAL.md).
 
+## Verificação local de entregas
+
+O [verificador local v1](VERIFICADOR_LOCAL_DE_ENTREGAS.md) compara referências Git com contrato declarativo, sem executar código da entrega, reconstruir mapas ou atualizar referências. O piloto estático é SKEL03. Saída técnica, checagens não executadas e testes manuais pendentes permanecem distintos. Seu uso não instala automação nem autoriza merge/publicação; Pages continua congelado em `mq02-test-42bd59e` até autorização própria. Ferramenta, contrato, limites e evidências estão no documento vinculado.
+
 ## Retrospectiva aprovada — 30/10/2026
 
 Regras permanentes autorizadas pelo responsável; esta seção é a fonte do processo, sem decisão de encerramento/release:
