@@ -1,14 +1,22 @@
 # M02 — revisão de fechamento (01/12/2026)
 
+## Estado vigente — SKEL01 de cenário
+
+[Distribuição das dez ocorrências, IDs939–948 e verificações](STONEKEEP_SKEL01_CAMPANHA.md). Imagem e contrato aprovados pelo responsável; dez eventos transitáveis, abaixo dos personagens, sem interação/recompensa. Cobertura de adereços **65/194; 129 sem representação específica**, após 55/194 da entrega TABLE3. Preservados 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito barris/três bagagens/32 TABLE1/cinco TABLE3, chave/cinco fechaduras/Forçar, pergaminho e MQ02. [Estado residual detalhado](STONEKEEP_OBJETOS_RESIDUAIS_M02.md).
+
+WARDROBE permanece sem distribuição, com imagem/transparência aprovadas e nichos físicos pendentes. Diagnósticos bloqueados não reabertos; testes manuais e M02-BAL continuam adiados. Pages congelado em mq02-test-42bd59e; propostas separadas; sem declaração de fechamento de Stonekeep/M02 ou início de outra tarefa. Orientação de retomar assets após as pendências necessárias preservada, sem autorizar nova produção nesta entrega.
+
+## Histórico das entregas anteriores
+
 ## Stonekeep — 32 TABLE1.IMG integradas tecnicamente
 
 [Tabela das 32 posições, IDs das duas células, contrato e capturas](STONEKEEP_TABLE1_CAMPANHA.md) · [conferência original e conectividade](evidencias/stonekeep-table1-campanha/fontes.json) · [verificações focais](evidencias/stonekeep-table1-campanha/resultado.json). Base develop `bded0fc`, feature `feature/m02-stonekeep-table1-campanha`. Imagem aprovada em `fb9a9f8` e contrato em `fb5a632`, preservados: 96×96, ponto lógico no tile oeste, base sólida 2×1, offset (+24,0). São 32 objetos/64 eventos novos, IDs 860–923; nenhuma ocorrência TABLE1 pendente por encaixe. Sem interação, loot, recompensa ou animação.
 
-Estado residual vigente: **50/194 adereços representados; 144 sem representação específica**. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, sete tochas, oito barris, três bagagens, chave/cinco fechaduras/Forçar, pergaminho e MQ02. Conferências locais, hidratação/reparo nas 64 células, saves normais de fixtures controladas e duas reconstruções estão no resultado. Não são saves históricos, testes manuais ou M02-BAL. Imagem/contrato aprovados; avaliação manual integrada continua adiada. Demais propostas/seleção do mapa mundial separadas, Claude pausado, Pages congelado em mq02-test-42bd59e. Stonekeep/M02 continuam abertos; nenhuma outra tarefa iniciada.
+Estado residual naquela entrega: **50/194 adereços representados; 144 sem representação específica**. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, sete tochas, oito barris, três bagagens, chave/cinco fechaduras/Forçar, pergaminho e MQ02. Conferências locais, hidratação/reparo nas 64 células, saves normais de fixtures controladas e duas reconstruções estão no resultado. Não são saves históricos, testes manuais ou M02-BAL. Imagem/contrato aprovados; avaliação manual integrada continua adiada. Demais propostas/seleção do mapa mundial separadas, Claude pausado, Pages congelado em mq02-test-42bd59e. Stonekeep/M02 continuam abertos; nenhuma outra tarefa iniciada.
 
 ### Histórico anterior às mesas
 
-As seções cronológicas abaixo preservam os totais de suas respectivas entregas; o total vigente é o informado acima.
+As seções cronológicas abaixo preservam os totais de suas respectivas entregas; o total vigente é o da seção SKEL01 acima.
 
 ## Stonekeep — três BAGAGE1.IMG integradas tecnicamente
 

@@ -16,3 +16,7 @@ Fonte de colocação: `doc/mapas/M02_OBJETOS_DUNGEONS.json`, compilada por `tool
 Arena_M02DungeonObjects valida configuração no boot, indexa apenas consumidores declarados de frame único e delega folhas/portas/eventos comuns aos métodos anteriores. Âncora nativa (0,5;1), profundidade pelo apoio Y. Hidratação valida coordenadas/notas de todas as células e cria eventos ausentes; reparo considera qualquer célula sólida e usa somente passo legal ao piso adjacente. Sem flags persistentes, mudança de formato/namespace ou dependência de laboratório. Ordem de carregamento e plugins.js inalterados.
 
 [Entrega TABLE3, aprovações, fixtures e limites](../STONEKEEP_TABLE3_CAMPANHA.md). Não concede interações, luz, loot, recompensas ou novas funções às mesas.
+
+## SKEL01 — frame único transitável
+
+[Distribuição aprovada e teste focal](../STONEKEEP_SKEL01_CAMPANHA.md). Dez SKEL01 usam o cadastro/gerador oficial, `singleFrame=[96,96]`, `renderOffset=[24,0]`, `collision="flat"`, um evento no tile oeste e nenhuma célula sólida. Prioridade0/through=true, sem collider na segunda célula visual. O consumidor admite esse contrato explicitamente, preservando TABLE1/TABLE3. A hidratação existente cria eventos ausentes; o reparo de posição considera somente objetos sólidos e não desloca personagem salvo sobre SKEL01. Nenhuma regra de corpo/loot, flag de campanha, formato de save ou adaptador técnico é acrescentado.
