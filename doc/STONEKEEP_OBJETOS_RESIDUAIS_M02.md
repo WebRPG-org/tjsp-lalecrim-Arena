@@ -2,9 +2,15 @@
 
 Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Na revisão original, cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
 
-## Estado vigente — nove SKEL03 de cenário
+## Estado vigente — 16 NBONES1 de cenário
 
-Conferência mecânica reutilizável: [comando parametrizado por família](STONEKEEP_FAMILIAS_CONFERENCIA.md). NBONES1: 16 registros/16 células originais em cache, zero cadastros; ausência esperada na fase de proposta, sem alterar a cobertura integrada. Amostra visual e contrato físico exigem avaliação própria, em branch separada.
+[Distribuição das16 posições, IDs958–973 e verificações](STONEKEEP_NBONES1_CAMPANHA.md). Imagem `c5e7ab9` e contrato `720a5cc` aprovados pelo responsável; um evento transitável abaixo dos personagens por ocorrência, sem interação ou recompensa. Cobertura de adereços **90/194;104 sem representação específica**, após74/194. Preservados os74 adereços anteriores,180 encontros,70 portas,22 tesouros,seis refúgios, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair.
+
+WARDROBE permanece sem distribuição, com nichos físicos pendentes. Testes manuais integrados e M02-BAL seguem adiados; Pages congelado; propostas visuais e seleção mundial separadas. Próximo foco autorizado após esta entrega: retomar assets de inimigos, selecionando a próxima pendência antes de gerar. Nenhuma outra família decorativa ou criatura iniciada aqui; sem fechamento de Stonekeep/M02.
+
+## Histórico — nove SKEL03 de cenário
+
+Conferência mecânica reutilizável: [comando parametrizado por família](STONEKEEP_FAMILIAS_CONFERENCIA.md). NBONES1:16 registros/16 células originais em cache/16 cadastros integrados; imagem e contrato aprovados. O estado anterior sem implementação permanece no histórico da amostra.
 
 [Distribuição das nove posições, IDs 949–957 e verificações](STONEKEEP_SKEL03_CAMPANHA.md). Imagem `d7c65bb` e contrato `b04f788` aprovados pelo responsável; nove eventos transitáveis abaixo dos personagens, sem interação ou recompensa. Cobertura de adereços **74/194; 120 sem representação específica**, após 65/194 de SKEL01. Tocha846 e composição de MIF(25,57) preservadas; ressalva de contraste no piso cinza de MIF(38,10) registrada sem reabrir a arte.
 
@@ -17,7 +23,7 @@ Preservados 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito 
 
 Estado residual naquela entrega: **65/194 adereços representados;129 sem representação específica**. Mantidos 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito barris/três bagagens/32 TABLE1/cinco TABLE3, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair. A imagem e o contrato estão aprovados; avaliação manual integrada e M02-BAL continuam adiados, sem aprovação presumida. WARDROBE: imagem/transparência aprovadas, nichos físicos pendentes, sem distribuição. Nenhuma proposta visual adicional ou seleção mundial integrada; Pages congelado; diagnósticos bloqueados não reabertos.
 
-O JSON da revisão original e as seções abaixo conservam suas fotografias históricas; o estado vigente é a seção SKEL03 acima, rastreável ao cadastro atual e às evidências da implementação. Não contam propostas pendentes como conteúdo entregue.
+O JSON da revisão original e as seções abaixo conservam suas fotografias históricas; o estado vigente é a seção NBONES1 acima, rastreável ao cadastro atual e às evidências da implementação. Não contam propostas pendentes como conteúdo entregue.
 
 ## Histórico — cinco TABLE3.IMG acrescentadas
 
@@ -108,7 +114,7 @@ MIF→Map015, base zero, `MV=(3+3*(89−X),3+3Y)`. Fora das tochas, barris, baga
 | `IMAIDEN.IMG` | 2 | (11, 32)→(237, 99); (20, 45)→(210, 138) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
 | `NALTAR1.IMG` | 1 | (44, 74)→(138, 225) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
 | `NBARREL.IMG` | 2 | (74, 24)→(48, 75); (72, 26)→(54, 81) | Arte/reuso a validar | Variante distinta de BARREL; reutilização do barril ativo não demonstrada. |
-| `NBONES1.IMG` | 16 | (55, 4)→(105, 15); (13, 8)→(231, 27); (11, 14)→(237, 45); (4, 17)→(258, 54); (12, 20)→(234, 63); (60, 20)→(90, 63); (11, 29)→(237, 90); (13, 33)→(231, 102); (20, 38)→(210, 117); (23, 41)→(201, 126); (12, 44)→(234, 135); (8, 45)→(246, 138); (3, 55)→(261, 168); (8, 59)→(246, 180); (4, 60)→(258, 183); (18, 61)→(216, 186) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
+| `NBONES1.IMG` | 16 | (55, 4)→(105, 15); (13, 8)→(231, 27); (11, 14)→(237, 45); (4, 17)→(258, 54); (12, 20)→(234, 63); (60, 20)→(90, 63); (11, 29)→(237, 90); (13, 33)→(231, 102); (20, 38)→(210, 117); (23, 41)→(201, 126); (12, 44)→(234, 135); (8, 45)→(246, 138); (3, 55)→(261, 168); (8, 59)→(246, 180); (4, 60)→(258, 183); (18, 61)→(216, 186) | Integradas16/16 | IDs958–973; [contrato, posições e evidências](STONEKEEP_NBONES1_CAMPANHA.md). Sem função de recipiente, loot ou recompensa. |
 | `NCOLUMN1.IMG` | 8 | (37, 8)→(159, 27); (41, 8)→(147, 27); (32, 15)→(174, 48); (46, 15)→(132, 48); (36, 16)→(162, 51); (42, 16)→(144, 51); (32, 19)→(174, 60); (46, 19)→(132, 60) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
 | `NCOLUMN5.IMG` | 4 | (24, 39)→(198, 120); (26, 39)→(192, 120); (24, 45)→(198, 138); (26, 45)→(192, 138) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |
 | `NCOLUMN6.IMG` | 2 | (37, 59)→(159, 180); (41, 59)→(147, 180) | Arte/reuso a validar | Sem peça específica vinculada a esta fonte em Stonekeep. Validar referências/reuso ou produzir representação de mapa; não inferir função, loot, descanso ou efeito pela aparência. |

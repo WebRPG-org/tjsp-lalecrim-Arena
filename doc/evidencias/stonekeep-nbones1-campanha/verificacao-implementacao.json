@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
+  "contract": "stonekeep-nbones1-distribution-v1",
+  "contractSha256": "a090ce7a51bb7ab00649a3912b1f35aa6606f4e8aa1e94aac6e51f7b201db5f2",
+  "base": {
+    "ref": "f9435037b7c83c6a0e40377c2cb044228efacdf1",
+    "commit": "f9435037b7c83c6a0e40377c2cb044228efacdf1"
+  },
+  "delivery": {
+    "ref": "HEAD",
+    "commit": "a2059eb66511ef2968cb7c3f467d6651f0dbb407"
+  },
+  "status": "technical_pass",
+  "checks": [
+    {
+      "id": "scope",
+      "required": true,
+      "observed": {
+        "changed": {
+          "count": 7,
+          "shown": [
+            "data/ArenaM02DungeonObjects.json",
+            "data/Map015.json",
+            "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+            "img/characters/!Arena_Stonekeep_NBones1_V01.png",
+            "js/plugins/Arena_M02DungeonObjects.js",
+            "tools/delivery-contracts/stonekeep-nbones1-v1.json",
+            "tools/m02-dungeon-objects.cjs"
+          ],
+          "omitted": 0,
+          "sha256": "659ed15668129fc050787c67bb8673a5ea63f82bae7140a7f8a11b0bb21fdb7c"
+        },
+        "outsideScope": 0
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.files",
+      "required": true,
+      "observed": {
+        "filesCompared": 539,
+        "method": "Raw Git tree diff for unchanged blobs; byte comparison for changed protected files"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "protected.fields",
+      "required": true,
+      "observed": {
+        "fieldsCompared": 5
+      },
+      "status": "pass"
+    },
+    {
+      "id": "assets",
+      "required": true,
+      "observed": {
+        "assetsCompared": 1
+      },
+      "status": "pass"
+    },
+    {
+      "id": "counts",
+      "required": true,
+      "observed": {
+        "countsCompared": 12
+      },
+      "status": "pass"
+    },
+    {
+      "id": "stonekeep",
+      "required": true,
+      "observed": {
+        "kind": "nbones1",
+        "objects": 16,
+        "totalDecorations": 90,
+        "newEvents": 16,
+        "previousEvents": 958,
+        "projection": "MV=(3+3*(89-X),3+3Y)",
+        "staticOnly": true
+      },
+      "status": "pass"
+    },
+    {
+      "id": "integration.main",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/main",
+        "commit": "51cc52b5b1bc744ed6a03aaa748ba448c95aa268",
+        "included": false,
+        "requirement": "observe"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "integration.develop",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/develop",
+        "commit": "f9435037b7c83c6a0e40377c2cb044228efacdf1",
+        "included": false,
+        "requirement": "observe"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.0",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+        "commit": "d6cd4369bfb8e5bf19213b59db097a71d4b5166c",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/stonekeep-wardrobe-v01/**",
+          "tools/prototypes/stonekeep-object.js"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.1",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+        "commit": "84c7507d817b5296eb579270bf4b4d42fee86aca",
+        "ancestor": false,
+        "contentPaths": [
+          "data/Map026.json",
+          "data/ArenaHammerfellDungeon39.json",
+          "data/Tilesets.json",
+          "js/plugins/Arena_HammerfellDungeon39.js",
+          "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+          "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+          "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+          "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+        ],
+        "filesCompared": 4,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.2",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+        "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+        "ancestor": false,
+        "contentPaths": [
+          "art/candidates/spellsword-v02/**",
+          "img/characters/!Arena_Spellsword_V02.png"
+        ],
+        "filesCompared": 0,
+        "emptyPathsVerifiedAbsent": true,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "proposal.3",
+      "required": true,
+      "observed": {
+        "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+        "commit": "b32de9eb5ec68d6d954798f2f899488b27b5898e",
+        "ancestor": false,
+        "contentPaths": [
+          "js/plugins/Arena_WorldMap.js"
+        ],
+        "filesCompared": 1,
+        "emptyPathsVerifiedAbsent": false,
+        "limit": "No universal detection of renamed/modified copies outside declared paths"
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.local-declaration",
+      "required": true,
+      "observed": {
+        "version": "mq02-test-42bd59e",
+        "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+        "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+        "publicationVerified": false
+      },
+      "status": "pass"
+    },
+    {
+      "id": "pages.online",
+      "required": false,
+      "status": "not_executed",
+      "issue": "Local declaration only; publication not queried"
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ],
+  "notExecuted": [
+    "Browser/gameplay/sprite ordering",
+    "Reconstruction/determinism of generators",
+    "Save/load and personal/browser storage",
+    "Original-source fidelity and balance",
+    "Public Pages publication",
+    "Remote freshness: no fetch performed"
+  ],
+  "limits": [
+    "Contract-scoped static verification only; not milestone or manual approval",
+    "Proposal ancestry and declared-path equality do not rule out copies elsewhere"
+  ]
+}

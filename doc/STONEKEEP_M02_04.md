@@ -1,6 +1,12 @@
 # M02-04 — Stonekeep: cobertura funcional e histórico
 
-## Estado vigente — nove SKEL03 de cenário
+## Estado vigente — 16 NBONES1 de cenário
+
+[Distribuição das16 posições, IDs958–973 e verificações](STONEKEEP_NBONES1_CAMPANHA.md). Imagem `c5e7ab9` e contrato `720a5cc` aprovados pelo responsável; um evento transitável abaixo dos personagens por ocorrência, sem interação ou recompensa. Cobertura de adereços **90/194;104 sem representação específica**, após74/194. Preservados os74 adereços anteriores,180 encontros,70 portas,22 tesouros,seis refúgios, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair.
+
+WARDROBE permanece sem distribuição, com nichos físicos pendentes. Testes manuais integrados e M02-BAL seguem adiados; Pages congelado; propostas visuais e seleção mundial separadas. Próximo foco autorizado após esta entrega: retomar assets de inimigos, selecionando a próxima pendência antes de gerar. Nenhuma outra família decorativa ou criatura iniciada aqui; sem fechamento de Stonekeep/M02.
+
+## Histórico — nove SKEL03 de cenário
 
 [Distribuição das nove posições, IDs 949–957 e verificações](STONEKEEP_SKEL03_CAMPANHA.md). Imagem `d7c65bb` e contrato `b04f788` aprovados pelo responsável; nove eventos transitáveis abaixo dos personagens, sem interação ou recompensa. Cobertura de adereços **74/194; 120 sem representação específica**, após 65/194 de SKEL01. Tocha846 e composição de MIF(25,57) preservadas; ressalva de contraste no piso cinza de MIF(38,10) registrada sem reabrir a arte.
 
