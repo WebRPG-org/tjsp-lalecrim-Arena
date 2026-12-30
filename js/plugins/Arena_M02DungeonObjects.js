@@ -28,7 +28,8 @@ var ArenaM02DungeonObjects;
     var table3=s.kind==='table3'&&s.singleFrame[0]===144&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===0&&s.renderOffset[1]===0;
     var skel01=s.kind==='skel01'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0&&s.collision==='flat'&&a.length===1;
     var skel03=s.kind==='skel03'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0&&s.collision==='flat'&&a.length===1;
-    if(!table1&&!table3&&!skel01&&!skel03)throw Error('Objetos M02: quadro/offset fora do contrato aprovado.');visualIndex[m.mapId][s.eventId]=s;
+    var nbones1=s.kind==='nbones1'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0&&s.collision==='flat'&&a.length===1&&JSON.stringify(s.visualCells)==='[[0,0],[1,0]]';
+    if(!table1&&!table3&&!skel01&&!skel03&&!nbones1)throw Error('Objetos M02: quadro/offset fora do contrato aprovado.');visualIndex[m.mapId][s.eventId]=s;
    }
   });});
   return true;
