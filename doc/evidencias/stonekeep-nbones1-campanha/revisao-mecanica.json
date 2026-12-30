@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "validPlanAccepted": true,
+  "mutationsRejected": [
+    {
+      "kind": "skel01",
+      "field": "singleFrame",
+      "rejected": true
+    },
+    {
+      "kind": "skel01",
+      "field": "renderOffset",
+      "rejected": true
+    },
+    {
+      "kind": "skel01",
+      "field": "collision",
+      "rejected": true
+    },
+    {
+      "kind": "skel03",
+      "field": "singleFrame",
+      "rejected": true
+    },
+    {
+      "kind": "skel03",
+      "field": "renderOffset",
+      "rejected": true
+    },
+    {
+      "kind": "skel03",
+      "field": "collision",
+      "rejected": true
+    },
+    {
+      "kind": "nbones1",
+      "field": "singleFrame",
+      "rejected": true
+    },
+    {
+      "kind": "nbones1",
+      "field": "renderOffset",
+      "rejected": true
+    },
+    {
+      "kind": "nbones1",
+      "field": "collision",
+      "rejected": true
+    },
+    {
+      "duplicateEventId": true,
+      "rejected": true
+    }
+  ],
+  "assetAndEventLinksChecked": 90,
+  "location": "tools/m02-dungeon-objects.cjs:36",
+  "writes": "Captured in memory only",
+  "scope": "Contract guards and references; no claim to find all bugs; no heuristics or automatic fixes"
+}

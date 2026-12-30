@@ -1,0 +1,13 @@
+'use strict';
+// Read-only local source/fit query. Original caches reused; no decoder execution.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {GitReader,projectStonekeep,sha}=require('./verify-delivery.cjs');
+const root=path.resolve(__dirname,'..'),reader=new GitReader(root),base='f9435037b7c83c6a0e40377c2cb044228efacdf1';
+const load=p=>JSON.parse(reader.read(base,p)),m=load('data/Map015.json'),inv=load('doc/evidencias/m02-stonekeep-cobertura/inventario.json'),cache=path.join(path.dirname(reader.controlDir()),'tmp/stonekeep-review'),layersBytes=fs.readFileSync(path.join(cache,'39699021-layers.json')),layers=JSON.parse(layersBytes),inf=fs.readFileSync(path.join(cache,'STKEEP1-decoded.txt'));
+const registry=inf.toString('utf8').split('@FLATS')[1].split('@TEXT')[0].split(/\r?\n/).slice(1).map(s=>s.trim()).filter(s=>s&&!/^[;*@]/.test(s)).map(s=>s.split(/\s+/)[0].toUpperCase().replace(/^-/,''));assert.equal(registry[3],'NBONES1.IMG');
+const flags=load('data/Tilesets.json')[m.tilesetId].flags,at=(x,y,z)=>m.data[(z*m.height+y)*m.width+x];
+function pass(x,y){return[1,2,4,8].every(bit=>{for(const z of [3,2,1,0]){const f=flags[at(x,y,z)];if(f&16)continue;return !(f&bit);}return false;});}
+const rows=inv.decor.filter(v=>v.resource==='NBONES1.IMG');assert.equal(rows.length,16);
+const records=rows.map((v,i)=>{const[x,y]=projectStonekeep(v.original),[ox,oy]=v.original;assert.equal(v.flat,3);assert.equal(layers.MAP1[oy][ox],0x8003);const cells=[[x,y],[x+1,y]],events=m.events.filter(e=>e&&cells.some(p=>e.x===p[0]&&e.y===p[1])).map(e=>e.id);const conflicts=cells.some(([a,b])=>at(a,b,5)!==4||!pass(a,b))||events.length>0;return{original:v.original,map015:[x,y],eventId:958+i,resource:v.resource,map1:'0x8003',flor:layers.FLOR[oy][ox],visualCells:cells,regions:cells.map(([a,b])=>at(a,b,5)),floorTiles:cells.map(([a,b])=>at(a,b,0)),neighborhoodRegions:[-1,0,1].map(dy=>[-1,0,1,2].map(dx=>at(x+dx,y+dy,5))),nearbyEvents:m.events.filter(e=>e&&Math.abs(e.x-x)<=4&&Math.abs(e.y-y)<=3).map(e=>({id:e.id,name:e.name,position:[e.x,e.y]})),eventsOnVisualCells:events,conflicts};});
+const result={base,sourceRecordedMifSha256:inv.sha256,layerCacheSha256:sha(layersBytes),infCacheSha256:sha(inf),method:'Cached original MAP1/FLOR + INF and current projection; no fresh decoding, original behavior or visual certification inferred',confirmed:records.length,records};
+console.log(process.argv.includes('--json')?JSON.stringify(result,null,2):'NBONES1 source: 16 confirmed; '+records.filter(v=>v.conflicts).length+' static footprint conflicts; read-only.');process.exitCode=records.some(v=>v.conflicts)?1:0;

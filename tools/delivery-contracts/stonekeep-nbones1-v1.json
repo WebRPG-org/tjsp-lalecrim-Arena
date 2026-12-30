@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "id": "stonekeep-nbones1-distribution-v1",
+  "allowedChanges": [
+    "data/Map015.json",
+    "data/ArenaM02DungeonObjects.json",
+    "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+    "js/plugins/Arena_M02DungeonObjects.js",
+    "tools/m02-dungeon-objects.cjs",
+    "img/characters/!Arena_Stonekeep_NBones1_V01.png",
+    "tools/check-stonekeep-nbones1-source.cjs",
+    "tools/test-stonekeep-nbones1.cjs",
+    "tools/test-nbones1-guards.cjs",
+    "tools/delivery-contracts/stonekeep-nbones1-v1.json",
+    "doc/STONEKEEP_NBONES1_CAMPANHA.md",
+    "doc/REVISAO_LOCAL_CODIGO_PROPOSTA.md",
+    "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+    "doc/STONEKEEP_M02_04.md",
+    "doc/BACKLOG_M02.md",
+    "doc/evidencias/stonekeep-nbones1-campanha/**"
+  ],
+  "protectedFiles": [
+    ".github/workflows/pages-preview.yml",
+    "data/Actors.json",
+    "data/Animations.json",
+    "data/ArenaAbilities.json",
+    "data/ArenaArchitectureLab.json",
+    "data/ArenaArtSamples.json",
+    "data/ArenaAttributes.json",
+    "data/ArenaBattle.json",
+    "data/ArenaBattleMotion.json",
+    "data/ArenaBattleUI.json",
+    "data/ArenaCampaign.json",
+    "data/ArenaCatalog.json",
+    "data/ArenaCharacterVisuals.json",
+    "data/ArenaCourt.json",
+    "data/ArenaDebugHub.json",
+    "data/ArenaDungeon.json",
+    "data/ArenaEncounters.json",
+    "data/ArenaFangCells.json",
+    "data/ArenaFangLava.json",
+    "data/ArenaFangLavaStudy.json",
+    "data/ArenaGhost.json",
+    "data/ArenaGhoul.json",
+    "data/ArenaHammerfellDungeon39.json",
+    "data/ArenaIceGolem.json",
+    "data/ArenaInventory.json",
+    "data/ArenaIronGolem.json",
+    "data/ArenaLizardPatrol.json",
+    "data/ArenaLoot.json",
+    "data/ArenaM03Objects.json",
+    "data/ArenaMinotaur.json",
+    "data/ArenaNPCDialogues.json",
+    "data/ArenaNarrative.json",
+    "data/ArenaOrc.json",
+    "data/ArenaProgression.json",
+    "data/ArenaPursuit.json",
+    "data/ArenaQuestJournal.json",
+    "data/ArenaQuests.json",
+    "data/ArenaRecovery.json",
+    "data/ArenaRiaVision.json",
+    "data/ArenaRihad.json",
+    "data/ArenaRihadDirections.json",
+    "data/ArenaScenery.json",
+    "data/ArenaSkeleton.json",
+    "data/ArenaSnowWolf.json",
+    "data/ArenaSpider.json",
+    "data/ArenaStonekeep.json",
+    "data/ArenaStonekeepRuntimeProof.json",
+    "data/ArenaStonekeepWhole.json",
+    "data/ArenaTroll.json",
+    "data/ArenaWarrior.json",
+    "data/ArenaWolf.json",
+    "data/ArenaWorldMap.json",
+    "data/ArenaWraith.json",
+    "data/ArenaZombie.json",
+    "data/Armors.json",
+    "data/Classes.json",
+    "data/CommonEvents.json",
+    "data/Enemies.json",
+    "data/Items.json",
+    "data/Map001.json",
+    "data/Map002.json",
+    "data/Map003.json",
+    "data/Map004.json",
+    "data/Map005.json",
+    "data/Map006.json",
+    "data/Map007.json",
+    "data/Map008.json",
+    "data/Map009.json",
+    "data/Map010.json",
+    "data/Map011.json",
+    "data/Map012.json",
+    "data/Map013.json",
+    "data/Map014.json",
+    "data/Map016.json",
+    "data/Map017.json",
+    "data/Map018.json",
+    "data/Map019.json",
+    "data/Map020.json",
+    "data/Map021.json",
+    "data/Map022.json",
+    "data/Map023.json",
+    "data/Map024.json",
+    "data/Map025.json",
+    "data/Map026.json",
+    "data/MapInfos.json",
+    "data/Skills.json",
+    "data/States.json",
+    "data/System.json",
+    "data/Tilesets.json",
+    "data/Troops.json",
+    "data/Weapons.json",
+    "img/characters/!$Arena_Chains_M14_R02.png",
+    "img/characters/!$Arena_Chains_M14_R03.png",
+    "img/characters/!$Arena_Doors_M14_R02.png",
+    "img/characters/!$Arena_Doors_M14_R03.png",
+    "img/characters/!$Arena_Fang_ExitFace_V01.png",
+    "img/characters/!$Arena_Fang_baggage_V02.png",
+    "img/characters/!$Arena_Fang_barrel_V02.png",
+    "img/characters/!$Arena_Fang_brazier_V02.png",
+    "img/characters/!$Arena_Fang_equipment_V02.png",
+    "img/characters/!$Arena_Fang_torch_V02.png",
+    "img/characters/!$Arena_Fortress_Door_V01.png",
+    "img/characters/!$Arena_Fortress_IDOOR1_V01.png",
+    "img/characters/!$Arena_Fortress_IDOOR2_V01.png",
+    "img/characters/!$Arena_Fortress_IDOOR3_V01.png",
+    "img/characters/!$Arena_Fortress_IDOOR4_V01.png",
+    "img/characters/!$Arena_Fortress_IDOOR6_V01.png",
+    "img/characters/!$Arena_Guild_Candle_V01.png",
+    "img/characters/!$Arena_Key_M14_R02.png",
+    "img/characters/!$Arena_Labyrinthian_Door_V01.png",
+    "img/characters/!$Arena_M03_QuestObjects_V01.png",
+    "img/characters/!$Arena_Mine_Brace_V01.png",
+    "img/characters/!$Arena_Mine_Grate_V01.png",
+    "img/characters/!$Arena_Mine_SteelDoor_V01.png",
+    "img/characters/!$Arena_QuestObjects_V01.png",
+    "img/characters/!$Arena_Rihad_Fountain_Reuse_V01.png",
+    "img/characters/!$Arena_Ripple_M14_R02.png",
+    "img/characters/!$Arena_Stonekeep_Grate_V01.png",
+    "img/characters/!$Arena_Treasure_M14_R02.png",
+    "img/characters/!$Arena_Treasure_M14_R03.png",
+    "img/characters/!Arena_Rihad_Props_V01.png",
+    "img/characters/!Arena_Stonekeep_Skel01_V01.png",
+    "img/characters/!Arena_Stonekeep_Skel03_V01.png",
+    "img/characters/!Arena_Stonekeep_Table1_V01.png",
+    "img/characters/!Arena_Stonekeep_Table3_V01.png",
+    "img/characters/$Arena_Blubamka_V01.png",
+    "img/characters/$Arena_Breton_Pilot.png",
+    "img/characters/$Arena_Hammerfell_Artisan_V01.png",
+    "img/characters/$Arena_Hammerfell_Elder_V01.png",
+    "img/characters/$Arena_Hammerfell_Guardvariant_V01.png",
+    "img/characters/$Arena_Hammerfell_Traveler_V01.png",
+    "img/characters/$Arena_Rihad_Civilian_V01.png",
+    "img/characters/$Arena_Rihad_Guard_V01.png",
+    "img/characters/$Arena_Rihad_Informant_V01.png",
+    "img/characters/$Arena_Rihad_Innkeeper_V01.png",
+    "img/characters/$Arena_Thelen_V01.png",
+    "img/characters/$Arena_Winterhold_Guard_V01.png",
+    "img/characters/$Arena_Winterhold_Resident_V01.png",
+    "img/characters/$Arena_Winterhold_Woman_V01.png",
+    "img/characters/$Arena_argonian_female_base.png",
+    "img/characters/$Arena_argonian_female_r02.png",
+    "img/characters/$Arena_argonian_female_walk_r02.png",
+    "img/characters/$Arena_argonian_male_base.png",
+    "img/characters/$Arena_argonian_male_r02.png",
+    "img/characters/$Arena_argonian_male_walk_r02.png",
+    "img/characters/$Arena_breton_female_r02.png",
+    "img/characters/$Arena_breton_male_base.png",
+    "img/characters/$Arena_breton_male_r02.png",
+    "img/characters/$Arena_breton_male_walk_r02.png",
+    "img/characters/$Arena_dark_elf_female_base.png",
+    "img/characters/$Arena_dark_elf_female_r02.png",
+    "img/characters/$Arena_dark_elf_female_walk_r02.png",
+    "img/characters/$Arena_dark_elf_male_base.png",
+    "img/characters/$Arena_dark_elf_male_r02.png",
+    "img/characters/$Arena_dark_elf_male_walk_r02.png",
+    "img/characters/$Arena_ghost_float_v01.png",
+    "img/characters/$Arena_ghoul_walk_v01.png",
+    "img/characters/$Arena_goblin_walk_r02.png",
+    "img/characters/$Arena_hell_hound_walk_v01.png",
+    "img/characters/$Arena_high_elf_female_base.png",
+    "img/characters/$Arena_high_elf_female_r02.png",
+    "img/characters/$Arena_high_elf_female_walk_r02.png",
+    "img/characters/$Arena_high_elf_male_base.png",
+    "img/characters/$Arena_high_elf_male_r02.png",
+    "img/characters/$Arena_high_elf_male_walk_r02.png",
+    "img/characters/$Arena_ice_golem_walk_v01.png",
+    "img/characters/$Arena_iron_golem_walk_v01.png",
+    "img/characters/$Arena_khajiit_female_base.png",
+    "img/characters/$Arena_khajiit_female_r02.png",
+    "img/characters/$Arena_khajiit_female_walk_r02.png",
+    "img/characters/$Arena_khajiit_male_base.png",
+    "img/characters/$Arena_khajiit_male_r02.png",
+    "img/characters/$Arena_khajiit_male_walk_r02.png",
+    "img/characters/$Arena_lizard_man_walk_v01.png",
+    "img/characters/$Arena_mage_walk_v01.png",
+    "img/characters/$Arena_minotaur_walk_v01.png",
+    "img/characters/$Arena_nord_female_base.png",
+    "img/characters/$Arena_nord_female_r02.png",
+    "img/characters/$Arena_nord_female_walk_r02.png",
+    "img/characters/$Arena_nord_male_base.png",
+    "img/characters/$Arena_nord_male_r02.png",
+    "img/characters/$Arena_nord_male_walk_r02.png",
+    "img/characters/$Arena_orc_walk_v01.png",
+    "img/characters/$Arena_rat_walk_r02.png",
+    "img/characters/$Arena_redguard_female_base.png",
+    "img/characters/$Arena_redguard_female_r02.png",
+    "img/characters/$Arena_redguard_female_walk_r02.png",
+    "img/characters/$Arena_redguard_male_base.png",
+    "img/characters/$Arena_redguard_male_r02.png",
+    "img/characters/$Arena_redguard_male_walk_r02.png",
+    "img/characters/$Arena_skeleton_walk_v01.png",
+    "img/characters/$Arena_snow_wolf_walk_v01.png",
+    "img/characters/$Arena_spider_walk_v01.png",
+    "img/characters/$Arena_troll_walk_v01.png",
+    "img/characters/$Arena_warrior_walk_v01.png",
+    "img/characters/$Arena_wolf_walk_v01.png",
+    "img/characters/$Arena_wood_elf_female_base.png",
+    "img/characters/$Arena_wood_elf_female_r02.png",
+    "img/characters/$Arena_wood_elf_female_walk_r02.png",
+    "img/characters/$Arena_wood_elf_male_base.png",
+    "img/characters/$Arena_wood_elf_male_r02.png",
+    "img/characters/$Arena_wood_elf_male_walk_r02.png",
+    "img/characters/$Arena_wraith_float_v01.png",
+    "img/characters/$Arena_zombie_walk_v01.png",
+    "img/enemies/Arena_Combat_enemy_2_r01.png",
+    "img/enemies/Arena_Combat_enemy_3_r01.png",
+    "img/enemies/Arena_Combat_ghost_v01.png",
+    "img/enemies/Arena_Combat_ghoul_v01.png",
+    "img/enemies/Arena_Combat_goblin_r03.png",
+    "img/enemies/Arena_Combat_hell_hound_v01.png",
+    "img/enemies/Arena_Combat_ice_golem_v01.png",
+    "img/enemies/Arena_Combat_iron_golem_v01.png",
+    "img/enemies/Arena_Combat_lizard_man_r03.png",
+    "img/enemies/Arena_Combat_mage_v01.png",
+    "img/enemies/Arena_Combat_minotaur_v01.png",
+    "img/enemies/Arena_Combat_orc_v01.png",
+    "img/enemies/Arena_Combat_rat_r01.png",
+    "img/enemies/Arena_Combat_rat_r02.png",
+    "img/enemies/Arena_Combat_skeleton_v01.png",
+    "img/enemies/Arena_Combat_snow_wolf_v01.png",
+    "img/enemies/Arena_Combat_spider_v01.png",
+    "img/enemies/Arena_Combat_troll_v01.png",
+    "img/enemies/Arena_Combat_warrior_v01.png",
+    "img/enemies/Arena_Combat_wolf_v01.png",
+    "img/enemies/Arena_Combat_wraith_v01.png",
+    "img/enemies/Arena_Combat_zombie_v01.png",
+    "img/faces/Arena_Blubamka_V01.png",
+    "img/faces/Arena_Breton_Pilot.png",
+    "img/faces/Arena_Hammerfell_Artisan_V01.png",
+    "img/faces/Arena_Hammerfell_Elder_V01.png",
+    "img/faces/Arena_Hammerfell_Guardvariant_V01.png",
+    "img/faces/Arena_Hammerfell_Traveler_V01.png",
+    "img/faces/Arena_Rihad_Civilian_V01.png",
+    "img/faces/Arena_Rihad_Guard_V01.png",
+    "img/faces/Arena_Rihad_Informant_V01.png",
+    "img/faces/Arena_Rihad_Innkeeper_V01.png",
+    "img/faces/Arena_Thelen_V01.png",
+    "img/faces/Arena_Winterhold_Guard_V01.png",
+    "img/faces/Arena_Winterhold_Resident_V01.png",
+    "img/faces/Arena_Winterhold_Woman_V01.png",
+    "img/faces/Arena_argonian_female_base.png",
+    "img/faces/Arena_argonian_female_pose_r03.png",
+    "img/faces/Arena_argonian_female_r02.png",
+    "img/faces/Arena_argonian_male_base.png",
+    "img/faces/Arena_argonian_male_pose_r03.png",
+    "img/faces/Arena_argonian_male_r02.png",
+    "img/faces/Arena_breton_female_r02.png",
+    "img/faces/Arena_breton_male_base.png",
+    "img/faces/Arena_breton_male_r02.png",
+    "img/faces/Arena_dark_elf_female_base.png",
+    "img/faces/Arena_dark_elf_female_r02.png",
+    "img/faces/Arena_dark_elf_male_base.png",
+    "img/faces/Arena_dark_elf_male_r02.png",
+    "img/faces/Arena_high_elf_female_base.png",
+    "img/faces/Arena_high_elf_female_r02.png",
+    "img/faces/Arena_high_elf_male_base.png",
+    "img/faces/Arena_high_elf_male_r02.png",
+    "img/faces/Arena_khajiit_female_base.png",
+    "img/faces/Arena_khajiit_female_pose_r03.png",
+    "img/faces/Arena_khajiit_female_r02.png",
+    "img/faces/Arena_khajiit_male_base.png",
+    "img/faces/Arena_khajiit_male_pose_r03.png",
+    "img/faces/Arena_khajiit_male_r02.png",
+    "img/faces/Arena_nord_female_base.png",
+    "img/faces/Arena_nord_female_r02.png",
+    "img/faces/Arena_nord_male_base.png",
+    "img/faces/Arena_nord_male_r02.png",
+    "img/faces/Arena_redguard_female_base.png",
+    "img/faces/Arena_redguard_female_r02.png",
+    "img/faces/Arena_redguard_male_base.png",
+    "img/faces/Arena_redguard_male_r02.png",
+    "img/faces/Arena_wood_elf_female_base.png",
+    "img/faces/Arena_wood_elf_female_r02.png",
+    "img/faces/Arena_wood_elf_male_base.png",
+    "img/faces/Arena_wood_elf_male_r02.png",
+    "img/pictures/Arena_Fortress_Panels_V01.png",
+    "img/pictures/Arena_Guild_Window_MU2_V01.png",
+    "img/pictures/Arena_M03_Circulation_V01.png",
+    "img/pictures/Arena_M03_QuestIcons_V01.png",
+    "img/pictures/Arena_MQ02_Ria_piloto_v01.png",
+    "img/pictures/Arena_Rihad_Outskirts_Battle_V01.png",
+    "img/pictures/Arena_argonian_female_base_side.png",
+    "img/pictures/Arena_argonian_female_r02_side.png",
+    "img/pictures/Arena_argonian_male_base_side.png",
+    "img/pictures/Arena_argonian_male_r02_side.png",
+    "img/pictures/Arena_breton_female_r02_side.png",
+    "img/pictures/Arena_breton_male_base_side.png",
+    "img/pictures/Arena_breton_male_r02_side.png",
+    "img/pictures/Arena_dark_elf_female_base_side.png",
+    "img/pictures/Arena_dark_elf_female_r02_side.png",
+    "img/pictures/Arena_dark_elf_male_base_side.png",
+    "img/pictures/Arena_dark_elf_male_r02_side.png",
+    "img/pictures/Arena_high_elf_female_base_side.png",
+    "img/pictures/Arena_high_elf_female_r02_side.png",
+    "img/pictures/Arena_high_elf_male_base_side.png",
+    "img/pictures/Arena_high_elf_male_r02_side.png",
+    "img/pictures/Arena_intro_I01_r02.png",
+    "img/pictures/Arena_intro_I02_r02.png",
+    "img/pictures/Arena_intro_I03_r02.png",
+    "img/pictures/Arena_intro_I04_r02.png",
+    "img/pictures/Arena_intro_I05_r02.png",
+    "img/pictures/Arena_intro_R01_r02.png",
+    "img/pictures/Arena_intro_R02_r02.png",
+    "img/pictures/Arena_intro_R03_r02.png",
+    "img/pictures/Arena_intro_R04_r02.png",
+    "img/pictures/Arena_intro_R05_r02.png",
+    "img/pictures/Arena_intro_R06_r02.png",
+    "img/pictures/Arena_intro_R07_r02.png",
+    "img/pictures/Arena_intro_R08_r02.png",
+    "img/pictures/Arena_intro_R09_r02.png",
+    "img/pictures/Arena_khajiit_female_base_side.png",
+    "img/pictures/Arena_khajiit_female_r02_side.png",
+    "img/pictures/Arena_khajiit_male_base_side.png",
+    "img/pictures/Arena_khajiit_male_r02_side.png",
+    "img/pictures/Arena_material_couro_v01.png",
+    "img/pictures/Arena_material_malha_v01.png",
+    "img/pictures/Arena_nord_female_base_side.png",
+    "img/pictures/Arena_nord_female_r02_side.png",
+    "img/pictures/Arena_nord_male_base_side.png",
+    "img/pictures/Arena_nord_male_r02_side.png",
+    "img/pictures/Arena_redguard_female_base_side.png",
+    "img/pictures/Arena_redguard_female_r02_side.png",
+    "img/pictures/Arena_redguard_male_base_side.png",
+    "img/pictures/Arena_redguard_male_r02_side.png",
+    "img/pictures/Arena_weapon_dagger_r02.png",
+    "img/pictures/Arena_weapon_sword_r02.png",
+    "img/pictures/Arena_wood_elf_female_base_side.png",
+    "img/pictures/Arena_wood_elf_female_r02_side.png",
+    "img/pictures/Arena_wood_elf_male_base_side.png",
+    "img/pictures/Arena_wood_elf_male_r02_side.png",
+    "img/pictures/arena_breta_costas_v01.png",
+    "img/pictures/arena_breta_frente_v01.png",
+    "img/pictures/arena_breta_lateral_v01.png",
+    "img/pictures/arena_breta_retrato_v01.png",
+    "img/pictures/arena_dungeon_estudo_r02.png",
+    "img/pictures/arena_icones_v01.png",
+    "img/pictures/arena_platform_r03.png",
+    "img/pictures/arena_rato_bote_r03.png",
+    "img/pictures/arena_rato_respiracao_v01.png",
+    "img/pictures/arena_ria_narrativa_r02.png",
+    "img/pictures/arena_ria_sonho_v01.png",
+    "img/sv_actors/Arena_Combat_argonian_female_r01.png",
+    "img/sv_actors/Arena_Combat_argonian_female_r03.png",
+    "img/sv_actors/Arena_Combat_argonian_male_r01.png",
+    "img/sv_actors/Arena_Combat_argonian_male_r03.png",
+    "img/sv_actors/Arena_Combat_breton-female_r01.png",
+    "img/sv_actors/Arena_Combat_breton_female_r02.png",
+    "img/sv_actors/Arena_Combat_breton_male_r01.png",
+    "img/sv_actors/Arena_Combat_breton_male_r03.png",
+    "img/sv_actors/Arena_Combat_dark_elf_female_r01.png",
+    "img/sv_actors/Arena_Combat_dark_elf_female_r03.png",
+    "img/sv_actors/Arena_Combat_dark_elf_male_r01.png",
+    "img/sv_actors/Arena_Combat_dark_elf_male_r03.png",
+    "img/sv_actors/Arena_Combat_high_elf_female_r01.png",
+    "img/sv_actors/Arena_Combat_high_elf_female_r03.png",
+    "img/sv_actors/Arena_Combat_high_elf_male_r01.png",
+    "img/sv_actors/Arena_Combat_high_elf_male_r03.png",
+    "img/sv_actors/Arena_Combat_khajiit_female_r01.png",
+    "img/sv_actors/Arena_Combat_khajiit_female_r03.png",
+    "img/sv_actors/Arena_Combat_khajiit_male_r01.png",
+    "img/sv_actors/Arena_Combat_khajiit_male_r03.png",
+    "img/sv_actors/Arena_Combat_nord_female_r01.png",
+    "img/sv_actors/Arena_Combat_nord_female_r03.png",
+    "img/sv_actors/Arena_Combat_nord_male_r01.png",
+    "img/sv_actors/Arena_Combat_nord_male_r03.png",
+    "img/sv_actors/Arena_Combat_redguard_female_r01.png",
+    "img/sv_actors/Arena_Combat_redguard_female_r03.png",
+    "img/sv_actors/Arena_Combat_redguard_male_r01.png",
+    "img/sv_actors/Arena_Combat_redguard_male_r03.png",
+    "img/sv_actors/Arena_Combat_wood_elf_female_r01.png",
+    "img/sv_actors/Arena_Combat_wood_elf_female_r03.png",
+    "img/sv_actors/Arena_Combat_wood_elf_male_r01.png",
+    "img/sv_actors/Arena_Combat_wood_elf_male_r03.png",
+    "img/sv_actors/Arena_argonian_female_base.png",
+    "img/sv_actors/Arena_argonian_female_r02.png",
+    "img/sv_actors/Arena_argonian_male_base.png",
+    "img/sv_actors/Arena_argonian_male_r02.png",
+    "img/sv_actors/Arena_breton_female_base.png",
+    "img/sv_actors/Arena_breton_female_r02.png",
+    "img/sv_actors/Arena_breton_male_base.png",
+    "img/sv_actors/Arena_breton_male_r02.png",
+    "img/sv_actors/Arena_dark_elf_female_base.png",
+    "img/sv_actors/Arena_dark_elf_female_r02.png",
+    "img/sv_actors/Arena_dark_elf_male_base.png",
+    "img/sv_actors/Arena_dark_elf_male_r02.png",
+    "img/sv_actors/Arena_high_elf_female_base.png",
+    "img/sv_actors/Arena_high_elf_female_r02.png",
+    "img/sv_actors/Arena_high_elf_male_base.png",
+    "img/sv_actors/Arena_high_elf_male_r02.png",
+    "img/sv_actors/Arena_khajiit_female_base.png",
+    "img/sv_actors/Arena_khajiit_female_r02.png",
+    "img/sv_actors/Arena_khajiit_male_base.png",
+    "img/sv_actors/Arena_khajiit_male_r02.png",
+    "img/sv_actors/Arena_nord_female_base.png",
+    "img/sv_actors/Arena_nord_female_r02.png",
+    "img/sv_actors/Arena_nord_male_base.png",
+    "img/sv_actors/Arena_nord_male_r02.png",
+    "img/sv_actors/Arena_redguard_female_base.png",
+    "img/sv_actors/Arena_redguard_female_r02.png",
+    "img/sv_actors/Arena_redguard_male_base.png",
+    "img/sv_actors/Arena_redguard_male_r02.png",
+    "img/sv_actors/Arena_wood_elf_female_base.png",
+    "img/sv_actors/Arena_wood_elf_female_r02.png",
+    "img/sv_actors/Arena_wood_elf_male_base.png",
+    "img/sv_actors/Arena_wood_elf_male_r02.png",
+    "img/tilesets/Arena_Dungeon_M14.png",
+    "img/tilesets/Arena_Dungeon_M14_R02.png",
+    "img/tilesets/Arena_Dungeon_M14_R03.png",
+    "img/tilesets/Arena_Fang_Lava_V01_A1.png",
+    "img/tilesets/Arena_Fang_Mine_V01_C.png",
+    "img/tilesets/Arena_Fortress_Ice_V01_C.png",
+    "img/tilesets/Arena_Hammerfell_Facades_V01_D.png",
+    "img/tilesets/Arena_Hammerfell_Interior_Decor_V01_D.png",
+    "img/tilesets/Arena_Inn_Bed_V01_E.png",
+    "img/tilesets/Arena_Labyrinthian_V01_C.png",
+    "img/tilesets/Arena_M02_Scenery_V01_E.png",
+    "img/tilesets/Arena_Mine_Objects_V01_D.png",
+    "img/tilesets/Arena_Prison_R04.png",
+    "img/tilesets/Arena_Rihad_Exterior_V01_C.png",
+    "img/tilesets/Arena_Rihad_Interiors_V01_C.png",
+    "img/tilesets/Arena_Rihad_Interiors_V01_D.png",
+    "img/tilesets/Arena_Rihad_Lateral_Exterior_V01_D.png",
+    "img/tilesets/Arena_Rihad_Lateral_Interior_V01_D.png",
+    "img/tilesets/Arena_Shared_Castle_Stone_V01_C.png",
+    "img/tilesets/Arena_Stone_M01.png",
+    "img/tilesets/Arena_Stonekeep_KL_V01_D.png",
+    "img/tilesets/Arena_Water_M14_R02_A1.png",
+    "img/tilesets/Arena_Winterhold_Guild_V01_C.png",
+    "img/tilesets/Arena_Winterhold_Guild_V01_D.png",
+    "img/tilesets/Arena_Winterhold_V01_C.png",
+    "img/tilesets/Arena_Winterhold_V01_D.png",
+    "img/titles1/Arena_title_v01.png",
+    "img/titles2/Arena_logo_v01.png",
+    "js/libs/fpsmeter.js",
+    "js/libs/iphone-inline-video.browser.js",
+    "js/libs/lz-string.js",
+    "js/libs/pixi-picture.js",
+    "js/libs/pixi-tilemap.js",
+    "js/libs/pixi.js",
+    "js/main.js",
+    "js/plugins.js",
+    "js/plugins/Arena_Abilities.js",
+    "js/plugins/Arena_AbilityLab.js",
+    "js/plugins/Arena_ArchitectureLab.js",
+    "js/plugins/Arena_ArtPreview.js",
+    "js/plugins/Arena_Attributes.js",
+    "js/plugins/Arena_BalanceLab.js",
+    "js/plugins/Arena_Battle.js",
+    "js/plugins/Arena_BattleMotion.js",
+    "js/plugins/Arena_BattleUI.js",
+    "js/plugins/Arena_CampaignConfig.js",
+    "js/plugins/Arena_CharacterCreation.js",
+    "js/plugins/Arena_Continuation.js",
+    "js/plugins/Arena_Court.js",
+    "js/plugins/Arena_CourtDelivery.js",
+    "js/plugins/Arena_DebugHub.js",
+    "js/plugins/Arena_Dungeon.js",
+    "js/plugins/Arena_Encounters.js",
+    "js/plugins/Arena_FangCells.js",
+    "js/plugins/Arena_FangLava.js",
+    "js/plugins/Arena_FangLavaStudy.js",
+    "js/plugins/Arena_Ghost.js",
+    "js/plugins/Arena_Ghoul.js",
+    "js/plugins/Arena_HammerfellDungeon39.js",
+    "js/plugins/Arena_Inventory.js",
+    "js/plugins/Arena_LizardPatrol.js",
+    "js/plugins/Arena_Loot.js",
+    "js/plugins/Arena_Minotaur.js",
+    "js/plugins/Arena_NPCDialogues.js",
+    "js/plugins/Arena_Narrative.js",
+    "js/plugins/Arena_Orc.js",
+    "js/plugins/Arena_Persistence.js",
+    "js/plugins/Arena_QuestJournal.js",
+    "js/plugins/Arena_QuestNotices.js",
+    "js/plugins/Arena_Quests.js",
+    "js/plugins/Arena_Recovery.js",
+    "js/plugins/Arena_Resources.js",
+    "js/plugins/Arena_RiaVision.js",
+    "js/plugins/Arena_Rihad.js",
+    "js/plugins/Arena_RihadArchitecture.js",
+    "js/plugins/Arena_RihadDecor.js",
+    "js/plugins/Arena_RihadDirections.js",
+    "js/plugins/Arena_Runtime.js",
+    "js/plugins/Arena_Scenery.js",
+    "js/plugins/Arena_Skeleton.js",
+    "js/plugins/Arena_Spider.js",
+    "js/plugins/Arena_Stonekeep.js",
+    "js/plugins/Arena_StonekeepAccess.js",
+    "js/plugins/Arena_StonekeepRuntimeProof.js",
+    "js/plugins/Arena_StonekeepWhole.js",
+    "js/plugins/Arena_TechnicalPreview.js",
+    "js/plugins/Arena_TitleArt.js",
+    "js/plugins/Arena_Wolf.js",
+    "js/plugins/Arena_WorldMap.js",
+    "js/plugins/Community_Basic.js",
+    "js/plugins/MV_AbilityRules.js",
+    "js/plugins/MV_ArchitecturePlanes.js",
+    "js/plugins/MV_AttributePoints.js",
+    "js/plugins/MV_BattleSlots.js",
+    "js/plugins/MV_CampaignConfig.js",
+    "js/plugins/MV_ChapterContinuation.js",
+    "js/plugins/MV_CharacterRules.js",
+    "js/plugins/MV_EncounterRules.js",
+    "js/plugins/MV_EquipmentTransaction.js",
+    "js/plugins/MV_JournalModel.js",
+    "js/plugins/MV_LootRules.js",
+    "js/plugins/MV_MotionTimeline.js",
+    "js/plugins/MV_NarrativePages.js",
+    "js/plugins/MV_QuestRules.js",
+    "js/plugins/MV_ResourceProgression.js",
+    "js/plugins/MV_StateStore.js",
+    "js/plugins/MV_WebStorageNamespace.js",
+    "js/rpg_core.js",
+    "js/rpg_managers.js",
+    "js/rpg_objects.js",
+    "js/rpg_scenes.js",
+    "js/rpg_sprites.js",
+    "js/rpg_windows.js",
+    "tools/pages-package-policy.json",
+    "doc/evidencias/mq02-preview-42bd59e/**"
+  ],
+  "protectedFields": [
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/fang"
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/doors"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "pointer": "/maps/0/sprites"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "pointer": "/maps/1"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "pointer": "/maps/2"
+    }
+  ],
+  "assets": [
+    {
+      "path": "img/characters/!Arena_Stonekeep_NBones1_V01.png",
+      "sha256": "99c46cbf75836ab00a67dfbb6070719bb63e67e3b06c89ddaefd91b5d396f0b2",
+      "size": [
+        96,
+        96
+      ],
+      "approvedFrom": {
+        "ref": "c5e7ab96f020c08d6bf3bae1bc35b990316c2dde",
+        "path": "art/candidates/stonekeep-nbones1-v01/nbones1-pile-ew.png"
+      }
+    }
+  ],
+  "counts": [
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/encounters/entries",
+      "equals": 180
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/doors",
+      "equals": 70
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/treasures",
+      "equals": 22
+    },
+    {
+      "path": "data/ArenaRecovery.json",
+      "pointer": "/restPoints",
+      "where": {
+        "field": "mapId",
+        "equals": 15
+      },
+      "equals": 6
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "torch"
+      },
+      "equals": 7
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "barrel"
+      },
+      "equals": 8
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "baggage"
+      },
+      "equals": 3
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "table1"
+      },
+      "equals": 32
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "table3"
+      },
+      "equals": 5
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "skel01"
+      },
+      "equals": 10
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "skel03"
+      },
+      "equals": 9
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "nbones1"
+      },
+      "equals": 16
+    }
+  ],
+  "stonekeep": {
+    "plan": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+    "runtime": "data/ArenaM02DungeonObjects.json",
+    "map": "data/Map015.json",
+    "mapId": 15,
+    "kind": "nbones1",
+    "file": "!Arena_Stonekeep_NBones1_V01",
+    "coordinates": [
+      {
+        "original": [
+          55,
+          4
+        ],
+        "projected": [
+          105,
+          15
+        ],
+        "eventId": 958
+      },
+      {
+        "original": [
+          13,
+          8
+        ],
+        "projected": [
+          231,
+          27
+        ],
+        "eventId": 959
+      },
+      {
+        "original": [
+          11,
+          14
+        ],
+        "projected": [
+          237,
+          45
+        ],
+        "eventId": 960
+      },
+      {
+        "original": [
+          4,
+          17
+        ],
+        "projected": [
+          258,
+          54
+        ],
+        "eventId": 961
+      },
+      {
+        "original": [
+          12,
+          20
+        ],
+        "projected": [
+          234,
+          63
+        ],
+        "eventId": 962
+      },
+      {
+        "original": [
+          60,
+          20
+        ],
+        "projected": [
+          90,
+          63
+        ],
+        "eventId": 963
+      },
+      {
+        "original": [
+          11,
+          29
+        ],
+        "projected": [
+          237,
+          90
+        ],
+        "eventId": 964
+      },
+      {
+        "original": [
+          13,
+          33
+        ],
+        "projected": [
+          231,
+          102
+        ],
+        "eventId": 965
+      },
+      {
+        "original": [
+          20,
+          38
+        ],
+        "projected": [
+          210,
+          117
+        ],
+        "eventId": 966
+      },
+      {
+        "original": [
+          23,
+          41
+        ],
+        "projected": [
+          201,
+          126
+        ],
+        "eventId": 967
+      },
+      {
+        "original": [
+          12,
+          44
+        ],
+        "projected": [
+          234,
+          135
+        ],
+        "eventId": 968
+      },
+      {
+        "original": [
+          8,
+          45
+        ],
+        "projected": [
+          246,
+          138
+        ],
+        "eventId": 969
+      },
+      {
+        "original": [
+          3,
+          55
+        ],
+        "projected": [
+          261,
+          168
+        ],
+        "eventId": 970
+      },
+      {
+        "original": [
+          8,
+          59
+        ],
+        "projected": [
+          246,
+          180
+        ],
+        "eventId": 971
+      },
+      {
+        "original": [
+          4,
+          60
+        ],
+        "projected": [
+          258,
+          183
+        ],
+        "eventId": 972
+      },
+      {
+        "original": [
+          18,
+          61
+        ],
+        "projected": [
+          216,
+          186
+        ],
+        "eventId": 973
+      }
+    ],
+    "totalDecorations": 90,
+    "physics": {
+      "collision": "flat",
+      "priorityType": 0,
+      "through": true,
+      "singleFrame": [
+        96,
+        96
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "visualCells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "direction": 2
+    },
+    "preserve": {
+      "tiles": true,
+      "previousEvents": true,
+      "previousDecorations": true
+    },
+    "floor": {
+      "tilesets": "data/Tilesets.json",
+      "region": 4
+    }
+  },
+  "integration": {
+    "main": {
+      "ref": "refs/remotes/origin/main",
+      "required": false
+    },
+    "develop": {
+      "ref": "refs/remotes/origin/develop",
+      "required": false
+    }
+  },
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Map026.json",
+        "data/ArenaHammerfellDungeon39.json",
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+      "contentPaths": [
+        "art/candidates/spellsword-v02/**",
+        "img/characters/!Arena_Spellsword_V02.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}

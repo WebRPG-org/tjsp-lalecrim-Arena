@@ -2669,6 +2669,582 @@
         ],
         "sourceResource": "SKEL03.IMG",
         "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.55.4",
+        "kind": "nbones1",
+        "original": [
+          55,
+          4
+        ],
+        "origin": [
+          105,
+          15
+        ],
+        "eventId": 958,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.13.8",
+        "kind": "nbones1",
+        "original": [
+          13,
+          8
+        ],
+        "origin": [
+          231,
+          27
+        ],
+        "eventId": 959,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.11.14",
+        "kind": "nbones1",
+        "original": [
+          11,
+          14
+        ],
+        "origin": [
+          237,
+          45
+        ],
+        "eventId": 960,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.4.17",
+        "kind": "nbones1",
+        "original": [
+          4,
+          17
+        ],
+        "origin": [
+          258,
+          54
+        ],
+        "eventId": 961,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.12.20",
+        "kind": "nbones1",
+        "original": [
+          12,
+          20
+        ],
+        "origin": [
+          234,
+          63
+        ],
+        "eventId": 962,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.60.20",
+        "kind": "nbones1",
+        "original": [
+          60,
+          20
+        ],
+        "origin": [
+          90,
+          63
+        ],
+        "eventId": 963,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.11.29",
+        "kind": "nbones1",
+        "original": [
+          11,
+          29
+        ],
+        "origin": [
+          237,
+          90
+        ],
+        "eventId": 964,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.13.33",
+        "kind": "nbones1",
+        "original": [
+          13,
+          33
+        ],
+        "origin": [
+          231,
+          102
+        ],
+        "eventId": 965,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.20.38",
+        "kind": "nbones1",
+        "original": [
+          20,
+          38
+        ],
+        "origin": [
+          210,
+          117
+        ],
+        "eventId": 966,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.23.41",
+        "kind": "nbones1",
+        "original": [
+          23,
+          41
+        ],
+        "origin": [
+          201,
+          126
+        ],
+        "eventId": 967,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.12.44",
+        "kind": "nbones1",
+        "original": [
+          12,
+          44
+        ],
+        "origin": [
+          234,
+          135
+        ],
+        "eventId": 968,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.8.45",
+        "kind": "nbones1",
+        "original": [
+          8,
+          45
+        ],
+        "origin": [
+          246,
+          138
+        ],
+        "eventId": 969,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.3.55",
+        "kind": "nbones1",
+        "original": [
+          3,
+          55
+        ],
+        "origin": [
+          261,
+          168
+        ],
+        "eventId": 970,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.8.59",
+        "kind": "nbones1",
+        "original": [
+          8,
+          59
+        ],
+        "origin": [
+          246,
+          180
+        ],
+        "eventId": 971,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.4.60",
+        "kind": "nbones1",
+        "original": [
+          4,
+          60
+        ],
+        "origin": [
+          258,
+          183
+        ],
+        "eventId": 972,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
+      },
+      {
+        "id": "MQ02.stonekeep.nbones1.18.61",
+        "kind": "nbones1",
+        "original": [
+          18,
+          61
+        ],
+        "origin": [
+          216,
+          186
+        ],
+        "eventId": 973,
+        "file": "!Arena_Stonekeep_NBones1_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "NBONES1.IMG",
+        "contractApproval": "720a5cca6b208a45c6f5c8cb27bc57420c8daf4f / owner approved distribution"
       }
     ]
   },

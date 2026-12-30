@@ -1,0 +1,959 @@
+{
+  "base": "f9435037b7c83c6a0e40377c2cb044228efacdf1",
+  "sourceRecordedMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "layerCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+  "infCacheSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+  "method": "Cached original MAP1/FLOR + INF and current projection; no fresh decoding, original behavior or visual certification inferred",
+  "confirmed": 16,
+  "records": [
+    {
+      "original": [
+        55,
+        4
+      ],
+      "map015": [
+        105,
+        15
+      ],
+      "eventId": 958,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          105,
+          15
+        ],
+        [
+          106,
+          15
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        313,
+        314
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 6,
+          "name": "Esqueleto / stonekeep.passage.skeleton.04",
+          "position": [
+            102,
+            15
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Esqueleto / stonekeep.passage.skeleton.06",
+          "position": [
+            102,
+            18
+          ]
+        }
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        13,
+        8
+      ],
+      "map015": [
+        231,
+        27
+      ],
+      "eventId": 959,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          231,
+          27
+        ],
+        [
+          232,
+          27
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        10,
+        9
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        11,
+        14
+      ],
+      "map015": [
+        237,
+        45
+      ],
+      "eventId": 960,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          237,
+          45
+        ],
+        [
+          238,
+          45
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        10,
+        9
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 804,
+          "name": "aranha",
+          "position": [
+            237,
+            48
+          ]
+        },
+        {
+          "id": 839,
+          "name": "Tesouro de Stonekeep",
+          "position": [
+            237,
+            42
+          ]
+        }
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        4,
+        17
+      ],
+      "map015": [
+        258,
+        54
+      ],
+      "eventId": 961,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          258,
+          54
+        ],
+        [
+          259,
+          54
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        12,
+        20
+      ],
+      "map015": [
+        234,
+        63
+      ],
+      "eventId": 962,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          234,
+          63
+        ],
+        [
+          235,
+          63
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          5
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        60,
+        20
+      ],
+      "map015": [
+        90,
+        63
+      ],
+      "eventId": 963,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          90,
+          63
+        ],
+        [
+          91,
+          63
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        314,
+        315
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        11,
+        29
+      ],
+      "map015": [
+        237,
+        90
+      ],
+      "eventId": 964,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          237,
+          90
+        ],
+        [
+          238,
+          90
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 738,
+          "name": "esqueleto",
+          "position": [
+            234,
+            93
+          ]
+        },
+        {
+          "id": 952,
+          "name": "Objeto de Stonekeep / MQ02.stonekeep.skel03.12.28",
+          "position": [
+            234,
+            87
+          ]
+        }
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        13,
+        33
+      ],
+      "map015": [
+        231,
+        102
+      ],
+      "eventId": 965,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          231,
+          102
+        ],
+        [
+          232,
+          102
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 742,
+          "name": "esqueleto",
+          "position": [
+            234,
+            105
+          ]
+        }
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        20,
+        38
+      ],
+      "map015": [
+        210,
+        117
+      ],
+      "eventId": 966,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          210,
+          117
+        ],
+        [
+          211,
+          117
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        23,
+        41
+      ],
+      "map015": [
+        201,
+        126
+      ],
+      "eventId": 967,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 512,
+      "visualCells": [
+        [
+          201,
+          126
+        ],
+        [
+          202,
+          126
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        12,
+        44
+      ],
+      "map015": [
+        234,
+        135
+      ],
+      "eventId": 968,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          234,
+          135
+        ],
+        [
+          235,
+          135
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          5
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        8,
+        45
+      ],
+      "map015": [
+        246,
+        138
+      ],
+      "eventId": 969,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          246,
+          138
+        ],
+        [
+          247,
+          138
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        3,
+        55
+      ],
+      "map015": [
+        261,
+        168
+      ],
+      "eventId": 970,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          261,
+          168
+        ],
+        [
+          262,
+          168
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        2,
+        1
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 754,
+          "name": "ghoul",
+          "position": [
+            261,
+            171
+          ]
+        }
+      ],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        8,
+        59
+      ],
+      "map015": [
+        246,
+        180
+      ],
+      "eventId": 971,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          246,
+          180
+        ],
+        [
+          247,
+          180
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        4,
+        60
+      ],
+      "map015": [
+        258,
+        183
+      ],
+      "eventId": 972,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          258,
+          183
+        ],
+        [
+          259,
+          183
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        9,
+        10
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          1
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    },
+    {
+      "original": [
+        18,
+        61
+      ],
+      "map015": [
+        216,
+        186
+      ],
+      "eventId": 973,
+      "resource": "NBONES1.IMG",
+      "map1": "0x8003",
+      "flor": 1536,
+      "visualCells": [
+        [
+          216,
+          186
+        ],
+        [
+          217,
+          186
+        ]
+      ],
+      "regions": [
+        4,
+        4
+      ],
+      "floorTiles": [
+        1,
+        2
+      ],
+      "neighborhoodRegions": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventsOnVisualCells": [],
+      "conflicts": false
+    }
+  ]
+}

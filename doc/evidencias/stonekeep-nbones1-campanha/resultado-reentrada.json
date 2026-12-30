@@ -1,0 +1,1107 @@
+{
+  "focus": "fresh-map-reentry",
+  "baseline": false,
+  "afterRouteCore": {
+    "character": {
+      "actorId": 1,
+      "raceId": "breton",
+      "genderId": "female",
+      "baseVisualId": "breton.female.base"
+    },
+    "quests": {
+      "MQ01": {
+        "stage": 40,
+        "objectives": {
+          "rubyKey": true,
+          "cellDoor": true,
+          "shiftGate": true
+        },
+        "completed": true,
+        "receipts": {
+          "MQ01.cell-door": {
+            "sourceId": "MQ01.ruby-key",
+            "itemId": 1,
+            "quantity": 1,
+            "kind": "consume"
+          }
+        }
+      },
+      "MQ02": {
+        "stage": 40,
+        "objectives": {
+          "stonekeepKnown": true
+        },
+        "completed": false,
+        "receipts": {}
+      }
+    },
+    "sources": {
+      "MQ01.ruby-key": {
+        "grants": 1,
+        "retired": true
+      }
+    },
+    "progression": {
+      "choices": {}
+    },
+    "hotbar": {},
+    "favorites": [],
+    "gold": 0,
+    "items": {},
+    "weapons": {},
+    "armors": {},
+    "resources": {
+      "hp": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "mp": {
+        "current": 50,
+        "maximum": 50,
+        "base": 50,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "vigor": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "initialBonus": 0,
+        "modifiers": 0
+      },
+      "level": 1,
+      "baselineLevel": 1,
+      "choices": {},
+      "pending": []
+    },
+    "switches": {},
+    "exp": 0
+  },
+  "initialCore": {
+    "character": {
+      "actorId": 1,
+      "raceId": "breton",
+      "genderId": "female",
+      "baseVisualId": "breton.female.base"
+    },
+    "quests": {
+      "MQ01": {
+        "stage": 40,
+        "objectives": {
+          "rubyKey": true,
+          "cellDoor": true,
+          "shiftGate": true
+        },
+        "completed": true,
+        "receipts": {
+          "MQ01.cell-door": {
+            "sourceId": "MQ01.ruby-key",
+            "itemId": 1,
+            "quantity": 1,
+            "kind": "consume"
+          }
+        }
+      },
+      "MQ02": {
+        "stage": 40,
+        "objectives": {
+          "stonekeepKnown": true
+        },
+        "completed": false,
+        "receipts": {}
+      }
+    },
+    "sources": {
+      "MQ01.ruby-key": {
+        "grants": 1,
+        "retired": true
+      }
+    },
+    "progression": {
+      "choices": {}
+    },
+    "hotbar": {},
+    "favorites": [],
+    "gold": 0,
+    "items": {},
+    "weapons": {},
+    "armors": {},
+    "resources": {
+      "hp": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "mp": {
+        "current": 50,
+        "maximum": 50,
+        "base": 50,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "vigor": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "initialBonus": 0,
+        "modifiers": 0
+      },
+      "level": 1,
+      "baselineLevel": 1,
+      "choices": {},
+      "pending": []
+    },
+    "switches": {},
+    "exp": 0
+  },
+  "base": "f9435037b7c83c6a0e40377c2cb044228efacdf1",
+  "browser": "159.0.8154.113",
+  "results": [],
+  "loads": [],
+  "saves": [],
+  "ordinary": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 924,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 927,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 930,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 933,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 936,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 939,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 940,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 941,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 942,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 943,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 944,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 945,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 946,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 947,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 948,
+      "kind": "skel01",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 949,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 950,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 951,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 952,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 953,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 954,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 955,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 956,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 957,
+      "kind": "skel03",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    }
+  ],
+  "fang": "Unchanged protected source data; no repeated Fang browser route",
+  "reentryCount": 16,
+  "freshMapEventsRecreated": true,
+  "rebuilds": 0,
+  "connectivity": {
+    "newSolidCells": 0,
+    "floorAndFlagsChanges": 0
+  },
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "torches": 7,
+    "barrels": 8,
+    "baggage": 3,
+    "table1": 32,
+    "table3": 5,
+    "skel01": 10,
+    "skel03": 9,
+    "nbones1": 16
+  },
+  "limits": "Focused fresh Map015 reload; new Game_Event instances and16 NBONES1; no traversal/save loops/rebuilds repeated; no Fang route, personal or historical saves.",
+  "captures": {
+    "mif11-14-jogador.png": "8e428730bdc657e5c28bc3029ce2385360064116abf15f2b0dbf2df8bd929c53",
+    "mif11-29-jogador.png": "db932cfa3ebde565c1e55b39d06d8ec73fe36754f96a082f77f39dd1e602ea84",
+    "mif12-20-jogador.png": "eddf34fe69b129a8b7bfed60bd5cfc07926eaa7156f14aa7db3ba559f0bed332",
+    "mif12-44-jogador.png": "de87e94eb74c2c721db9fe97b62db75cf94030348952bf151362177fd2769bca",
+    "mif13-33-jogador.png": "5aecb13c9514f68ea852e87d15eda979dca7a5324704599516aa6148777c4c21",
+    "mif13-8-jogador.png": "8a7daec8002ee95ab8fe4a7ed6421e495fae187a54131606496e204f1b0f737d",
+    "mif18-61-jogador.png": "6e4b6c20e1899374abe91f46184ad373ffa62056faad68ca6f8973e33e30fe5f",
+    "mif20-38-jogador.png": "9c42c8744216344c67bf810e2fc781a7467ba8cd771fd0f117f7d29fb5b806d1",
+    "mif23-41-jogador.png": "f1f472cfb5c0a79b10d046d30562ea1ad132d5e63b6821d11863a16d38f7809f",
+    "mif3-55-jogador.png": "06735eeda4ec097bd6004cf5163ab6fbc01aa19e5b77211cb7535d381114cf5d",
+    "mif4-17-jogador.png": "d7dac70e8938860124bf65a2df4169de5e9fe6f9db8d30989aa4e01f70dc09f6",
+    "mif4-60-jogador.png": "0403eeb863fd8bda486b0e0d903ec713871eead68d90ade5eab96cd216ca98c9",
+    "mif55-4-jogador.png": "507cdba00b68f28ca67ae3bf159307eaf6083008f90303d9eaba2f3ddaccad21",
+    "mif60-20-jogador.png": "9d92bcb7ff79e60ffb100211728e8a0f942cd313327a9e99f9d77c08abedf4a3",
+    "mif8-45-jogador.png": "5df36ac33602d713dbc0e277b766f45a39641e2211b1c0bc0494804278a647b9",
+    "mif8-59-jogador.png": "5c63c3a09dbf221b454e7313372ce190c105a91be0cab1786bf0a5f68cd83461"
+  },
+  "reportLabelCorrection": {
+    "reason": "Inherited legacy Fang wording corrected in summary only; no assertion/result changed",
+    "rawTechnicalPath": "tmp\\stonekeep-nbones1-campanha\\resultado-reentrada-raw.json",
+    "rawSha256": "957ad7c0218fc32d41db5ef9918203a6d6915ad10b06c3e25d2d924c81951bd6"
+  }
+}
