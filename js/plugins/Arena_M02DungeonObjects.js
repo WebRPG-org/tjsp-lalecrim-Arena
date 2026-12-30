@@ -1,5 +1,5 @@
 /*:
- * @plugindesc v0.3.2 Artes e bases explícitas multicélula M02; retomada segura.
+ * @plugindesc v0.3.3 Artes e bases explícitas multicélula M02; retomada segura.
  * @author Codex
  * @help IDs/quests/recibos preservados. Bases novas no cadastro, não na extensão visual.
  * Não troca namespace, concede loot ou reabre portas. Fonte: M02_OBJETOS_DUNGEONS.
@@ -27,7 +27,8 @@ var ArenaM02DungeonObjects;
     var table1=s.kind==='table1'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0;
     var table3=s.kind==='table3'&&s.singleFrame[0]===144&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===0&&s.renderOffset[1]===0;
     var skel01=s.kind==='skel01'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0&&s.collision==='flat'&&a.length===1;
-    if(!table1&&!table3&&!skel01)throw Error('Objetos M02: quadro/offset fora do contrato aprovado.');visualIndex[m.mapId][s.eventId]=s;
+    var skel03=s.kind==='skel03'&&s.singleFrame[0]===96&&s.singleFrame[1]===96&&s.renderOffset&&s.renderOffset[0]===24&&s.renderOffset[1]===0&&s.collision==='flat'&&a.length===1;
+    if(!table1&&!table3&&!skel01&&!skel03)throw Error('Objetos M02: quadro/offset fora do contrato aprovado.');visualIndex[m.mapId][s.eventId]=s;
    }
   });});
   return true;
