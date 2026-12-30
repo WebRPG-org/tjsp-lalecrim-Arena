@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
   "contract": "stonekeep-nbones1-tools-v1",
-  "contractSha256": "d19613c9be5f8138aa51790bf2638f116a57bce4bade63869e51ec0ef8cb900e",
+  "contractSha256": "ba0893530a05b2dcbf9989bc5de26138abae17fc2b82f6aeb699b6aca52c6184",
   "base": {
     "ref": "592f70476b60dc13f3af3d4e1410105ef89371b6",
     "commit": "592f70476b60dc13f3af3d4e1410105ef89371b6"
   },
   "delivery": {
-    "ref": "HEAD",
-    "commit": "2b75f1f42c4d4ccdc339f275eaac568c0ba70794"
+    "ref": "94616ed42362f418d3f533689f6acc379b3346d0",
+    "commit": "94616ed42362f418d3f533689f6acc379b3346d0"
   },
   "status": "technical_pass",
   "checks": [
@@ -18,12 +18,14 @@
       "required": true,
       "observed": {
         "changed": {
-          "count": 10,
+          "count": 12,
           "shown": [
             "doc/STONEKEEP_FAMILIAS_CONFERENCIA.md",
             "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
             "doc/evidencias/stonekeep-nbones1-conferencia/compatibilidade.txt",
+            "doc/evidencias/stonekeep-nbones1-conferencia/entrega-ferramentas.json",
             "doc/evidencias/stonekeep-nbones1-conferencia/familia.json",
+            "doc/evidencias/stonekeep-nbones1-conferencia/somente-leitura.json",
             "doc/evidencias/stonekeep-nbones1-conferencia/testes.txt",
             "tools/check-stonekeep-family.cjs",
             "tools/delivery-contracts/stonekeep-nbones1-sample-v1.json",
@@ -32,7 +34,7 @@
             "tools/verify-delivery.cjs"
           ],
           "omitted": 0,
-          "sha256": "d13a3944e0a32faa880c8221bf7a4e26cefc01f557ed7d664255caae4d189ec0"
+          "sha256": "f63bb40507c4dd0778b971ab19316d16b653b9e1a2606c4eed9bfd84f0783fb4"
         },
         "outsideScope": 0
       },
@@ -54,13 +56,19 @@
     },
     {
       "id": "assets",
-      "required": false,
-      "status": "not_declared"
+      "required": true,
+      "observed": {
+        "assetsCompared": 4
+      },
+      "status": "pass"
     },
     {
       "id": "counts",
-      "required": false,
-      "status": "not_declared"
+      "required": true,
+      "observed": {
+        "countsCompared": 2
+      },
+      "status": "pass"
     },
     {
       "id": "proposal.0",
