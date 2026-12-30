@@ -4,6 +4,8 @@ Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0
 
 ## Estado vigente — nove SKEL03 de cenário
 
+Conferência mecânica reutilizável: [comando parametrizado por família](STONEKEEP_FAMILIAS_CONFERENCIA.md). NBONES1: 16 registros/16 células originais em cache, zero cadastros; ausência esperada na fase de proposta, sem alterar a cobertura integrada. Amostra visual e contrato físico exigem avaliação própria, em branch separada.
+
 [Distribuição das nove posições, IDs 949–957 e verificações](STONEKEEP_SKEL03_CAMPANHA.md). Imagem `d7c65bb` e contrato `b04f788` aprovados pelo responsável; nove eventos transitáveis abaixo dos personagens, sem interação ou recompensa. Cobertura de adereços **74/194; 120 sem representação específica**, após 65/194 de SKEL01. Tocha846 e composição de MIF(25,57) preservadas; ressalva de contraste no piso cinza de MIF(38,10) registrada sem reabrir a arte.
 
 Preservados 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito barris/três bagagens/32 TABLE1/cinco TABLE3/dez SKEL01, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair. WARDROBE segue sem distribuição: imagem/transparência aprovadas, nichos físicos pendentes. Testes manuais integrados e M02-BAL continuam adiados; Pages congelado; demais propostas e seleção mundial separadas. Diagnósticos bloqueados não reabertos; sem fechamento de Stonekeep/M02 ou nova tarefa.

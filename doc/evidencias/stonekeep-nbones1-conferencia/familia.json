@@ -1,0 +1,262 @@
+{
+  "resource": "NBONES1.IMG",
+  "kind": "nbones1",
+  "state": "proposal",
+  "status": "confirmed_pending",
+  "inventory": {
+    "expected": 16,
+    "recorded": 16,
+    "sourceCells": 16,
+    "flat": 3
+  },
+  "implementation": {
+    "registered": 0,
+    "absent": 16,
+    "absenceExpected": true,
+    "missing": [
+      [
+        55,
+        4
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        4,
+        17
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        60,
+        20
+      ],
+      [
+        11,
+        29
+      ],
+      [
+        13,
+        33
+      ],
+      [
+        20,
+        38
+      ],
+      [
+        23,
+        41
+      ],
+      [
+        12,
+        44
+      ],
+      [
+        8,
+        45
+      ],
+      [
+        3,
+        55
+      ],
+      [
+        8,
+        59
+      ],
+      [
+        4,
+        60
+      ],
+      [
+        18,
+        61
+      ]
+    ]
+  },
+  "positions": [
+    {
+      "mif": [
+        55,
+        4
+      ],
+      "map015": [
+        105,
+        15
+      ]
+    },
+    {
+      "mif": [
+        13,
+        8
+      ],
+      "map015": [
+        231,
+        27
+      ]
+    },
+    {
+      "mif": [
+        11,
+        14
+      ],
+      "map015": [
+        237,
+        45
+      ]
+    },
+    {
+      "mif": [
+        4,
+        17
+      ],
+      "map015": [
+        258,
+        54
+      ]
+    },
+    {
+      "mif": [
+        12,
+        20
+      ],
+      "map015": [
+        234,
+        63
+      ]
+    },
+    {
+      "mif": [
+        60,
+        20
+      ],
+      "map015": [
+        90,
+        63
+      ]
+    },
+    {
+      "mif": [
+        11,
+        29
+      ],
+      "map015": [
+        237,
+        90
+      ]
+    },
+    {
+      "mif": [
+        13,
+        33
+      ],
+      "map015": [
+        231,
+        102
+      ]
+    },
+    {
+      "mif": [
+        20,
+        38
+      ],
+      "map015": [
+        210,
+        117
+      ]
+    },
+    {
+      "mif": [
+        23,
+        41
+      ],
+      "map015": [
+        201,
+        126
+      ]
+    },
+    {
+      "mif": [
+        12,
+        44
+      ],
+      "map015": [
+        234,
+        135
+      ]
+    },
+    {
+      "mif": [
+        8,
+        45
+      ],
+      "map015": [
+        246,
+        138
+      ]
+    },
+    {
+      "mif": [
+        3,
+        55
+      ],
+      "map015": [
+        261,
+        168
+      ]
+    },
+    {
+      "mif": [
+        8,
+        59
+      ],
+      "map015": [
+        246,
+        180
+      ]
+    },
+    {
+      "mif": [
+        4,
+        60
+      ],
+      "map015": [
+        258,
+        183
+      ]
+    },
+    {
+      "mif": [
+        18,
+        61
+      ],
+      "map015": [
+        216,
+        186
+      ]
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Static inventory/cache/registration comparison; no original gameplay or fit/collision certification",
+    "Historical currentMV/proposedLocalMV fields ignored; current whole-map projection used",
+    "Proposal state is declared by caller, not visual approval or automatic discovery of candidate art"
+  ],
+  "commit": "6183423ed3c1373e597821a7e978e548b226ea6a",
+  "provenance": {
+    "inventory": "doc/evidencias/m02-stonekeep-cobertura/inventario.json",
+    "inventorySha256": "71175c38681b7e6e854e917ec6d65321ea0aab3d6d18a921a82ccd593b8833df",
+    "recordedMifSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+    "layerCache": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\stonekeep-review\\39699021-layers.json",
+    "layerCacheSha256": "066c812ab9ef29401f90374dff7b6b66f6113af73fe2b0ce3ce4db4b6c2cd563",
+    "infCache": "D:\\RPG Maker MV\\Projects\\Arena\\tmp\\stonekeep-review\\STKEEP1-decoded.txt",
+    "infCacheSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+    "freshOriginalDecode": false
+  }
+}
