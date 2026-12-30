@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict'),{compareFamily}=require('./check-stonekeep-family.cjs');
+const {projectStonekeep}=require('./verify-delivery.cjs');
+const copy=v=>structuredClone(v);
+const fixture={resource:'NBONES1.IMG',kind:'nbones1',expectedCount:1,state:'proposal',registry:['NBONES1.IMG'],inventory:{decor:[{resource:'NBONES1.IMG',flat:0,original:[1,2]}]},layers:{MAP1:Array.from({length:90},()=>Array(90).fill(0)),FLOR:[]},plan:{stonekeep:{decorations:[]}},runtime:{maps:[{mapId:15,decorations:[]}]},map:{events:[]}};
+fixture.layers.MAP1[2][1]=0x8000;
+assert.deepEqual(projectStonekeep([1,2]),[267,9]);
+assert.equal(compareFamily(fixture).status,'confirmed_pending');
+let f=copy(fixture);f.inventory.decor[0].original=[2,2];assert(compareFamily(f).errors.some(e=>e.type==='source-flat'));
+f=copy(fixture);f.inventory.decor.push(copy(f.inventory.decor[0]));assert(compareFamily(f).errors.some(e=>e.type==='duplicate-inventory'));
+f=copy(fixture);f.inventory.decor=[];assert(compareFamily(f).errors.some(e=>e.type==='missing-inventory'));
+f=copy(fixture);f.state='integrated';assert(compareFamily(f).errors.some(e=>e.type==='missing-implementation'));
+f=copy(fixture);const spec={id:'fixture',kind:'nbones1',original:[1,2],origin:[267,9],eventId:1};f.plan.stonekeep.decorations=[spec];f.runtime.maps[0].decorations=[copy(spec)];f.map.events[1]={id:1,note:'fixture',x:267,y:9};f.state='integrated';assert.equal(compareFamily(f).status,'static_pass');
+f.plan.stonekeep.decorations[0].origin=[268,9];assert(compareFamily(f).errors.some(e=>e.type==='projection'));
+f=copy(fixture);f.plan.stonekeep.decorations=[copy(spec),copy(spec)];f.runtime.maps[0].decorations=copy(f.plan.stonekeep.decorations);assert(compareFamily(f).errors.some(e=>e.type==='duplicate-registration'));
+console.log('PASS 9 focal fixture assertions; memory only; no game/rebuild/network/storage');
