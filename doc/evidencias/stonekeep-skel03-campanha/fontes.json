@@ -1,0 +1,769 @@
+{
+  "baseDevelop": "d543449085c291de6ef8005e7c9e4397e0b72050",
+  "sourceSha256": "4eb604e21b1b73c3fa85c1a544588d6a847a9cff496c4efab9f1b313b8b7d45b",
+  "infCacheSha256": "dde24f1c598acf3d3901e8ba5fdd14989c9af54b60a395fc84a35f218ee3d4f1",
+  "method": "Original MIF MAP1/FLOR read-only with existing decoder, equal to canonical cache;flat45;no original executable or route reinvestigation",
+  "records": [
+    {
+      "original": [
+        38,
+        10
+      ],
+      "map015": [
+        156,
+        33
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x300",
+      "visualCells": [
+        [
+          156,
+          33
+        ],
+        [
+          157,
+          33
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 949
+    },
+    {
+      "original": [
+        34,
+        12
+      ],
+      "map015": [
+        168,
+        39
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "visualCells": [
+        [
+          168,
+          39
+        ],
+        [
+          169,
+          39
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 950
+    },
+    {
+      "original": [
+        35,
+        18
+      ],
+      "map015": [
+        165,
+        57
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "visualCells": [
+        [
+          165,
+          57
+        ],
+        [
+          166,
+          57
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 951
+    },
+    {
+      "original": [
+        12,
+        28
+      ],
+      "map015": [
+        234,
+        87
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "visualCells": [
+        [
+          234,
+          87
+        ],
+        [
+          235,
+          87
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 952
+    },
+    {
+      "original": [
+        17,
+        43
+      ],
+      "map015": [
+        219,
+        132
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "visualCells": [
+        [
+          219,
+          132
+        ],
+        [
+          220,
+          132
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 953
+    },
+    {
+      "original": [
+        40,
+        54
+      ],
+      "map015": [
+        150,
+        165
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "visualCells": [
+        [
+          150,
+          165
+        ],
+        [
+          151,
+          165
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 954
+    },
+    {
+      "original": [
+        25,
+        57
+      ],
+      "map015": [
+        195,
+        174
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x200",
+      "visualCells": [
+        [
+          195,
+          174
+        ],
+        [
+          196,
+          174
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          6,
+          4,
+          4,
+          4,
+          6,
+          6
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents": [
+        {
+          "id": 723,
+          "name": "stonekeep.b3.door.mif24.56 / 0,1",
+          "position": [
+            197,
+            171
+          ]
+        },
+        {
+          "id": 724,
+          "name": "stonekeep.b3.door.mif24.56 / 1,1",
+          "position": [
+            198,
+            171
+          ]
+        },
+        {
+          "id": 725,
+          "name": "stonekeep.b3.door.mif24.56 / 2,1",
+          "position": [
+            199,
+            171
+          ]
+        },
+        {
+          "id": 726,
+          "name": "stonekeep.b3.door.mif24.56 / 0,2",
+          "position": [
+            197,
+            172
+          ]
+        },
+        {
+          "id": 727,
+          "name": "stonekeep.b3.door.mif24.56 / 1,2",
+          "position": [
+            198,
+            172
+          ]
+        },
+        {
+          "id": 728,
+          "name": "stonekeep.b3.door.mif24.56 / 2,2",
+          "position": [
+            199,
+            172
+          ]
+        },
+        {
+          "id": 732,
+          "name": "stonekeep.b3.door.mif26.56 / 0,1",
+          "position": [
+            191,
+            171
+          ]
+        },
+        {
+          "id": 733,
+          "name": "stonekeep.b3.door.mif26.56 / 1,1",
+          "position": [
+            192,
+            171
+          ]
+        },
+        {
+          "id": 734,
+          "name": "stonekeep.b3.door.mif26.56 / 2,1",
+          "position": [
+            193,
+            171
+          ]
+        },
+        {
+          "id": 735,
+          "name": "stonekeep.b3.door.mif26.56 / 0,2",
+          "position": [
+            191,
+            172
+          ]
+        },
+        {
+          "id": 736,
+          "name": "stonekeep.b3.door.mif26.56 / 1,2",
+          "position": [
+            192,
+            172
+          ]
+        },
+        {
+          "id": 737,
+          "name": "stonekeep.b3.door.mif26.56 / 2,2",
+          "position": [
+            193,
+            172
+          ]
+        },
+        {
+          "id": 846,
+          "name": "Objeto de Stonekeep / stonekeep.prop.torch.mif25.58",
+          "position": [
+            195,
+            177
+          ]
+        }
+      ],
+      "eventId": 955
+    },
+    {
+      "original": [
+        69,
+        79
+      ],
+      "map015": [
+        63,
+        240
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "visualCells": [
+        [
+          63,
+          240
+        ],
+        [
+          64,
+          240
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          1,
+          1,
+          1,
+          4,
+          4
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 956
+    },
+    {
+      "original": [
+        71,
+        87
+      ],
+      "map015": [
+        57,
+        264
+      ],
+      "resource": "SKEL03.IMG",
+      "flat": 45,
+      "map1": "0x802d",
+      "flor": "0x600",
+      "visualCells": [
+        [
+          57,
+          264
+        ],
+        [
+          58,
+          264
+        ]
+      ],
+      "blockedCells": [],
+      "conflicts": [],
+      "regions5x6": [
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "nearbyEvents": [],
+      "eventId": 957
+    }
+  ],
+  "torch": {
+    "eventId": 846,
+    "logical": [
+      195,
+      177
+    ],
+    "original": [
+      25,
+      58
+    ],
+    "frame": [
+      64,
+      96
+    ],
+    "alphaBBox": [
+      8,
+      38,
+      56,
+      94
+    ]
+  },
+  "connectivity": {
+    "newSolidCells": 0,
+    "floorAndFlagsChanges": 0,
+    "method": "No new colliders;generated tiles and previous events must be byte/data equivalent;native local traversal checked separately"
+  }
+}

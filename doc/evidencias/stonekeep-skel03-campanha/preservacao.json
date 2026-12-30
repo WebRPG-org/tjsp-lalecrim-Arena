@@ -1,0 +1,69 @@
+{
+  "status": "All scoped technical checks passed;manual integrated testing deferred",
+  "base": "d543449085c291de6ef8005e7c9e4397e0b72050",
+  "browser": "159.0.8154.113",
+  "caseCount": 9,
+  "preFeatureSyntheticFixturesNoReposition": 18,
+  "ordinaryBrowserSaveLoadPairs": 9,
+  "reentryCount": 9,
+  "oldObjectsPreserved": 65,
+  "approvedImageByteIdentical": true,
+  "sourceMapDimensionsSixLayersAndPrior949EventsEqual": true,
+  "newVisualEvents": 9,
+  "newSolidCells": 0,
+  "allOtherDataJsonEqual": true,
+  "areaTransitionReferenceReusedWithoutDroppingFields": true,
+  "prototypeAdapterAndControlsImported": false,
+  "torch846SolidAll4Approaches": true,
+  "checksJsonLinksAndPythonSyntaxPassed": true,
+  "partialFilesConsolidatedAndRetired": [
+    {
+      "file": "parcial-casos.json",
+      "sha256": "213d9b62384ca892a367d6ebd4a77123ac5f0742924ceda3b96e94af0ee8a1bc",
+      "fullyRepresentedIn": "resultado.json/results"
+    },
+    {
+      "file": "parcial-verificacoes.json",
+      "sha256": "a5215f1bbacc1f937788fdc0c61c8db186e396e368857fc7424423b83d5309c8",
+      "fullyRepresentedIn": "resultado.json/results,loads,saves,ordinary"
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "torches": 7,
+    "barrels": 8,
+    "baggage": 3,
+    "table1": 32,
+    "table3": 5,
+    "skel01": 10,
+    "skel03": 9
+  },
+  "scopeLimit": "Focal controlled fixtures, not entire campaign, archived/personal saves, balance or manual owner integrated approval",
+  "capturesSha256": {
+    "mif12-28-inimigo-tecnico.png": "e569d61d18e841f0ff57cd603b0da759dd12d35d703316298222bb6507d1af68",
+    "mif12-28-jogador.png": "f062b43ed00a668a234ceab06638f68ea97bedd73f48ce0930dc5de2dbfe148c",
+    "mif17-43-inimigo-tecnico.png": "fef2b1ed0733e363e6b22a61852736ef6e3e4561474a86a82bcc5c7684ed0339",
+    "mif17-43-jogador.png": "9937a4f351a16657c67ba9b932d3e928c7d8b8a9544fefd78e6513f88adb7c2b",
+    "mif25-57-composicao-tocha.png": "cc53934b83bb06f2333ff4b804bbb183176e7a482e292361ac68bffed1675584",
+    "mif25-57-inimigo-tecnico.png": "c654f8d467ed3ff58a1aec8aec94b288304e4d7b33aea1d40474540478054e9f",
+    "mif25-57-jogador.png": "317ab6376ede3e5cf25aa356c952832ed3041df24789abe1530874bfcf503afd",
+    "mif34-12-inimigo-tecnico.png": "d01437b3e92bbe8536600fec7b1f670b698ec785671627c03c16ab3417aed3f3",
+    "mif34-12-jogador.png": "e5fd8f980f5f82ec2837cc43de2f7d19d846197a56a33dbf8fb555e507653c71",
+    "mif35-18-inimigo-tecnico.png": "aafcf3314a1ee8a701bb058fd1a22e19e87dbca99ecfb48e2402e39b7d4d675e",
+    "mif35-18-jogador.png": "976c860889e1b45cf0002ce0ba849a542906dd7bdb9a2eaf1e79dbde03efb643",
+    "mif38-10-inimigo-tecnico.png": "9fe6cd506502ec022c2d6844804d6f38ee7cec06a89a7bc52e39525c2d1ae9b8",
+    "mif38-10-jogador.png": "2bacbed6bb159879a715f213b032ecb0de36ca85fc26aa349f9d84484f0311b5",
+    "mif40-54-inimigo-tecnico.png": "e8968d62ab42db2a6c19b1bd32ce016b6be468fdee522b144c84f23b037457b2",
+    "mif40-54-jogador.png": "0d8ed3f03bc0b68f9d4115930ad5c903eba56ec5da2966bb3fd3117a9e9bfc3a",
+    "mif69-79-inimigo-tecnico.png": "ff91e3337edee8c81e14d964b00bae8bdf7a988ad059c7d6e7abd36aa2017d59",
+    "mif69-79-jogador.png": "32d23e2e2990dd3e22ec26a9ea0fcfba410aa3a649e5aac1c69710f970e4fbe0",
+    "mif71-87-inimigo-tecnico.png": "984d2e7f4dbdf5afb0cac79e8cf6630b230ac70371a320a281847d571e5e4da7",
+    "mif71-87-jogador.png": "b97f5022d39fedb116a45a8ca8d0b0f29ac9cb4c09610ebf04407fb6eead61cf",
+    "prancha-1x.png": "9cb5c7c9f43aa114c1e671d05236cc0b3c7e7ccdc7ffb45dedc7605d1032da9b"
+  }
+}
