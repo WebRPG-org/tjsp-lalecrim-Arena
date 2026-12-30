@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "files": [
+    "tools/m02-dungeon-objects.cjs",
+    "js/plugins/Arena_M02DungeonObjects.js",
+    "tools/check-stonekeep-nbones1-source.cjs",
+    "tools/test-stonekeep-nbones1.cjs",
+    "tools/test-nbones1-guards.cjs"
+  ],
+  "command": "node --check <file>",
+  "scope": "Syntax only, not all bugs or gameplay approval"
+}

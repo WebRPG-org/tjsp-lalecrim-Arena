@@ -33,7 +33,7 @@ module.exports=function(name,map){
    if(ids.length!==cells.length||ids[0]!==b.eventId||cells[0][0]!==0||cells[0][1]!==0)throw Error('Dungeon objects: invalid explicit base '+b.id);
    // TABLE3 keeps the visual event at the logical centre, never the west edge.
    if(b.kind==='table3'&&(b.baseAnchor!=='logical-center'||JSON.stringify(cells)!=='[[0,0],[-1,0],[1,0]]'||ids.length!==3))throw Error('Dungeon objects: invalid centred TABLE3 base '+b.id);
-   if(['skel01','skel03'].includes(b.kind)&&(b.collision!=='flat'||ids.length!==1||JSON.stringify(b.singleFrame)!=='[96,96]'||JSON.stringify(b.renderOffset)!=='[24,0]'||JSON.stringify(b.visualCells)!=='[[0,0],[1,0]]'))throw Error('Dungeon objects: invalid approved passable skeleton-prop contract '+b.id);
+   if(['skel01','skel03','nbones1'].includes(b.kind)&&(b.collision!=='flat'||ids.length!==1||JSON.stringify(b.singleFrame)!=='[96,96]'||JSON.stringify(b.renderOffset)!=='[24,0]'||JSON.stringify(b.visualCells)!=='[[0,0],[1,0]]'))throw Error('Dungeon objects: invalid approved passable skeleton-prop contract '+b.id);
    if(b.collision&&!['solid','flat','passable'].includes(b.collision))throw Error('Dungeon objects: unknown physical base '+b.id);
    ids.forEach((eventId,i)=>{
     if(map.events[eventId])throw Error('Dungeon objects: reserved decoration ID occupied '+eventId);
