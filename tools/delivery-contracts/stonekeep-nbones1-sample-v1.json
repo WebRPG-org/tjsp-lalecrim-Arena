@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "stonekeep-nbones1-sample-v1",
+  "allowedChanges": [
+    "tools/verify-delivery.cjs",
+    "tools/check-stonekeep-family.cjs",
+    "tools/test-stonekeep-family.cjs",
+    "tools/delivery-contracts/stonekeep-nbones1-tools-v1.json",
+    "tools/delivery-contracts/stonekeep-nbones1-sample-v1.json",
+    "doc/STONEKEEP_FAMILIAS_CONFERENCIA.md",
+    "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+    "doc/evidencias/stonekeep-nbones1-conferencia/**",
+    "tools/prepare-stonekeep-nbones1-sample.py",
+    "doc/STONEKEEP_NBONES1_AMOSTRA.md",
+    "doc/arte/stonekeep-nbones1-v01/**",
+    "art/masters/stonekeep-nbones1-v01/**",
+    "art/candidates/stonekeep-nbones1-v01/**"
+  ],
+  "protectedFiles": [
+    "data/**",
+    "js/**",
+    "img/**",
+    "audio/**",
+    ".github/**",
+    "index.html",
+    "doc/mapas/**",
+    "tools/pages-package-policy.json",
+    "tools/check-stonekeep-skel01-source.py",
+    "tools/check-stonekeep-skel03-source.py",
+    "doc/evidencias/mq02-preview-42bd59e/**",
+    "art/candidates/mage-v01/**",
+    "art/masters/mage-v01/**"
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Map026.json",
+        "data/ArenaHammerfellDungeon39.json",
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+      "contentPaths": [
+        "art/candidates/spellsword-v02/**",
+        "img/characters/!Arena_Spellsword_V02.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    }
+  ],
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}
