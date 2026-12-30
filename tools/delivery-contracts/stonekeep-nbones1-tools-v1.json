@@ -15,7 +15,6 @@
     "data/**",
     "js/**",
     "img/**",
-    "audio/**",
     ".github/**",
     "index.html",
     "doc/mapas/**",

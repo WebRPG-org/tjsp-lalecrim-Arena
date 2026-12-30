@@ -13,4 +13,12 @@ f=copy(fixture);f.state='integrated';assert(compareFamily(f).errors.some(e=>e.ty
 f=copy(fixture);const spec={id:'fixture',kind:'nbones1',original:[1,2],origin:[267,9],eventId:1};f.plan.stonekeep.decorations=[spec];f.runtime.maps[0].decorations=[copy(spec)];f.map.events[1]={id:1,note:'fixture',x:267,y:9};f.state='integrated';assert.equal(compareFamily(f).status,'static_pass');
 f.plan.stonekeep.decorations[0].origin=[268,9];assert(compareFamily(f).errors.some(e=>e.type==='projection'));
 f=copy(fixture);f.plan.stonekeep.decorations=[copy(spec),copy(spec)];f.runtime.maps[0].decorations=copy(f.plan.stonekeep.decorations);assert(compareFamily(f).errors.some(e=>e.type==='duplicate-registration'));
-console.log('PASS 9 focal fixture assertions; memory only; no game/rebuild/network/storage');
+(async()=>{
+ const {verify}=require('./verify-delivery.cjs');
+ const c={schemaVersion:1,id:'protected-fixture',allowedChanges:['protected.json'],protectedFiles:['protected.json']};
+ const reader={resolve:r=>r,paths:()=>['protected.json'],changed:()=>['protected.json'],read:r=>Buffer.from(r==='base'?'before':'after')};
+ assert.equal((await verify({reader,baseRef:'base',deliveryRef:'delivery',contract:c})).status,'failed');
+ reader.read=()=>Buffer.from('same bytes');assert.equal((await verify({reader,baseRef:'base',deliveryRef:'delivery',contract:c})).status,'technical_pass');
+ reader.changed=()=>[];reader.read=()=>{throw Error('Unchanged blobs should not be reread');};assert.equal((await verify({reader,baseRef:'base',deliveryRef:'delivery',contract:c})).status,'technical_pass');
+ console.log('PASS 12 focal fixture assertions; memory only; no game/rebuild/network/storage');
+})().catch(e=>{console.error(e);process.exitCode=1;});

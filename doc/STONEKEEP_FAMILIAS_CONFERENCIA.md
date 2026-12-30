@@ -20,6 +20,8 @@ Estados declarados: `inventory` e `proposal` permitem fontes ainda não implemen
 
 Os preflights Python de SKEL01/SKEL03 foram inspecionados e preservados. Estão presos a bases anteriores e podem escrever evidências com `--write`; não foram encadeados. O novo comando reutiliza `GitReader`, SHA-256 e a projeção do verificador local. A única extração no verificador foi nomear/exportar sua fórmula já existente como função pura `projectStonekeep`; o resultado e o contrato anteriores não mudam. Não há novo decodificador ou framework.
 
+Na proteção ampla desta entrega, o verificador também reaproveita o diff bruto Git já consultado: blobs não alterados não precisam ser carregados novamente em memória; caminhos protegidos alterados continuam comparados por bytes, e ausência continua falha. Três fixtures focais cobrem diferença, igualdade de bytes mesmo com entrada no diff e ausência de releitura de blob intacto. A primeira execução apontou `audio/**` inexistente no Git; esse padrão inválido foi retirado dos contratos, sem autorizar acréscimos de áudio (a allowlist continua impedindo qualquer arquivo novo nesse diretório). Não foi alterado conteúdo do jogo para satisfazer o verificador.
+
 Cruza `inventario.json` → flat do INF em cache → células MAP1 em cache → projeção vigente → cadastro M02/runtime/evento. Ignora os campos históricos `currentMV`/`proposedLocalMV`, relativos ao antigo particionamento setorial. Não atualiza esses registros históricos. Não executa o leitor externo nem código da branch consultada. Registra hash do inventário/caches e o hash MIF previamente documentado; **não alega uma nova decodificação independente do MIF**.
 
 ## Resultado NBONES1
