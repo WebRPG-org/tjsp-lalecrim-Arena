@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "id": "stonekeep-skel03-d178aef-v1",
+  "allowedChanges": [
+    "data/ArenaM02DungeonObjects.json",
+    "data/Map015.json",
+    "doc/BACKLOG_M02.md",
+    "doc/STONEKEEP_M02_04.md",
+    "doc/STONEKEEP_OBJETOS_RESIDUAIS_M02.md",
+    "doc/STONEKEEP_SKEL03_CAMPANHA.md",
+    "doc/arte/stonekeep-skel03-v01/integracao.json",
+    "doc/evidencias/stonekeep-skel03-campanha/**",
+    "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+    "doc/plugins/Arena_M02DungeonObjects.md",
+    "img/characters/!Arena_Stonekeep_Skel03_V01.png",
+    "js/plugins/Arena_M02DungeonObjects.js",
+    "tools/check-stonekeep-skel03-source.py",
+    "tools/m02-dungeon-objects.cjs",
+    "tools/review-stonekeep-skel03-captures.py",
+    "tools/test-stonekeep-skel03.cjs"
+  ],
+  "protectedFiles": [
+    "data/ArenaCampaign.json",
+    "data/ArenaInventory.json",
+    "data/ArenaLoot.json",
+    "data/ArenaRecovery.json",
+    "data/ArenaStonekeepWhole.json",
+    "data/Enemies.json",
+    "data/Troops.json",
+    "data/Items.json",
+    "data/MapInfos.json",
+    "data/Tilesets.json",
+    "js/plugins.js",
+    "js/plugins/Arena_Encounters.js",
+    "js/plugins/Arena_Persistence.js",
+    "js/plugins/Arena_WorldMap.js",
+    "index.html",
+    ".github/**",
+    "img/characters/!Arena_Stonekeep_Skel01_V01.png",
+    "img/characters/!Arena_Stonekeep_Table1_V01.png",
+    "img/characters/!Arena_Stonekeep_Table3_V01.png"
+  ],
+  "protectedFields": [
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/fang"
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/doors"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "pointer": "/maps/0/sprites"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "pointer": "/maps/1"
+    },
+    {
+      "path": "data/ArenaM02DungeonObjects.json",
+      "pointer": "/maps/2"
+    }
+  ],
+  "assets": [
+    {
+      "path": "img/characters/!Arena_Stonekeep_Skel03_V01.png",
+      "sha256": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5",
+      "size": [
+        96,
+        96
+      ],
+      "approvedFrom": {
+        "ref": "d7c65bb0bf0e357bb9eaaa6edba87337db81525a",
+        "path": "art/candidates/stonekeep-skel03-v01/skel03-head-west.png"
+      }
+    }
+  ],
+  "counts": [
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/encounters/entries",
+      "equals": 180
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/doors",
+      "equals": 70
+    },
+    {
+      "path": "data/ArenaStonekeepWhole.json",
+      "pointer": "/treasures",
+      "equals": 22
+    },
+    {
+      "path": "data/ArenaRecovery.json",
+      "pointer": "/restPoints",
+      "where": {
+        "field": "mapId",
+        "equals": 15
+      },
+      "equals": 6
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "torch"
+      },
+      "equals": 7
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "barrel"
+      },
+      "equals": 8
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "baggage"
+      },
+      "equals": 3
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "table1"
+      },
+      "equals": 32
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "table3"
+      },
+      "equals": 5
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "skel01"
+      },
+      "equals": 10
+    },
+    {
+      "path": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+      "pointer": "/stonekeep/decorations",
+      "where": {
+        "field": "kind",
+        "equals": "skel03"
+      },
+      "equals": 9
+    }
+  ],
+  "stonekeep": {
+    "plan": "doc/mapas/M02_OBJETOS_DUNGEONS.json",
+    "runtime": "data/ArenaM02DungeonObjects.json",
+    "map": "data/Map015.json",
+    "mapId": 15,
+    "kind": "skel03",
+    "file": "!Arena_Stonekeep_Skel03_V01",
+    "coordinates": [
+      {
+        "original": [
+          38,
+          10
+        ],
+        "projected": [
+          156,
+          33
+        ],
+        "eventId": 949
+      },
+      {
+        "original": [
+          34,
+          12
+        ],
+        "projected": [
+          168,
+          39
+        ],
+        "eventId": 950
+      },
+      {
+        "original": [
+          35,
+          18
+        ],
+        "projected": [
+          165,
+          57
+        ],
+        "eventId": 951
+      },
+      {
+        "original": [
+          12,
+          28
+        ],
+        "projected": [
+          234,
+          87
+        ],
+        "eventId": 952
+      },
+      {
+        "original": [
+          17,
+          43
+        ],
+        "projected": [
+          219,
+          132
+        ],
+        "eventId": 953
+      },
+      {
+        "original": [
+          40,
+          54
+        ],
+        "projected": [
+          150,
+          165
+        ],
+        "eventId": 954
+      },
+      {
+        "original": [
+          25,
+          57
+        ],
+        "projected": [
+          195,
+          174
+        ],
+        "eventId": 955
+      },
+      {
+        "original": [
+          69,
+          79
+        ],
+        "projected": [
+          63,
+          240
+        ],
+        "eventId": 956
+      },
+      {
+        "original": [
+          71,
+          87
+        ],
+        "projected": [
+          57,
+          264
+        ],
+        "eventId": 957
+      }
+    ],
+    "totalDecorations": 74,
+    "physics": {
+      "collision": "flat",
+      "priorityType": 0,
+      "through": true,
+      "singleFrame": [
+        96,
+        96
+      ],
+      "renderOffset": [
+        24,
+        0
+      ],
+      "visualCells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "direction": 2
+    },
+    "preserve": {
+      "tiles": true,
+      "previousEvents": true,
+      "previousDecorations": true
+    },
+    "floor": {
+      "tilesets": "data/Tilesets.json",
+      "region": 4
+    }
+  },
+  "integration": {
+    "main": {
+      "ref": "refs/remotes/origin/main",
+      "required": true
+    },
+    "develop": {
+      "ref": "refs/remotes/origin/develop",
+      "required": true
+    }
+  },
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Map026.json",
+        "data/ArenaHammerfellDungeon39.json",
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/opcional-hammerfell39-spellsword-v02",
+      "contentPaths": [
+        "art/candidates/spellsword-v02/**",
+        "img/characters/!Arena_Spellsword_V02.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred",
+      "note": "No presumed owner gameplay/visual/balance approval"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}
