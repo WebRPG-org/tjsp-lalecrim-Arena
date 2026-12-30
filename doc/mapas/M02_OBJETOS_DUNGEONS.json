@@ -2345,6 +2345,330 @@
         ],
         "sourceResource": "SKEL01.IMG",
         "contractApproval": "d1bf103869028447c23f69f318f179cfb5e16a58 / owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.38.10",
+        "kind": "skel03",
+        "original": [
+          38,
+          10
+        ],
+        "origin": [
+          156,
+          33
+        ],
+        "eventId": 949,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.34.12",
+        "kind": "skel03",
+        "original": [
+          34,
+          12
+        ],
+        "origin": [
+          168,
+          39
+        ],
+        "eventId": 950,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.35.18",
+        "kind": "skel03",
+        "original": [
+          35,
+          18
+        ],
+        "origin": [
+          165,
+          57
+        ],
+        "eventId": 951,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.12.28",
+        "kind": "skel03",
+        "original": [
+          12,
+          28
+        ],
+        "origin": [
+          234,
+          87
+        ],
+        "eventId": 952,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.17.43",
+        "kind": "skel03",
+        "original": [
+          17,
+          43
+        ],
+        "origin": [
+          219,
+          132
+        ],
+        "eventId": 953,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.40.54",
+        "kind": "skel03",
+        "original": [
+          40,
+          54
+        ],
+        "origin": [
+          150,
+          165
+        ],
+        "eventId": 954,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.25.57",
+        "kind": "skel03",
+        "original": [
+          25,
+          57
+        ],
+        "origin": [
+          195,
+          174
+        ],
+        "eventId": 955,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.69.79",
+        "kind": "skel03",
+        "original": [
+          69,
+          79
+        ],
+        "origin": [
+          63,
+          240
+        ],
+        "eventId": 956,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
+      },
+      {
+        "id": "MQ02.stonekeep.skel03.71.87",
+        "kind": "skel03",
+        "original": [
+          71,
+          87
+        ],
+        "origin": [
+          57,
+          264
+        ],
+        "eventId": 957,
+        "file": "!Arena_Stonekeep_Skel03_V01",
+        "direction": 2,
+        "collision": "flat",
+        "singleFrame": [
+          96,
+          96
+        ],
+        "renderOffset": [
+          24,
+          0
+        ],
+        "visualCells": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "sourceResource": "SKEL03.IMG",
+        "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner approval in distribution task"
       }
     ]
   },

@@ -1,0 +1,35 @@
+{
+  "imageApproval": "d7c65bb0bf0e357bb9eaaa6edba87337db81525a",
+  "contractApproval": "b04f788a7fa06da27a8dddd1d0fd2568f1e4c6f4 / explicit owner authorization for distribution",
+  "runtimeExport": "img/characters/!Arena_Stonekeep_Skel03_V01.png",
+  "sha256": "29daa69c7dd4d638b686796cf127a8efec99c32ab13425efc63e3e2b975c7aa5",
+  "transform": "Byte-for-byte approved candidate; no transform",
+  "cell": [
+    96,
+    96
+  ],
+  "anchor": [
+    48,
+    96
+  ],
+  "offset": [
+    24,
+    0
+  ],
+  "visualCells": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "blockedCells": [],
+  "priority": 0,
+  "through": true,
+  "prototypeInfrastructureImported": false,
+  "masterPromptProvenance": "Preserved on sample branchd7c65bb; no generation in this delivery",
+  "manualIntegratedEvaluation": "deferred"
+}

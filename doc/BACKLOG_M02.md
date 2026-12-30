@@ -1,6 +1,13 @@
 # M02 — revisão de fechamento (01/12/2026)
 
-## Estado vigente — SKEL01 de cenário
+## Estado vigente — nove SKEL03 de cenário
+
+[Distribuição das nove posições, IDs 949–957 e verificações](STONEKEEP_SKEL03_CAMPANHA.md). Imagem `d7c65bb` e contrato `b04f788` aprovados pelo responsável; nove eventos transitáveis abaixo dos personagens, sem interação ou recompensa. Cobertura de adereços **74/194; 120 sem representação específica**, após 65/194 de SKEL01. Tocha846 e composição de MIF(25,57) preservadas; ressalva de contraste no piso cinza de MIF(38,10) registrada sem reabrir a arte.
+
+Preservados 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito barris/três bagagens/32 TABLE1/cinco TABLE3/dez SKEL01, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair. WARDROBE segue sem distribuição: imagem/transparência aprovadas, nichos físicos pendentes. Testes manuais integrados e M02-BAL continuam adiados; Pages congelado; demais propostas e seleção mundial separadas. Diagnósticos bloqueados não reabertos; sem fechamento de Stonekeep/M02 ou nova tarefa.
+
+
+## Histórico — SKEL01 de cenário
 
 [Distribuição das dez ocorrências, IDs939–948 e verificações](STONEKEEP_SKEL01_CAMPANHA.md). Imagem e contrato aprovados pelo responsável; dez eventos transitáveis, abaixo dos personagens, sem interação/recompensa. Cobertura de adereços **65/194; 129 sem representação específica**, após 55/194 da entrega TABLE3. Preservados 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito barris/três bagagens/32 TABLE1/cinco TABLE3, chave/cinco fechaduras/Forçar, pergaminho e MQ02. [Estado residual detalhado](STONEKEEP_OBJETOS_RESIDUAIS_M02.md).
 

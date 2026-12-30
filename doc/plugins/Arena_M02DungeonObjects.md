@@ -20,3 +20,7 @@ Arena_M02DungeonObjects valida configuração no boot, indexa apenas consumidore
 ## SKEL01 — frame único transitável
 
 [Distribuição aprovada e teste focal](../STONEKEEP_SKEL01_CAMPANHA.md). Dez SKEL01 usam o cadastro/gerador oficial, `singleFrame=[96,96]`, `renderOffset=[24,0]`, `collision="flat"`, um evento no tile oeste e nenhuma célula sólida. Prioridade0/through=true, sem collider na segunda célula visual. O consumidor admite esse contrato explicitamente, preservando TABLE1/TABLE3. A hidratação existente cria eventos ausentes; o reparo de posição considera somente objetos sólidos e não desloca personagem salvo sobre SKEL01. Nenhuma regra de corpo/loot, flag de campanha, formato de save ou adaptador técnico é acrescentado.
+
+## SKEL03 — identidade explícita no plano transitável
+
+[Distribuição aprovada e verificação focal](../STONEKEEP_SKEL03_CAMPANHA.md). Nove registros `kind="skel03"`, `singleFrame=[96,96]`, `renderOffset=[24,0]`, `collision="flat"`, um evento no tile oeste e nenhuma célula sólida. A validação aceita explicitamente SKEL03 além de SKEL01; o comportamento anterior e contratos TABLE1/TABLE3 continuam iguais. Hidratação usa o componente existente, sem reparo de posição para adereços planos, nova flag/migração, formato de save ou dependência do protótipo. Desenhos permanecem abaixo de personagens; DEADBODY e loot não são alterados.
