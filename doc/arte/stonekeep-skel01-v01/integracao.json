@@ -1,0 +1,25 @@
+{
+  "imageApprovedCommit": "6ec03361059e49d76de9ebedacd00bd1cd46be6c",
+  "physicalAndAnchorContractApproved": "d1bf103869028447c23f69f318f179cfb5e16a58 / explicit owner approval in distribution request",
+  "runtimeExport": "img/characters/!Arena_Stonekeep_Skel01_V01.png",
+  "sha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+  "transforms": "Byte-for-byte approved candidate; no transformations",
+  "cell": [
+    96,
+    96
+  ],
+  "anchor": [
+    48,
+    96
+  ],
+  "offset": [
+    24,
+    0
+  ],
+  "blockedCells": [],
+  "priority": 0,
+  "through": true,
+  "prototypeInfrastructureImported": false,
+  "masterAndPromptProvenance": "Preserved on sample branch6ec0336; no new generation",
+  "manualIntegratedEvaluation": "deferred"
+}

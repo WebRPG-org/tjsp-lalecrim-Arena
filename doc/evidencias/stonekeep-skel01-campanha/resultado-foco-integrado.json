@@ -1,0 +1,3577 @@
+{
+  "focus": "fang-reentry",
+  "baseline": false,
+  "afterRouteCore": {
+    "arena": {
+      "character": {
+        "actorId": 1,
+        "raceId": "breton",
+        "genderId": "female",
+        "baseVisualId": "breton.female.base"
+      },
+      "resources": {
+        "vigor": {
+          "current": 100,
+          "maximum": 100
+        }
+      },
+      "progression": {
+        "choices": {}
+      },
+      "quests": {
+        "MQ01": {
+          "stage": 40,
+          "objectives": {
+            "rubyKey": true,
+            "cellDoor": true,
+            "shiftGate": true
+          },
+          "completed": true,
+          "receipts": {
+            "MQ01.cell-door": {
+              "sourceId": "MQ01.ruby-key",
+              "itemId": 1,
+              "quantity": 1,
+              "kind": "consume"
+            }
+          }
+        },
+        "MQ02": {
+          "stage": 40,
+          "objectives": {
+            "stonekeepKnown": true
+          },
+          "completed": false,
+          "receipts": {}
+        }
+      },
+      "sources": {
+        "MQ01.ruby-key": {
+          "grants": 1,
+          "retired": true
+        }
+      },
+      "enemies": {
+        "stonekeep.passage.skeleton.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.07": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.rat.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.rat.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.rat.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.rat.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.rat.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.rat.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.goblin.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.skeleton.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a1west.ghoul.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a1west.ghoul.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif40.38": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif41.39": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif36.40": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif47.40": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif31.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif48.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif46.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif48.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif46.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif45.51": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif38.52": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif44.52": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif40.56": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif38.58": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif55.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif58.55": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif48.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif49.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif50.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif58.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif58.38": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif34.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif43.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif44.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif34.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif67.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif68.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif68.48": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif67.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif72.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif64.55": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif64.56": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif67.57": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif71.57": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif64.59": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif71.60": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif62.61": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif86.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif86.67": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif70.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif69.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif78.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif82.73": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif81.74": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif82.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif64.76": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif64.77": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif86.79": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif86.80": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif85.81": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif61.82": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif75.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif76.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif75.86": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif56.62": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif38.63": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif42.63": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif40.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif46.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif42.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif46.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif33.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif53.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif34.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif48.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif33.71": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif48.71": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif43.72": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif43.74": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif30.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif42.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif56.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif55.76": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif30.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif31.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif47.79": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif30.80": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif59.81": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif37.83": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif36.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif45.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif48.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif49.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif44.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif48.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif59.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif20.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif21.71": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif28.73": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif29.73": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif22.61": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif24.61": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.62": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif23.62": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif07.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif27.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif28.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif28.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif06.67": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.68": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.77": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif14.77": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif12.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif13.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif23.81": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif23.82": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif12.30": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif14.30": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif18.30": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif08.33": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif12.34": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif19.34": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif25.36": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif08.38": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif09.39": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif20.40": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif09.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif11.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif29.44": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif29.45": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif25.53": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif25.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif03.56": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif04.57": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif16.59": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif17.59": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif18.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif10.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif16.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.07": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.10": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif17.12": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif18.13": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif29.13": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif09.15": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif11.15": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif08.16": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif28.16": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif24.17": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif26.17": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif28.17": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif08.21": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif29.21": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.28": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif24.2": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif24.4": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif97.5": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif38.6": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif18.7": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif19.7": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif70.7": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif76.9": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif72.20": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif79.20": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif16.21": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif17.22": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif33.22": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif42.24": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif82.24": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif87.24": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif78.25": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif77.26": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif56.27": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif76.27": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif87.27": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif9.28": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif8.29": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif76.31": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif88.31": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif86.33": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif91.33": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif41.34": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif78.34": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif64.36": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif76.40": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif93.41": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif79.44": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif40.46": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif28.47": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif3.49": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif28.49": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif19.52": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif95.54": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif33.57": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif40.57": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif14.59": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif63.59": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif14.60": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif59.60": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif64.60": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif72.63": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif72.64": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif28.67": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif11.68": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif8.70": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif9.70": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif19.74": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif71.74": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif20.75": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif66.77": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif65.78": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif66.78": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif44.79": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif71.79": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif29.81": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif77.81": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif74.83": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.cells.spider.02": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.cells.spider.01": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif12.85": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif11.86": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.cells.spider.04": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.cells.spider.03": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif31.89": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif32.89": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif18.92": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif20.94": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif21.94": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif64.94": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        },
+        "fang.1.enemy.mif64.95": {
+          "areaId": "fang-lair.upper",
+          "questSpecific": true,
+          "defeated": false,
+          "generation": 0
+        }
+      },
+      "areas": {
+        "stonekeep": {
+          "completed": false,
+          "exitRevision": 1,
+          "generation": 0
+        },
+        "fang-lair.upper": {
+          "completed": false,
+          "exitRevision": 1,
+          "generation": 0
+        }
+      },
+      "hotbar": {},
+      "favorites": []
+    },
+    "loot": {
+      "sequence": 0,
+      "receipts": {},
+      "pending": [],
+      "origins": {}
+    },
+    "gold": 0,
+    "items": {},
+    "weapons": {},
+    "armors": {},
+    "resources": {
+      "hp": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "mp": {
+        "current": 50,
+        "maximum": 50,
+        "base": 50,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "vigor": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "initialBonus": 0,
+        "modifiers": 0
+      },
+      "level": 1,
+      "baselineLevel": 1,
+      "choices": {},
+      "pending": []
+    },
+    "switches": {},
+    "exp": 0
+  },
+  "initialCore": {
+    "arena": {
+      "character": {
+        "actorId": 1,
+        "raceId": "breton",
+        "genderId": "female",
+        "baseVisualId": "breton.female.base"
+      },
+      "resources": {
+        "vigor": {
+          "current": 100,
+          "maximum": 100
+        }
+      },
+      "progression": {
+        "choices": {}
+      },
+      "quests": {
+        "MQ01": {
+          "stage": 40,
+          "objectives": {
+            "rubyKey": true,
+            "cellDoor": true,
+            "shiftGate": true
+          },
+          "completed": true,
+          "receipts": {
+            "MQ01.cell-door": {
+              "sourceId": "MQ01.ruby-key",
+              "itemId": 1,
+              "quantity": 1,
+              "kind": "consume"
+            }
+          }
+        },
+        "MQ02": {
+          "stage": 40,
+          "objectives": {
+            "stonekeepKnown": true
+          },
+          "completed": false,
+          "receipts": {}
+        }
+      },
+      "sources": {
+        "MQ01.ruby-key": {
+          "grants": 1,
+          "retired": true
+        }
+      },
+      "enemies": {
+        "stonekeep.passage.skeleton.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.passage.skeleton.07": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.rat.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.rat.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.rat.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.island.ghoul.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.apartments.wolf.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.rat.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.rat.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.rat.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a2east.goblin.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.03": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.04": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.goblin.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.legacycrop.skeleton.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a1west.ghoul.01": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a1west.ghoul.02": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif40.38": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif41.39": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif36.40": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif47.40": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif31.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif48.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif46.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif48.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif46.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif45.51": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif38.52": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif44.52": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif40.56": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif38.58": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif55.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif58.55": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif48.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif49.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif50.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif58.37": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif58.38": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif34.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif43.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif44.46": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b2.enemy.mif34.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif67.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif68.47": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif68.48": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif67.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif72.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif64.55": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif64.56": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif67.57": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif71.57": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b1.enemy.mif64.59": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif71.60": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif62.61": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif86.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif86.67": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1n.enemy.mif70.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif69.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif78.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif82.73": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif81.74": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif82.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif64.76": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif64.77": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1c.enemy.mif86.79": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif86.80": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif85.81": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif61.82": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif75.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif76.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c1s.enemy.mif75.86": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif56.62": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif38.63": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif42.63": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif40.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif46.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif42.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif46.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif33.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2n.enemy.mif53.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif34.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif48.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif33.71": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif48.71": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif43.72": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c.enemy.mif43.74": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif30.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif42.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif56.75": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif55.76": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif30.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif31.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2c2.enemy.mif47.79": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif30.80": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif59.81": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif37.83": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif36.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif45.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif48.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif49.84": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif44.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif48.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c2s.enemy.mif59.85": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif20.70": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif21.71": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif28.73": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif29.73": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif22.61": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif24.61": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.62": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif23.62": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif07.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif27.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif28.64": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif28.65": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif06.67": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.68": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.69": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.77": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif14.77": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif05.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif12.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif13.78": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif23.81": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.c3.enemy.mif23.82": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif12.30": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif14.30": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif18.30": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif08.33": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif12.34": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif19.34": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif25.36": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif08.38": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif09.39": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif20.40": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif09.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif11.41": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif29.44": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif29.45": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif25.53": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif25.54": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif03.56": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif04.57": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif16.59": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.b3.enemy.mif17.59": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif18.05": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif10.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif16.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.06": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.07": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.10": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif17.12": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif18.13": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif29.13": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif09.15": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif11.15": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif08.16": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif28.16": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif24.17": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif26.17": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif28.17": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif08.21": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif29.21": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        },
+        "stonekeep.a3.enemy.mif20.28": {
+          "areaId": "stonekeep",
+          "questSpecific": false,
+          "defeated": false,
+          "generation": 0
+        }
+      },
+      "areas": {
+        "stonekeep": {
+          "completed": false,
+          "exitRevision": 0,
+          "generation": 0
+        }
+      },
+      "hotbar": {},
+      "favorites": []
+    },
+    "loot": {
+      "sequence": 0,
+      "receipts": {},
+      "pending": [],
+      "origins": {}
+    },
+    "gold": 0,
+    "items": {},
+    "weapons": {},
+    "armors": {},
+    "resources": {
+      "hp": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "mp": {
+        "current": 50,
+        "maximum": 50,
+        "base": 50,
+        "growth": 0,
+        "modifiers": 0
+      },
+      "vigor": {
+        "current": 100,
+        "maximum": 100,
+        "base": 100,
+        "growth": 0,
+        "initialBonus": 0,
+        "modifiers": 0
+      },
+      "level": 1,
+      "baselineLevel": 1,
+      "choices": {},
+      "pending": []
+    },
+    "switches": {},
+    "exp": 0
+  },
+  "base": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "browser": "159.0.8154.113",
+  "results": [],
+  "loads": [],
+  "saves": [],
+  "ordinary": [
+    {
+      "id": 842,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 843,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 844,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 845,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 846,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 847,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 848,
+      "kind": "torch",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 849,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 850,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 851,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 852,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 853,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 854,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 855,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 856,
+      "kind": "barrel",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 857,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 858,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 859,
+      "kind": "baggage",
+      "frame": [
+        64,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 860,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 862,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 864,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 866,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 868,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 870,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 872,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 874,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 876,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 878,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 880,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 882,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 884,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 886,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 888,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 890,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 892,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 894,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 896,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 898,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 900,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 902,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 904,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 906,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 908,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 910,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 912,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 914,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 916,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 918,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 920,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 922,
+      "kind": "table1",
+      "frame": [
+        96,
+        96
+      ],
+      "offset": [
+        24,
+        0
+      ]
+    },
+    {
+      "id": 924,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 927,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 930,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 933,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 936,
+      "kind": "table3",
+      "frame": [
+        144,
+        96
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "fang": [
+    {
+      "id": 904,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 905,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 906,
+      "file": "!$Arena_Fang_torch_V02"
+    },
+    {
+      "id": 907,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 908,
+      "file": "!$Arena_Fang_torch_V02"
+    },
+    {
+      "id": 910,
+      "file": "!$Arena_Fang_torch_V02"
+    },
+    {
+      "id": 911,
+      "file": "!$Arena_Fang_baggage_V02"
+    },
+    {
+      "id": 912,
+      "file": "!$Arena_Fang_barrel_V02"
+    }
+  ],
+  "reentryCount": 10,
+  "rebuilds": 2,
+  "connectivity": {
+    "newSolidCells": 0,
+    "floorAndFlagsChanges": 0,
+    "method": "No new colliders;generated tiles and previous events must be byte/data equivalent;native local traversal checked separately"
+  },
+  "errors": [],
+  "missing": [],
+  "counts": {
+    "encounters": 180,
+    "doors": 70,
+    "treasures": 22,
+    "refuges": 6,
+    "torches": 7,
+    "barrels": 8,
+    "baggage": 3,
+    "table1": 32,
+    "table3": 5,
+    "skel01": 10
+  },
+  "limits": "Controlled campaign fixtures;native accelerated local steps,patrols paused only in test;20synthetic pre-feature map fixtures,10browser storage cases before/after hydration. No historical/personal saves,full campaign,combat,original physics claim or presumed manual integrated approval.",
+  "captures": {
+    "mif12-6-inimigo-tecnico.png": "f2de91742bd493144510fcde6117e2216a6c8f97fd11ee738bce440c1e8e66a1",
+    "mif12-6-jogador.png": "c98d1d414e70ea202f1fc34e53dfbe1427e9554bb76288b84ff0ccfbcdb01acf",
+    "mif15-49-inimigo-tecnico.png": "a51e305e1c9754a4fcd0003bd7f08e5d87256b64e1d73cffe487b37415169912",
+    "mif15-49-jogador.png": "54fb304500453f931928358804e2d0f6e63a40d43cba180c717eae4bd6a33347",
+    "mif20-33-inimigo-tecnico.png": "ea71c0dc4aaade776950eeb49d9787549376ba5a55efa3ec2d6908ead43d794b",
+    "mif20-33-jogador.png": "90c16d1b59b4d1da764b89dbdb78903cddae48770d0d4a8e4148eb22b8a8af0e",
+    "mif21-30-inimigo-tecnico.png": "3f037817f27db8233e88ec5c6cb64e3147b031c2bea78d8c8072c3ddfeae9e83",
+    "mif21-30-jogador.png": "075e1af21e0a400bad2ee78aa984c3906dbd31f772c1f5aac3cbd5a2ad289e6f",
+    "mif21-51-inimigo-tecnico.png": "cce50b8c16844db4dacc00755f3712b52d69b93d001298a357ffe0fb46916541",
+    "mif21-51-jogador.png": "42319aadd6b8191cd7f32f3074a939fa4cc7b8c9f7b11265d38f6ac995d6f59c",
+    "mif26-43-inimigo-tecnico.png": "ed4e5f2ef815cb6aff8a9af15f73d51b7510194e613821529edd2ef8b33e8e97",
+    "mif26-43-jogador.png": "17d4a6e937c0b24017f5f830edb649a22e015e9b1c13a708387e18ddec483e67",
+    "mif39-18-inimigo-tecnico.png": "49386c2310fc23e13bbd279af525f9a010062fdcb61f54517e41aec76a50a5e7",
+    "mif39-18-jogador.png": "9b24ca7a94a62355eeb11fdf6b5ba687f5ef592e588023fd0e176f7ac5cefb77",
+    "mif6-22-inimigo-tecnico.png": "14c811e44df47f1702119cb18059e000a3849c0e56ab24d462e26546094d9d18",
+    "mif6-22-jogador.png": "79ef4f94ca8d4602d3c7ead2cbb9681b9092222750d014f791deeb9672f39f93",
+    "mif68-87-inimigo-tecnico.png": "74bae49563f87502ed72881368961c76bd9cfa4f6998fc16bc81d52dadf48d40",
+    "mif68-87-jogador.png": "45e527edfc5fd05343aaabbac9935113ff253e8eb7c1efae99d37f265f309197",
+    "mif70-85-inimigo-tecnico.png": "ba299720a5f29dce561833c4aae5005ffee160e4ddcef83a0538ca60cde796ae",
+    "mif70-85-jogador.png": "dcce2a0c1e99ea7faf1d3481e159e841a833e2823be204848e91ccdab669913b",
+    "prancha-1x.png": "7b0ffd388ce73fa1fe2be3c0bc8b78cbbcec117c68726dc4a9b6f78444674531"
+  }
+}
