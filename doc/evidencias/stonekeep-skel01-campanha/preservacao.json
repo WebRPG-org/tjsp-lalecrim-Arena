@@ -1,0 +1,16 @@
+{
+  "base": "33c879cb15ff7067d4a27d202137baa0ae936efb",
+  "map015OriginalSlots": 939,
+  "newSlots": 10,
+  "dimensionsAndAllSixLayersAndOriginalEventsEqual": true,
+  "newSolidCells": 0,
+  "allOtherDataJsonEqualToBase": true,
+  "fangConfigEqual": true,
+  "table1Count": 32,
+  "table3Count": 5,
+  "approvedPngSha256": "56b43ae4109246a45fb1867d4b9fb8d7b43bf21e6748d835208a12678c4e75bb",
+  "prototypeInfrastructureImported": false,
+  "manualTests": "deferred",
+  "pages": "mq02-test-42bd59e unchanged",
+  "imageAndContractApproved": true
+}

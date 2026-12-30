@@ -1,0 +1,41 @@
+{
+  "execution": "Initial combined run before correcting final test expectation",
+  "completedAssertions": {
+    "sourcePositions": 10,
+    "nativeTraversalsAndReturn": 10,
+    "playerAndEnemySort": 10,
+    "noActionsAndConcessions": 10,
+    "oldSerializedMapHydrationsNoReposition": 20,
+    "normalSaveLoadBeforeAndAfterHydration": 10,
+    "existingPropsFrameAndOffset": 55,
+    "fangPropsFrameAndOffset": 8,
+    "reentrySkelCount": 10,
+    "stableOfficialRebuilds": 2
+  },
+  "finalOutcome": "Failed overstrict full-state equality after visiting Fang, before final JSON write",
+  "provenance": "Completed phase console logs PASS SKEL01 and SAVE LOAD1..10; assertion occurs after all listed loops and reentry. In-memory detailed arrays were not written; no reconstructed per-step observations supplied.",
+  "limitation": "Not a completely passing combined execution; final map-transition expectation verified separately against unchanged base",
+  "capturesSha256": {
+    "mif12-6-inimigo-tecnico.png": "f2de91742bd493144510fcde6117e2216a6c8f97fd11ee738bce440c1e8e66a1",
+    "mif12-6-jogador.png": "c98d1d414e70ea202f1fc34e53dfbe1427e9554bb76288b84ff0ccfbcdb01acf",
+    "mif15-49-inimigo-tecnico.png": "a51e305e1c9754a4fcd0003bd7f08e5d87256b64e1d73cffe487b37415169912",
+    "mif15-49-jogador.png": "54fb304500453f931928358804e2d0f6e63a40d43cba180c717eae4bd6a33347",
+    "mif20-33-inimigo-tecnico.png": "ea71c0dc4aaade776950eeb49d9787549376ba5a55efa3ec2d6908ead43d794b",
+    "mif20-33-jogador.png": "90c16d1b59b4d1da764b89dbdb78903cddae48770d0d4a8e4148eb22b8a8af0e",
+    "mif21-30-inimigo-tecnico.png": "3f037817f27db8233e88ec5c6cb64e3147b031c2bea78d8c8072c3ddfeae9e83",
+    "mif21-30-jogador.png": "075e1af21e0a400bad2ee78aa984c3906dbd31f772c1f5aac3cbd5a2ad289e6f",
+    "mif21-51-inimigo-tecnico.png": "cce50b8c16844db4dacc00755f3712b52d69b93d001298a357ffe0fb46916541",
+    "mif21-51-jogador.png": "42319aadd6b8191cd7f32f3074a939fa4cc7b8c9f7b11265d38f6ac995d6f59c",
+    "mif26-43-inimigo-tecnico.png": "ed4e5f2ef815cb6aff8a9af15f73d51b7510194e613821529edd2ef8b33e8e97",
+    "mif26-43-jogador.png": "17d4a6e937c0b24017f5f830edb649a22e015e9b1c13a708387e18ddec483e67",
+    "mif39-18-inimigo-tecnico.png": "49386c2310fc23e13bbd279af525f9a010062fdcb61f54517e41aec76a50a5e7",
+    "mif39-18-jogador.png": "9b24ca7a94a62355eeb11fdf6b5ba687f5ef592e588023fd0e176f7ac5cefb77",
+    "mif6-22-inimigo-tecnico.png": "14c811e44df47f1702119cb18059e000a3849c0e56ab24d462e26546094d9d18",
+    "mif6-22-jogador.png": "79ef4f94ca8d4602d3c7ead2cbb9681b9092222750d014f791deeb9672f39f93",
+    "mif68-87-inimigo-tecnico.png": "74bae49563f87502ed72881368961c76bd9cfa4f6998fc16bc81d52dadf48d40",
+    "mif68-87-jogador.png": "45e527edfc5fd05343aaabbac9935113ff253e8eb7c1efae99d37f265f309197",
+    "mif70-85-inimigo-tecnico.png": "ba299720a5f29dce561833c4aae5005ffee160e4ddcef83a0538ca60cde796ae",
+    "mif70-85-jogador.png": "dcce2a0c1e99ea7faf1d3481e159e841a833e2823be204848e91ccdab669913b",
+    "prancha-1x.png": "7b0ffd388ce73fa1fe2be3c0bc8b78cbbcec117c68726dc4a9b6f78444674531"
+  }
+}

@@ -2,11 +2,19 @@
 
 Base da revisão documental original: develop `5c6051656b08127bd0176eed94a5035f0eb981d6`, main `22f322c`; feature `feature/m02-stonekeep-revisao-residual`. Na revisão original, cruzamento documental do inventário existente com contratos/consumidores ativos, sem nova auditoria geométrica, extração, emulador, reconstrução ou teste de campanha. [Índice completo e evidências por coordenada](evidencias/stonekeep-revisao-residual/revisao.json).
 
-## Estado vigente — cinco TABLE3.IMG acrescentadas
+## Estado vigente — dez SKEL01.IMG acrescentadas
+
+[Dez posições, IDs, contrato aprovado e verificações](STONEKEEP_SKEL01_CAMPANHA.md) · [fontes originais/vizinhanças](evidencias/stonekeep-skel01-campanha/fontes.json) · [teste focal](evidencias/stonekeep-skel01-campanha/resultado.json). Base develop `33c879c`, feature `feature/m02-stonekeep-skel01`. Imagem `6ec0336` e contrato `d1bf103` aprovados pelo responsável: PNG 96×96, crânio a leste, coordenada lógica no tile oeste, offset(+24,0), âncora(48,96), plano visual 2×1 **sem células sólidas**. Dez objetos/dez eventos 939–948, todas as ocorrências conferidas; sem interação, mensagem, loot, recompensa ou animação.
+
+Estado residual vigente: **65/194 adereços representados;129 sem representação específica**. Mantidos 180 encontros/70 portas/22 tesouros/seis refúgios/sete tochas/oito barris/três bagagens/32 TABLE1/cinco TABLE3, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e Fang Lair. A imagem e o contrato estão aprovados; avaliação manual integrada e M02-BAL continuam adiados, sem aprovação presumida. WARDROBE: imagem/transparência aprovadas, nichos físicos pendentes, sem distribuição. Nenhuma proposta visual adicional ou seleção mundial integrada; Pages congelado; diagnósticos bloqueados não reabertos.
+
+O JSON da revisão original e as seções abaixo conservam suas fotografias históricas; o estado vigente é esta seção, rastreável ao cadastro atual e às evidências da implementação. Não contam propostas pendentes como conteúdo entregue.
+
+## Histórico — cinco TABLE3.IMG acrescentadas
 
 [Tabela das cinco posições e IDs](STONEKEEP_TABLE3_CAMPANHA.md) · [fontes e conectividade](evidencias/stonekeep-table3-campanha/fontes.json) · [verificação focal](evidencias/stonekeep-table3-campanha/resultado.json). Base develop `459ab16`, feature `feature/m02-stonekeep-table3-campanha`. Imagem aprovada em `8a80848` e contrato em `99f23ab`: 144×96, evento visual central, base explícita (x−1,y)/(x,y)/(x+1,y), offset zero. Cinco objetos/15 eventos acrescentados, IDs 924–938, sem ocorrência pendente por encaixe. Sem interação, loot, recompensa ou animação.
 
-Estado residual vigente: **55/194 adereços representados; 139 sem representação específica**. Permanecem 32 TABLE1/64 células com seu contrato 96×96/offset(+24,0), sete tochas, oito barris e três bagagens. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e conteúdos de Fang Lair. Aprovação de imagem/contrato não equivale à avaliação manual integrada; testes manuais e M02-BAL seguem adiados. Não reabre diagnósticos, não inicia outra família, não altera Pages ou propostas separadas.
+Estado residual naquela entrega: **55/194 adereços representados; 139 sem representação específica**. Permanecem 32 TABLE1/64 células com seu contrato 96×96/offset(+24,0), sete tochas, oito barris e três bagagens. Mantidos 180 encontros, 70 portas, 22 tesouros, seis refúgios, chave/cinco fechaduras/Forçar, pergaminho, MQ02 e conteúdos de Fang Lair. Aprovação de imagem/contrato não equivale à avaliação manual integrada; testes manuais e M02-BAL seguem adiados. Não reabre diagnósticos, não inicia outra família, não altera Pages ou propostas separadas.
 
 ## Histórico — 32 TABLE1.IMG acrescentadas
 
