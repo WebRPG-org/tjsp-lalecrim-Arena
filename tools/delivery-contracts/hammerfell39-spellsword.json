@@ -1,0 +1,1661 @@
+{
+  "schemaVersion": 1,
+  "id": "hammerfell39-spellsword",
+  "allowedChanges": [
+    "art/approved/spellsword-runtime-v01/**",
+    "img/enemies/Arena_Combat_spellsword_v01.png",
+    "img/characters/$Arena_spellsword_walk_v01.png",
+    "data/Enemies.json",
+    "data/Troops.json",
+    "data/ArenaBattle.json",
+    "data/ArenaBattleMotion.json",
+    "data/ArenaBattleUI.json",
+    "data/ArenaLoot.json",
+    "data/ArenaPursuit.json",
+    "data/Map026.json",
+    "data/ArenaHammerfellDungeon39.json",
+    "tools/build-spellsword-runtime.py",
+    "tools/build-hammerfell-dungeon39.cjs",
+    "tools/test-hammerfell-dungeon39.cjs",
+    "tools/test-hammerfell39-spellsword.cjs",
+    "tools/check-spellsword-runtime.py",
+    "tools/delivery-contracts/hammerfell39-spellsword.json",
+    "doc/arte/spellsword-runtime-v01/**",
+    "doc/evidencias/hammerfell39-spellsword-integracao/**",
+    "doc/HAMMERFELL39_SPELLSWORD_INTEGRACAO.md",
+    "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
+    "doc/referencias/CATALOGO_HUMANOS_MAGE_SPELLSWORD.md",
+    "doc/referencias/INVENTARIO_EXTRACOES_ORIGINAIS.md"
+  ],
+  "protectedFiles": [
+    "js/**",
+    ".github/**",
+    "index.html",
+    "tools/pages-package-policy.json",
+    "doc/evidencias/mq02-preview-42bd59e/**",
+    "data/ArenaCampaign.json",
+    "data/ArenaWorldMap.json",
+    "data/Skills.json",
+    "data/ArenaRecovery.json",
+    "data/ArenaQuests.json",
+    "data/Tilesets.json",
+    "data/MapInfos.json",
+    "img/enemies/Arena_Combat_mage_v01.png",
+    "img/characters/$Arena_mage_walk_v01.png",
+    "data/Map001.json",
+    "data/Map002.json",
+    "data/Map003.json",
+    "data/Map004.json",
+    "data/Map005.json",
+    "data/Map006.json",
+    "data/Map007.json",
+    "data/Map008.json",
+    "data/Map009.json",
+    "data/Map010.json",
+    "data/Map011.json",
+    "data/Map012.json",
+    "data/Map013.json",
+    "data/Map014.json",
+    "data/Map015.json",
+    "data/Map016.json",
+    "data/Map017.json",
+    "data/Map018.json",
+    "data/Map019.json",
+    "data/Map020.json",
+    "data/Map021.json",
+    "data/Map022.json",
+    "data/Map023.json",
+    "data/Map024.json",
+    "data/Map025.json"
+  ],
+  "protectedFields": [
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/1"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/2"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/3"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/4"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/5"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/6"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/7"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/8"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/9"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/10"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/11"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/12"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/13"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/14"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/15"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/16"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/17"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/18"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/enemies/19"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/schemaVersion"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/mapId"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/lab"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/nativeMotionStates"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/coverage"
+    },
+    {
+      "path": "data/ArenaBattle.json",
+      "pointer": "/actors"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/1"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/2"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/3"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/4"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/5"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/6"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/7"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/8"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/9"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/10"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/11"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/12"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/13"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/14"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/15"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/16"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/17"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/18"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/enemies/19"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/schemaVersion"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/skillMotions"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/actors"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/weapons"
+    },
+    {
+      "path": "data/ArenaBattleMotion.json",
+      "pointer": "/weaponPoses"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/1"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/2"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/3"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/4"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/5"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/6"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/7"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/8"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/9"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/10"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/11"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/12"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/13"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/14"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/15"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/16"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/17"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/18"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/enemies/19"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/schemaVersion"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/limitScope"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/unknownEnemy"
+    },
+    {
+      "path": "data/ArenaLoot.json",
+      "pointer": "/technical"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/1"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/2"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/3"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/4"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/5"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/6"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/7"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/8"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/9"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/10"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/11"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/12"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/13"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/14"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/15"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/16"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/17"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/18"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/species/19"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/schemaVersion"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/metric"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/decisionFrames"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/pathNodeLimit"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/encounters"
+    },
+    {
+      "path": "data/ArenaPursuit.json",
+      "pointer": "/contactGrouping"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/0"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/1"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/2"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/3"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/4"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/5"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/6"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/7"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/8"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/9"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/10"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/11"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/12"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/13"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/14"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/15"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/16"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/17"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/18"
+    },
+    {
+      "path": "data/Enemies.json",
+      "pointer": "/19"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/0"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/1"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/2"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/3"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/4"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/5"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/6"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/7"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/8"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/9"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/10"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/11"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/12"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/13"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/14"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/15"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/16"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/17"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/18"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/19"
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "/20"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/1"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/2"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/3"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/4"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/5"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/6"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/7"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/8"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/9"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/10"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/11"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/12"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/13"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/14"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/15"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/16"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/17"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/18"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/extents/19"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/leftRatio"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/rightMargin"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/topMargin"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/bottomMargin"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/panelGap"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/gapRatio"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/minimumGap"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/contactFormation/panelWidth"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/schemaVersion"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/playerPanelWidth"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/commandHeight"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/hotbarHeight"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/slotCount"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/slotWidth"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/slotPrefix"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/categoryWidth"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/cardColumns"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/cardHeight"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/helpHeight"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/playerHome"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/enemyHomes"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/background"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/commands"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/skillLabels"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/technicalTroopId"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/technicalEventId"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/icons"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/enemyPanelOffsets"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/skillGlyphs"
+    },
+    {
+      "path": "data/ArenaBattleUI.json",
+      "pointer": "/areaBackgrounds"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/autoplayBgm"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/autoplayBgs"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/battleback1Name"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/battleback2Name"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/bgm"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/bgs"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/disableDashing"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/displayName"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/encounterList"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/encounterStep"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/height"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/width"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/note"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/parallaxLoopX"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/parallaxLoopY"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/parallaxName"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/parallaxShow"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/parallaxSx"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/parallaxSy"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/scrollType"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/specifyBattleback"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/tilesetId"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/data"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/0"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/1"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/2"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/3"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/4"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/5"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/6"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/7"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/8"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/9"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/10"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/11"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/12"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/13"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/14"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/15"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/16"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/17"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/18"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/19"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/20"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/21"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/22"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/23"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/24"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/25"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/26"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/27"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/28"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/29"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/30"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/31"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/32"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/33"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/34"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/35"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/36"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/37"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/38"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/39"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/40"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/41"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/42"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/43"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/44"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/45"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/46"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/47"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/48"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/49"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/50"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/51"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/52"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/53"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/54"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/55"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/56"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/57"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/58"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/59"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/60"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/61"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/62"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/63"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/64"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/65"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/66"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/67"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/68"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/69"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/70"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/71"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/72"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/73"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/74"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/75"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/76"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/77"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/78"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/79"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/80"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/81"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/82"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/83"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/84"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/85"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/86"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/87"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/88"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/89"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/90"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/91"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/92"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/93"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/94"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/95"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/96"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/97"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/98"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/99"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/100"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/101"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/102"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/103"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/104"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/105"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/106"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/107"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/108"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/109"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/110"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/111"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/112"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/113"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/114"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/115"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/116"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/117"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/118"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/119"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/120"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/121"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/122"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/123"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/124"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/125"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/126"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/127"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/128"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/129"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/130"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/131"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/132"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/133"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/134"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/135"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/136"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/137"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/138"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/139"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/140"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/141"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/142"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/143"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/144"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/145"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/146"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/147"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/148"
+    },
+    {
+      "path": "data/Map026.json",
+      "pointer": "/events/149"
+    }
+  ],
+  "assets": [
+    {
+      "path": "art/approved/spellsword-runtime-v01/idle.png",
+      "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+      "size": [
+        192,
+        160
+      ],
+      "approvedFrom": {
+        "ref": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+        "path": "art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png"
+      }
+    },
+    {
+      "path": "art/approved/spellsword-runtime-v01/south.png",
+      "sha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1",
+      "size": [
+        64,
+        80
+      ],
+      "approvedFrom": {
+        "ref": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+        "path": "art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png"
+      }
+    },
+    {
+      "path": "art/approved/spellsword-runtime-v01/walk.png",
+      "sha256": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+      "size": [
+        192,
+        320
+      ],
+      "approvedFrom": {
+        "ref": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d",
+        "path": "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png"
+      }
+    },
+    {
+      "path": "art/approved/spellsword-runtime-v01/strike.png",
+      "sha256": "b19ac5db2ad2b4279c2c0b6be2bbcb2816bf30f821a68af8aaad886d3a3b50c6",
+      "size": [
+        768,
+        160
+      ],
+      "approvedFrom": {
+        "ref": "f52b23d29520566a066d75e2b5ba4bb9bc47ae89",
+        "path": "art/candidates/spellsword-espada-v01/Arena_Combat_spellsword_sword_attack_v01.png"
+      }
+    },
+    {
+      "path": "art/approved/spellsword-runtime-v01/cast.png",
+      "sha256": "9ff5ebfde7a17f14794fa65d7e69ef5fd5e14b7cc397330d5ebdd055add5c921",
+      "size": [
+        768,
+        160
+      ],
+      "approvedFrom": {
+        "ref": "0dde53639a09314c501e12a937e2bd6afb179eab",
+        "path": "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png"
+      }
+    },
+    {
+      "path": "art/approved/spellsword-runtime-v01/hurt.png",
+      "sha256": "ca98303f647bbba649c19e5e676074acd2200336e137b84758f70e34b9b96c96",
+      "size": [
+        768,
+        160
+      ],
+      "approvedFrom": {
+        "ref": "56f1d51a2a610f1b9320b8fbf5a6c36877006b5a",
+        "path": "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png"
+      }
+    },
+    {
+      "path": "art/approved/spellsword-runtime-v01/defeat.png",
+      "sha256": "809e8a1384d2bc6e913d079ab01f53b4366bfad1ee812e830ba1fbf5e8d3e44a",
+      "size": [
+        1152,
+        160
+      ],
+      "approvedFrom": {
+        "ref": "bb046de1e52a9a9f6099609135b8134a2d49af1c",
+        "path": "art/candidates/spellsword-queda-v02/Arena_Combat_spellsword_fall_v02.png"
+      }
+    }
+  ],
+  "proposals": [
+    {
+      "ref": "refs/remotes/origin/feature/m02-stonekeep-wardrobe-oclusao-v02",
+      "contentPaths": [
+        "art/candidates/stonekeep-wardrobe-v01/**",
+        "tools/prototypes/stonekeep-object.js"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
+      "contentPaths": [
+        "data/Map026.json",
+        "data/ArenaHammerfellDungeon39.json",
+        "data/Tilesets.json",
+        "js/plugins/Arena_HammerfellDungeon39.js",
+        "img/characters/!$Arena_Hammerfell39_Column_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots1_V01.png",
+        "img/characters/!$Arena_Hammerfell39_Roots2_V01.png",
+        "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
+        "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
+      ]
+    },
+    {
+      "ref": "refs/remotes/origin/feature/qualidade-mapa-mundial-selecao",
+      "contentPaths": [
+        "js/plugins/Arena_WorldMap.js"
+      ]
+    },
+    {
+      "ref": "origin/feature/qualidade-aranha-geracoes",
+      "contentPaths": [
+        "img/enemies/Arena_Combat_spider_v01.png",
+        "art/candidates/aranha-geracoes/**"
+      ]
+    }
+  ],
+  "pages": {
+    "version": "mq02-test-42bd59e",
+    "sourceCommit": "42bd59eeae94b13a634d9976557a75d0b357252f",
+    "manifestSha256": "9d3d2ce72474c2f2b38e08e4d82c5323de52b1c8cbfcf7e52ffe84971f9d33ec",
+    "manifestUrl": "https://leandroalecrim.github.io/Arena/package-manifest.json",
+    "declarationPath": "doc/evidencias/mq02-preview-42bd59e/publication.json",
+    "onlineRequired": false
+  },
+  "manualTests": [
+    {
+      "id": "integrated-M02",
+      "status": "deferred"
+    },
+    {
+      "id": "M02-BAL",
+      "status": "pending"
+    },
+    {
+      "id": "pilot-manual-balance",
+      "status": "pending"
+    },
+    {
+      "id": "WARDROBE-niches",
+      "status": "pending"
+    }
+  ]
+}
