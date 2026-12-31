@@ -1,0 +1,15 @@
+{
+  "initialStatus": "failed",
+  "initialFailure": [
+    {
+      "id": "proposal.1",
+      "required": true,
+      "status": "fail",
+      "issue": "Protected proposal content changed: data/ArenaHammerfellDungeon39.json"
+    }
+  ],
+  "reason": "Original contract simultaneously allowed encounter additions to Map026/config and required these entire shared files unchanged under proposal. Replace whole-file proposal immutability only for those two shared files with stricter explicit semantic baseline guards for graphics/geometry/previous events/scenario/sample data. No game or verifier implementation change.",
+  "preserved": "Proposal ancestry/assets, whole Map026 data and all previous events, full scenario fields/config, previous entries/mapVisuals, all original roll fields/spawns, other records. Explicit allowed deltas only new20 mapVisual/5entries/5status labels/coverage count.",
+  "protectedFields": 468,
+  "notApproval": true
+}

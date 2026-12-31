@@ -1509,6 +1509,438 @@
     {
       "path": "data/Map026.json",
       "pointer": "/events/149"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/schemaVersion"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/mapId"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/tilesetId"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/areaId"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/title"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/entry"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/points"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/source"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/coordinates"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/doors"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/doorAnimationFrames"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/swimming"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/props"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/placeholders"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/treasures"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/restPoints"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/pending"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/coverage/openCells"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/coverage/openTiles"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/coverage/doors"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/coverage/props"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/coverage/sampleRolls"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/schemaVersion"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/mapId"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/areaId"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/completionQuestId"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/mapVisuals/1"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/mapVisuals/2"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/mapVisuals/19"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/0"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/1"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/2"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/3"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/4"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/5"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/6"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/7"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries/8"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/canonical"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/method"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/seed"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/playerLevelZeroBased"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/originalChancePercent"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/0/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/0/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/0/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/0/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/0/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/0/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/1/status"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/2/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/2/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/2/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/2/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/2/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/2/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/3/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/3/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/3/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/3/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/3/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/3/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/4/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/4/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/4/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/4/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/4/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/4/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/5/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/5/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/5/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/5/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/5/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/5/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/6/status"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/7/status"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/8/status"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/index"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/reference"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/encounterLevel"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/tableRow"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/original"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/spawns"
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls/9/status"
     }
   ],
   "assets": [
@@ -1628,8 +2060,6 @@
     {
       "ref": "refs/remotes/origin/review/hammerfell39-visuais-combinados",
       "contentPaths": [
-        "data/Map026.json",
-        "data/ArenaHammerfellDungeon39.json",
         "data/Tilesets.json",
         "js/plugins/Arena_HammerfellDungeon39.js",
         "img/characters/!$Arena_Hammerfell39_Column_V01.png",
@@ -1702,6 +2132,15 @@
       "where": {
         "field": "enemyId",
         "equals": 20
+      }
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/sample/rolls",
+      "equals": 10,
+      "where": {
+        "field": "status",
+        "equals": "implementado"
       }
     }
   ]
