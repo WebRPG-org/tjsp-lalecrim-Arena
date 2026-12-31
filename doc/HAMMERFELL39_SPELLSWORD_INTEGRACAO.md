@@ -51,6 +51,8 @@ Node/Python já disponíveis no ambiente Codex. Runner usa `ARENA_PLAYWRIGHT` ap
 
 **Não executados:** caminhada de um Spellsword cadastrado, ações nativas do Spellsword, dano, derrota, recompensas ou grupo com ele; não há cadastro funcional. Não se apresenta chamada de frame como prova desses fluxos. Não foi repetido o teste de campanha inteira nem a suíte do Mage já integrado, porque seus componentes não mudaram. Não se alegam saves históricos, compatibilidade nova, aprovação manual ou balanceamento.
 
+Verificador local: `technical_pass`, zero divergências obrigatórias de escopo, arquivos/campos protegidos, pixels aprovados e propostas declaradas. O relatório versionado refere-se à preparação `2bfbdfb`; a revisão final após evidências também é verificada. O status certifica somente a preparação visual declarada, **não** ativação ou sucesso funcional. Consulta online do Pages não executada. Map026/configuração/MapInfos não têm diff funcional ou de conteúdo Git; diferenças temporárias de final de linha da reconstrução inicial foram normalizadas pelo índice, sem perda de alterações alheias.
+
 ## Preservação e próximo passo delimitado
 
 Sem promoção para develop/main enquanto faltar a decisão e as verificações funcionais correspondentes. A feature preserva o trabalho já verificável para retomar sem refazer imagens. Após a escolha, completar cadastro/configuração e as cinco ocorrências pelo gerador, executar os checks focais e só então promover pelo Git Flow autorizado.
