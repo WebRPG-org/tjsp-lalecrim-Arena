@@ -17,7 +17,7 @@ const integratedBase=priorPlugins.some(p=>p.name==='Arena_HammerfellDungeon39');
 assert.deepEqual(list(raw('js/plugins.js').toString()).filter(p=>integratedBase||p.name!=='Arena_HammerfellDungeon39'),priorPlugins);
 const changed=git('diff','--name-only',BASE).trim().split('\n').filter(Boolean),runtime=changed.filter(f=>/^(data|js|img|audio|fonts|index)/.test(f)&&!/Map026|HammerfellDungeon39/.test(f)).sort();
 if(integratedBase){
- const allowed=['data/ArenaBattle.json','data/ArenaBattleMotion.json','data/ArenaBattleUI.json','data/ArenaLoot.json','data/ArenaPursuit.json','data/Enemies.json','data/Troops.json','img/characters/$Arena_mage_walk_v01.png','img/enemies/Arena_Combat_mage_v01.png','js/plugins/Arena_BattleMotion.js','js/plugins/Arena_BattleUI.js'];
+ const allowed=['data/ArenaBattle.json','data/ArenaBattleMotion.json','data/ArenaBattleUI.json','data/ArenaLoot.json','data/ArenaPursuit.json','data/Enemies.json','data/Troops.json','img/characters/$Arena_mage_walk_v01.png','img/enemies/Arena_Combat_mage_v01.png','img/characters/$Arena_spellsword_walk_v01.png','img/enemies/Arena_Combat_spellsword_v01.png','js/plugins/Arena_BattleMotion.js','js/plugins/Arena_BattleUI.js'];
  assert(runtime.every(f=>allowed.includes(f)),runtime.join('\n'));
  const priorMap=old('data/Map026.json');assert.deepEqual(read('data/Map026.json').events.slice(0,priorMap.events.length),priorMap.events);
  assert.deepEqual(read('data/Map026.json').data,priorMap.data);
@@ -32,7 +32,7 @@ for(let y=0;y<32;y++)for(let x=0;x<64;x++){
  const expected=stair?1:m===0?(f===13?5:4):(m>>12)===8?4:(m>>12)===11?6:1;if(expected!==1)open++;
  for(let dy=0;dy<3;dy++)for(let dx=0;dx<3;dx++)assert.equal(map.data[5*n+(2+y*3+dy)*196+2+(63-x)*3+dx],expected,'célula '+x+','+y);
 }
-assert.equal(open,1008);assert.equal(config.doors.length,14);assert.equal(config.props.length,11);assert.equal(config.encounters.entries.length,9);assert.deepEqual([config.treasures,config.restPoints],[[],[]]);
+assert.equal(open,1008);assert.equal(config.doors.length,14);assert.equal(config.props.length,11);assert.equal(config.encounters.entries.length,14);assert.deepEqual([config.treasures,config.restPoints],[[],[]]);
 assert(!JSON.stringify(read('data/ArenaRecovery.json')).includes('hammerfell39')&&!raw('data/ArenaWorldMap.json').includes('hammerfell39')&&!raw('data/ArenaCampaign.json').includes('hammerfell39'));
 checks.push('2048 células MIF correspondem à grade 3×3; 1008 abertas; sem vínculo com campanha, mapa mundial ou descanso');
 
@@ -170,7 +170,7 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
   assert.equal(await p.evaluate(()=>$arenaHammerfellDungeon39.encounters.entries.every(e=>!$gameMap.event(e.eventId)._erased)),true);
   assert.equal(await p.evaluate(()=>ArenaHammerfellDungeon39.store()),true);await p.evaluate(()=>$gameParty.gainGold(100));
   await p.reload();await title();assert.equal(await p.evaluate(()=>ArenaContinuation.labActive()||ArenaHammerfellDungeon39.load()),false);assert.equal(await storage(),stored);
-  await resumeCampaign();assert.equal(await storage(),stored);checks.push('reinício do piloto recria nove encontros e descarta RAM/ganhos; F5 descarta sessão; campanha retoma sem alteração');
+  await resumeCampaign();assert.equal(await storage(),stored);checks.push('reinício do piloto recria14 encontros e descarta RAM/ganhos; F5 descarta sessão; campanha retoma sem alteração');
   // Player profile: intercept only its existing debug setting, no disk mutation.
   const publicContext=await browser.newContext({viewport:{width:1100,height:850}}),publicPage=await publicContext.newPage();
   publicPage.on('pageerror',e=>errors.push(e.message));publicPage.on('response',r=>{if(r.status()>=400&&!r.url().includes('__arena_dev')&&!r.url().endsWith('favicon.ico'))missing.push(r.url());});
@@ -182,6 +182,7 @@ const server=http.createServer((q,r)=>{const f=path.join(R,decodeURIComponent(ne
   await publicContext.close();assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);checks.push('debug desabilitado: título só com comandos normais, nenhum acesso ao piloto; nenhum erro ou recurso ausente');
   fs.writeFileSync(path.join(OUT,'resultado.json'),JSON.stringify({base:BASE,browser:browser.version(),checks,errors,missing,fixture:{kind:'Controlled current-format campaign fixture',historicalSave:false,personalSavesUsed:false},isolation:{server:'127.0.0.1 ephemeral test port',browserContext:'disposable',persistentStorageBeforeAfterEqual:true},limits:'Automação não equivale à avaliação visual, de navegação ou de balanceamento do responsável.'},null,2)+'\n');console.log(checks.join('\n'));
  }catch(e){
-  fs.writeFileSync(path.join(OUT,'falha.json'),JSON.stringify({base:BASE,checks,error:String(e),scope:'Automação focal interrompida; não equivale a aprovação completa'},null,2)+'\n');throw e;
+  const diagnostic=await p.evaluate(()=>({scene:SceneManager._scene?.constructor?.name,map:window.$gameMap&&$gameMap.mapId(),transferring:window.$gamePlayer&&$gamePlayer.isTransferring(),canMove:window.$gamePlayer&&$gamePlayer.canMove(),message:window.$gameMessage&&$gameMessage.isBusy(),sceneChanging:SceneManager.isSceneChanging(),error:document.getElementById('ErrorPrinter')?.innerText,lab:window.ArenaContinuation&&ArenaContinuation.labActive(),saveLoad:window.ArenaPersistence&&ArenaPersistence.snapshot().version,loadIndex:SceneManager._scene?._listWindow?.index()})).catch(()=>null);
+  fs.writeFileSync(path.join(OUT,'falha.json'),JSON.stringify({base:BASE,checks,error:String(e),diagnostic,errors,missing,scope:'Automação focal interrompida; não equivale a aprovação completa'},null,2)+'\n');throw e;
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1);});

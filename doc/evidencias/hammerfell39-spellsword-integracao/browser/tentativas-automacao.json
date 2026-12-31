@@ -1,0 +1,12 @@
+[
+  {
+    "attempt": 1,
+    "result": {
+      "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded.",
+      "checks": [],
+      "errors": [],
+      "missing": []
+    },
+    "cause": "Keyboard.press completed down/up before MV input update; test fixture did not hold through frames. No game change."
+  }
+]

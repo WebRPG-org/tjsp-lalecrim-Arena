@@ -1,0 +1,10 @@
+{
+  "base": "4a81915f96eac6f88f3a949152117edd51d11475",
+  "checks": [
+    "duas reconstruções idênticas",
+    "registros anteriores, ordem dos plugins, geometria e IDs preexistentes preservados",
+    "2048 células MIF correspondem à grade 3×3; 1008 abertas; sem vínculo com campanha, mapa mundial ou descanso"
+  ],
+  "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded.",
+  "scope": "Automação focal interrompida; não equivale a aprovação completa"
+}

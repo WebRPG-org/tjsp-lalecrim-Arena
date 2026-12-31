@@ -1,0 +1,22 @@
+[
+  {
+    "attempt": 1,
+    "result": {
+      "base": "4a81915f96eac6f88f3a949152117edd51d11475",
+      "checks": [
+        "duas reconstru\u00e7\u00f5es id\u00eanticas",
+        "registros anteriores, ordem dos plugins, geometria e IDs preexistentes preservados",
+        "2048 c\u00e9lulas MIF correspondem \u00e0 grade 3\u00d73; 1008 abertas; sem v\u00ednculo com campanha, mapa mundial ou descanso"
+      ],
+      "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded.",
+      "scope": "Automa\u00e7\u00e3o focal interrompida; n\u00e3o equivale a aprova\u00e7\u00e3o completa"
+    },
+    "note": "Campaign fixture resume timed out before entry to pilot; diagnostic rerun needed. No game patch."
+  },
+  {
+    "attempt": 2,
+    "status": "pass",
+    "change": "Diagnostic logging in catch only; no test-flow or game change",
+    "note": "Timeout not reproduced. No claim that a baseline/game defect was confirmed."
+  }
+]

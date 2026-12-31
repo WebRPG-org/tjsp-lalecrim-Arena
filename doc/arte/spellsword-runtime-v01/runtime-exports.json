@@ -1,0 +1,118 @@
+{
+  "approval": "all supplied poses/actions approved; fall v02 bb046de, v01 excluded",
+  "sources": [
+    {
+      "key": "idle",
+      "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+      "originalPath": "art/candidates/spellsword-v02/Arena_Combat_spellsword_idle_v02.png",
+      "path": "art/approved/spellsword-runtime-v01/idle.png",
+      "sha256": "16194359ba0328d8fe3bff298f2e5e2f9486b7730489446a484bffbb06d452ef",
+      "size": [
+        192,
+        160
+      ]
+    },
+    {
+      "key": "south",
+      "commit": "c653c9d63dc43d55e3611b937e3ecf05e2c1f27e",
+      "originalPath": "art/candidates/spellsword-v02/$Arena_spellsword_south_v02.png",
+      "path": "art/approved/spellsword-runtime-v01/south.png",
+      "sha256": "b1fc8007496f71484a85af22c2d1db0627494730c91f99cf9dad9f5c6d15dcb1",
+      "size": [
+        64,
+        80
+      ]
+    },
+    {
+      "key": "walk",
+      "commit": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d",
+      "originalPath": "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png",
+      "path": "art/approved/spellsword-runtime-v01/walk.png",
+      "sha256": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+      "size": [
+        192,
+        320
+      ]
+    },
+    {
+      "key": "strike",
+      "commit": "f52b23d29520566a066d75e2b5ba4bb9bc47ae89",
+      "originalPath": "art/candidates/spellsword-espada-v01/Arena_Combat_spellsword_sword_attack_v01.png",
+      "path": "art/approved/spellsword-runtime-v01/strike.png",
+      "sha256": "b19ac5db2ad2b4279c2c0b6be2bbcb2816bf30f821a68af8aaad886d3a3b50c6",
+      "size": [
+        768,
+        160
+      ]
+    },
+    {
+      "key": "cast",
+      "commit": "0dde53639a09314c501e12a937e2bd6afb179eab",
+      "originalPath": "art/candidates/spellsword-conjuracao-v01/Arena_Combat_spellsword_cast_v01.png",
+      "path": "art/approved/spellsword-runtime-v01/cast.png",
+      "sha256": "9ff5ebfde7a17f14794fa65d7e69ef5fd5e14b7cc397330d5ebdd055add5c921",
+      "size": [
+        768,
+        160
+      ]
+    },
+    {
+      "key": "hurt",
+      "commit": "56f1d51a2a610f1b9320b8fbf5a6c36877006b5a",
+      "originalPath": "art/candidates/spellsword-dano-v01/Arena_Combat_spellsword_hurt_v01.png",
+      "path": "art/approved/spellsword-runtime-v01/hurt.png",
+      "sha256": "ca98303f647bbba649c19e5e676074acd2200336e137b84758f70e34b9b96c96",
+      "size": [
+        768,
+        160
+      ]
+    },
+    {
+      "key": "defeat",
+      "commit": "bb046de1e52a9a9f6099609135b8134a2d49af1c",
+      "originalPath": "art/candidates/spellsword-queda-v02/Arena_Combat_spellsword_fall_v02.png",
+      "path": "art/approved/spellsword-runtime-v01/defeat.png",
+      "sha256": "809e8a1384d2bc6e913d079ab01f53b4366bfad1ee812e830ba1fbf5e8d3e44a",
+      "size": [
+        1152,
+        160
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "path": "img/enemies/Arena_Combat_spellsword_v01.png",
+      "sha256": "3e664d81535bc0b56c8e563b4cd17635cef401226188eddcb3ad5e49c7ec3a41"
+    },
+    {
+      "path": "img/characters/$Arena_spellsword_walk_v01.png",
+      "sha256": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07"
+    }
+  ],
+  "transforms": "integer row translation only; no mask, mirror, rescale, repaint or regeneration",
+  "rows": [
+    "idle",
+    "strike",
+    "cast",
+    "hurt",
+    "defeat"
+  ],
+  "cell": [
+    192,
+    160
+  ],
+  "ground": 152,
+  "extents": {
+    "left": -77,
+    "right": 48,
+    "top": -100,
+    "bottom": 0
+  },
+  "functionalDecision": "Owner authorized exact technical Mage profile reuse: attributes and Atacar+existing Dardo de fogo; RAM pilot only, not original fidelity, balance approval or final campaign profile",
+  "castImpact": {
+    "index": 2,
+    "tick": 22,
+    "note": "visual release gate only; actions still require native configuration"
+  },
+  "rejectedV01": "not copied, not activated; no preview/master/GIF imported into runtime"
+}
