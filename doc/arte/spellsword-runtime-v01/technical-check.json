@@ -1,0 +1,12 @@
+{
+  "status": "visual-assets-pass_functional-blocked",
+  "approvedImages": 7,
+  "exactPixelRows": 5,
+  "walkByteIdentical": true,
+  "approvedFallV02": true,
+  "rejectedFallV01Excluded": true,
+  "expectedOccurrences": 5,
+  "activeOccurrences": 0,
+  "functionalDecision": "pending owner selection; no provisional attributes/repertoire silently assigned",
+  "limits": "Static checks only; no manual or balance approval"
+}

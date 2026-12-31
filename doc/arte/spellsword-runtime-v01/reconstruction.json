@@ -1,0 +1,11 @@
+{
+  "twoExportsIdentical": true,
+  "hashes": {
+    "img/enemies/Arena_Combat_spellsword_v01.png": "3e664d81535bc0b56c8e563b4cd17635cef401226188eddcb3ad5e49c7ec3a41",
+    "img/characters/$Arena_spellsword_walk_v01.png": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+    "doc/arte/spellsword-runtime-v01/profile.json": "56a6c66cc28d36f91d88b9a12f6bdcb52499c06e2fe2ce3280dc6e1690775d19",
+    "doc/arte/spellsword-runtime-v01/runtime-exports.json": "e67cd894cdd5fcb6f48e4b5dbafd7c730bc8403c35fce52903f8287f46bc418f"
+  },
+  "baseGeneratorReproduced": true,
+  "scope": "visual packing only; no functional registration"
+}

@@ -1594,6 +1594,26 @@
         "ref": "bb046de1e52a9a9f6099609135b8134a2d49af1c",
         "path": "art/candidates/spellsword-queda-v02/Arena_Combat_spellsword_fall_v02.png"
       }
+    },
+    {
+      "path": "img/enemies/Arena_Combat_spellsword_v01.png",
+      "sha256": "3e664d81535bc0b56c8e563b4cd17635cef401226188eddcb3ad5e49c7ec3a41",
+      "size": [
+        1152,
+        800
+      ]
+    },
+    {
+      "path": "img/characters/$Arena_spellsword_walk_v01.png",
+      "sha256": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+      "size": [
+        192,
+        320
+      ],
+      "approvedFrom": {
+        "ref": "03f1d76f55177b61462013dd7ff5a6f8c3683a1d",
+        "path": "art/candidates/spellsword-walk-v01/$Arena_spellsword_walk_v01.png"
+      }
     }
   ],
   "proposals": [

@@ -1,0 +1,51 @@
+{
+  "status": "visual-assets-and-isolation-pass_functional-blocked",
+  "checks": [
+    "hub debug com teclado; entrada RAM; salvamento normal bloqueado",
+    "PNG de combate e caminhada decodificados; frames técnicos válidos; Mage preservado; sem executar combate do Spellsword",
+    "guardar/carregar somente RAM e descarte ao título; armazenamento do contexto intacto",
+    "debug desativado: sem entrada no título e API start recusada"
+  ],
+  "decision": "pending owner selection; no provisional attributes/repertoire silently assigned",
+  "rendered": {
+    "idle": [
+      0
+    ],
+    "strike": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cast": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "hurt": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "defeat": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "errors": [],
+  "missing": [],
+  "browser": "159.0.8154.113",
+  "notExecuted": [
+    "Spellsword movement/events: no functional registration yet",
+    "Native Spellsword actions/damage/defeat/rewards: functional profile decision pending",
+    "Historical saves or personal storage; none accessed"
+  ],
+  "technicalCalls": "Sprite.setFrame only, not native battle actions",
+  "manual": "adiado"
+}
