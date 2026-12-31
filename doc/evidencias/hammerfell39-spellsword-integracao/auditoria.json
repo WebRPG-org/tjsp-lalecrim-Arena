@@ -1,0 +1,37 @@
+{
+  "base": "4a81915f96eac6f88f3a949152117edd51d11475",
+  "implementation": "c23b494",
+  "status": "technical-pass_manual-and-balance-deferred",
+  "unchanged": {
+    "js/plugins.js": "abfba7982603ba5b42520ea149e4fc6120a9945bd8bdbce7be527574c3125062",
+    "js/plugins/Arena_HammerfellDungeon39.js": "706edce02a0f02a890581d6cf68093cdc1053e7bd30ee1f569f45190e2beda39",
+    "data/ArenaCampaign.json": "4c1b07bd5a8b2ee8dd6cefd29837084c8ceb49f411348b2cbf2aa4dba7e09264",
+    "data/ArenaWorldMap.json": "e23cd6db6ae80fd9f4d501a094b7d0700fb40d3bea62a0fdb09f15f5038f05de",
+    "data/Skills.json": "40d98748079412608c958c98407dadb43d2fde45627ebf1e0a2f41976a2cb853",
+    "data/ArenaRecovery.json": "74c810e5341920dc03149db66d8ec9d50da10ef2dff9372d9b3c2a70e18d5417",
+    "data/Map015.json": "e34b66620a0c8f802af3271af4001db4a838ba1582eefb5dbb38fb3c16c63b91",
+    "data/Map013.json": "2612c7b739281e4dfad18c75dffc26e4d08497468211734b3b7ab9e01be6168e",
+    "img/enemies/Arena_Combat_mage_v01.png": "40094c46624092773f319c4050f79080cc4e815e32017d748a15266b8d9c502b",
+    "img/characters/$Arena_mage_walk_v01.png": "2879c5e5048cb5c031932a59a14a82516798c62d84219a15ba1260dda6750e58"
+  },
+  "nativeEvidence": "funcional/resultado.json",
+  "isolationEvidence": "isolamento/resultado.json",
+  "validation": [
+    "check-spellsword-runtime.py PASS",
+    "validate-battle-motion.cjs PASS20enemies/16actors",
+    "test-motion-timeline.cjs PASS",
+    "Native Chrome functional PASS",
+    "Chrome pilot/campaign isolation PASS"
+  ],
+  "approvedFall": "bb046de",
+  "rejectedFallV01NotActivated": true,
+  "scope": "Only approved source PNGs, combined atlas/walk, new Enemy20/Troop21 and five existing pilot origins; no runtime JS, skill/rule/quest/world changes",
+  "historicalFailures": "Initial resume fixture timeout before pilot not reproduced on diagnostic rerun; no game fix or proven baseline defect",
+  "notApproved": [
+    "manual integrated gameplay",
+    "balance",
+    "original fidelity",
+    "milestone closure"
+  ],
+  "pages": "mq02-test-42bd59e unchanged, no deploy"
+}
