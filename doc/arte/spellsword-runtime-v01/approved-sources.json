@@ -131,5 +131,17 @@
       "impact": null
     }
   },
-  "functionalDecision": "pending owner selection; no provisional attributes/repertoire silently assigned"
+  "functionalDecision": "Owner authorized exact technical Mage profile reuse: attributes and Atacar+existing Dardo de fogo; RAM pilot only, not original fidelity, balance approval or final campaign profile",
+  "functionalProfile": {
+    "sourceEnemyId": 19,
+    "sourceTroopId": 20,
+    "enemyId": 20,
+    "troopId": 21,
+    "skills": [
+      1,
+      10
+    ],
+    "copy": "deep independent copies; no mutable data shared with Mage",
+    "scope": "optional Hammerfell39 RAM only"
+  }
 }

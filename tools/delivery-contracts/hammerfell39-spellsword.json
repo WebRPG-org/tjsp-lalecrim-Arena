@@ -1677,5 +1677,31 @@
       "id": "WARDROBE-niches",
       "status": "pending"
     }
+  ],
+  "counts": [
+    {
+      "path": "data/Enemies.json",
+      "pointer": "",
+      "equals": 21
+    },
+    {
+      "path": "data/Troops.json",
+      "pointer": "",
+      "equals": 22
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries",
+      "equals": 14
+    },
+    {
+      "path": "data/ArenaHammerfellDungeon39.json",
+      "pointer": "/encounters/entries",
+      "equals": 5,
+      "where": {
+        "field": "enemyId",
+        "equals": 20
+      }
+    }
   ]
 }
