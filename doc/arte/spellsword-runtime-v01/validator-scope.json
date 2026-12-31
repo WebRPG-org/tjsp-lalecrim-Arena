@@ -1,0 +1,5 @@
+{
+  "reason": "Existing validator hardcodes enemy19 authored1/4/4/4/6 frames and all other IDs>=9 as4; newly approved enemy20 needs its explicit documented contract. Add enemy20 exception matching approved frames; preserve every prior expectation and baseline.",
+  "allowedPath": "tools/validate-battle-motion.cjs",
+  "beforeImplementation": true
+}

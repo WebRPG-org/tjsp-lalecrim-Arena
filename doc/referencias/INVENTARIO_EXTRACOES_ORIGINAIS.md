@@ -196,3 +196,7 @@ Os encaminhamentos abaixo são possibilidades condicionais, não tarefas iniciad
 ## Pesquisa de alinhamento SWORD/CHN/LTR integrada
 
 [Relatório](../SPELLSWORD_ALINHAMENTO_SWORD.md) · [manifesto](../evidencias/spellsword-sword-alinhamento.json) · [revisão focal](../evidencias/revisao-alinhamento-spellsword.json), origem `248cf16`. Trata do uso inferido de seis recursos existentes, não de uma nova extração: **55 conjuntos e contagens de quadros preservados**. Hashes das fontes,16 trechos de bytes,índice/cabeçalhos dos6 CFA e4 cálculos conferidos somente para leitura. Nenhum pixel foi decodificado, composto ou versionado nesta revisão. O significado das rotinas continua interpretação estática do autor, sem observação visual do DOS ou autorização para animar/alterar o Spellsword v02.
+
+## Spellsword — aprovação/integração dos assets derivados
+
+Conjunto do projeto aprovado: poses `c653c9d`, caminhada `03f1d76`, espada `f52b23d`, conjuração `0dde536`, dano `56f1d51`, queda **v02 `bb046de`**. Integração técnica no piloto debug/RAM com cinco origens existentes e perfil técnico do Mage reutilizado por autorização explícita; não representa fidelidade/balanceamento do original. [Cadastro e limites](../HAMMERFELL39_SPELLSWORD_INTEGRACAO.md). Queda v01 reprovada e propostas restantes preservadas fora do runtime. Esta atualização não muda contagens, hashes ou status das extrações originais e não versiona seus pixels.

@@ -1,0 +1,20 @@
+{
+  "twoCombinedRebuildsIdentical": true,
+  "base": "4a81915f96eac6f88f3a949152117edd51d11475",
+  "evidence": "doc/evidencias/hammerfell39-spellsword-integracao/funcional/resultado.json",
+  "hashes": {
+    "img/enemies/Arena_Combat_spellsword_v01.png": "3e664d81535bc0b56c8e563b4cd17635cef401226188eddcb3ad5e49c7ec3a41",
+    "img/characters/$Arena_spellsword_walk_v01.png": "89e313ed9fa2272c9fc88df8e3935d5742e016878582e35fead6f198b4736d07",
+    "doc/arte/spellsword-runtime-v01/profile.json": "f05ccb20febcfdbd07528a249fc482cb5b07a10596468df93afa4e228b6c22c9",
+    "doc/arte/spellsword-runtime-v01/runtime-exports.json": "51bde9c26a46c833dc8a435d4d23419f703c93ae1586e170908a192bbe7864cb",
+    "data/Enemies.json": "822d4865eab641f3caa4446478d2fc48e14dc4206252ff214fca9d19c6e4246d",
+    "data/Troops.json": "9488df546dbfb22f98dc041c862a7323357b70f34c93748f5e72884ca1fc1bae",
+    "data/ArenaBattle.json": "af510874abb677e32e240409b2e0ba10e1938465feabd0517440f578d2b29221",
+    "data/ArenaBattleMotion.json": "2c5142f3f6a5fc91d4eb4b53984f8307a842606197302c261496bcbe99d096a3",
+    "data/ArenaBattleUI.json": "4b0d36dd5ec10f4a736c70dd3ce73c4ba7f4e0a3b3d41e7e6d1f4b859a3c7d06",
+    "data/ArenaLoot.json": "6cdb1c0f4af278af31b7d2572fd331ddac81c4889eb8adc57273aeeaa08e7b7a",
+    "data/ArenaPursuit.json": "5483174c9b9da2946ea20db126d6126bb64268a35900f15372e7509f2b78c46e",
+    "data/Map026.json": "0e99c13e742c2e8fb8479b8a5d35829a435011ddf2b3ccb425233f748cf52133",
+    "data/ArenaHammerfellDungeon39.json": "aeb0adb757d2ec85b3324de4139ece79393fdc75033dac9a268e717f63823ec8"
+  }
+}

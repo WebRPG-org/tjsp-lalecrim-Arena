@@ -1,8 +1,18 @@
 # Hammerfell · dungeon 39 — piloto opcional
 
-## Estado operacional — Mage masculino integrado tecnicamente
+## Estado vigente — Spellsword aprovado integrado tecnicamente
 
-Esta seção prevalece sobre as contagens históricas abaixo. Integração em `feature/integracao-hammerfell39-mage`, baseada em `origin/develop 2fca833fffcb0307e1255501bbfe9fe36c6330cc`. Implementação funcional no commit `0aaa5df4a7750191afcaaa05ce72778063929db7`. Histórico de arte incorporado pelo merge `1519640`, vindo de `feature/opcional-hammerfell39-mage-queda` em `aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6`. **O responsável aprovou explicitamente a queda nesse commit.** Permanecem as aprovações da espera `40e93c6`, mapa `0eb7f7e`, caminhada `a8ad2fb`, cajado `75115c0`, conjuração `a95c367` e reação `ff04d69`. Os registros originais de candidata são históricos e foram preservados; essa aprovação artística não aprova parâmetros, navegação ou balanceamento.
+Integração em `feature/integracao-hammerfell39-spellsword`, base develop `4a81915`. O responsável aprovou poses `c653c9d`, caminhada `03f1d76`, espada `f52b23d`, conjuração `0dde536`, reação `56f1d51` e queda **v02 `bb046de`**. Queda v01 reprovada não foi ativada. Sem geração de imagens.
+
+**14 exemplares ativos:** quatro ratos, quatro goblins, um Mage preservado e cinco Spellswords nas origens já sorteadas, eventos150–154. Mesmo mapa/portas/água/geometria e IDs anteriores. Enemy20/Troop21 próprio, cópias profundas do perfil técnico do Mage19/Troop20 expressamente autorizadas pelo responsável: mesmos atributos `[40,24,10,5,4,3,8,5]`, Atacar e Dardo de fogo(Mana6), recompensas técnicas vazias e perseguição compartilhada. **Exclusivamente teste RAM, não fidelidade original, balanceamento aprovado ou perfil definitivo de campanha.**
+
+[Cadastro, posições, pixels, comandos, evidências e limitações](HAMMERFELL39_SPELLSWORD_INTEGRACAO.md). Espada/conjuração processam ação/custo/efeito nativo uma vez, reação é apenas visual; queda v02 toca uma vez e termina caída. Nenhum cadáver de mapa ou loot no corpo. Testes manuais/M02-BAL continuam pendentes.
+
+Acesso somente **Título → Testes / Debug → Campanha e mapas → Hammerfell39 RAM**, oculto/desabilitado no perfil público; sem vínculo com campanha/mundo, save normal bloqueado e descarte ao título. Pages congelado, propostas de cenário e demais pendentes separadas.
+
+## Histórico preservado — integração anterior do Mage
+
+Esta seção registra a integração anterior; o estado vigente do Spellsword e as novas contagens estão acima. Integração em `feature/integracao-hammerfell39-mage`, baseada em `origin/develop 2fca833fffcb0307e1255501bbfe9fe36c6330cc`. Implementação funcional no commit `0aaa5df4a7750191afcaaa05ce72778063929db7`. Histórico de arte incorporado pelo merge `1519640`, vindo de `feature/opcional-hammerfell39-mage-queda` em `aa078677dca356eafa11f1e5bf3f6e8f7b23ebc6`. **O responsável aprovou explicitamente a queda nesse commit.** Permanecem as aprovações da espera `40e93c6`, mapa `0eb7f7e`, caminhada `a8ad2fb`, cajado `75115c0`, conjuração `a95c367` e reação `ff04d69`. Os registros originais de candidata são históricos e foram preservados; essa aprovação artística não aprova parâmetros, navegação ou balanceamento.
 
 **Cobertura atual:** nove exemplares ativos (quatro ratos, quatro goblins e um Mage), dez sorteios preservados; cinco ocorrências de Spellsword continuam pendentes. O Mage ocupa a origem já sorteada `hammerfell39.sample.8.1`, MIF **(59,28)**, Map026 **(15,87)**; o ponto de referência do sorteio é MIF(60,27), não sua posição de spawn. Foi acrescentado depois dos oito eventos existentes para preservar seus IDs. Não houve novo sorteio, deslocamento de inimigos, alteração de geometria, porta, água, tesouro, encontro da campanha ou mapa mundial.
 
