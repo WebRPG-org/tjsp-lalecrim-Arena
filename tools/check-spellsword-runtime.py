@@ -39,15 +39,27 @@ def main():
     expected=[(1,[8,24]),(3,[26,6]),(4,[26,14]),(5,[28,25]),(6,[34,25])]
     assert [(r['index'],r['spawns'][0]) for r in rolls]==expected
     active=[e for e in config['encounters']['entries'] if e['enemyId']==20]
-    if approved['functionalDecision']!='pending owner selection; no provisional attributes/repertoire silently assigned':
-        assert len(active)==5
-        for e,(roll,original) in zip(active,expected):
-            assert e['id']==f'hammerfell39.sample.{roll}.1' and e['sourceOriginal']==original
-            assert e['origin']==[3+3*(63-original[0]),3+3*original[1]]
-            assert read('data/Map026.json')['events'][e['eventId']]['pages'][0]['image']['characterName']=='$Arena_spellsword_walk_v01'
-        assert read('data/ArenaBattleMotion.json')['enemies']['20']==profile
-    else:assert not active
-    print(json.dumps(dict(status='visual-assets-pass_functional-blocked' if not active else 'technical-pass',approvedImages=7,exactPixelRows=5,walkByteIdentical=True,
+    assert approved['functionalProfile']['sourceEnemyId']==19 and approved['functionalProfile']['skills']==[1,10]
+    assert len(active)==5
+    for e,(roll,original) in zip(active,expected):
+        assert e['id']==f'hammerfell39.sample.{roll}.1' and e['sourceOriginal']==original
+        assert e['origin']==[3+3*(63-original[0]),3+3*original[1]]
+        assert read('data/Map026.json')['events'][e['eventId']]['pages'][0]['image']['characterName']=='$Arena_spellsword_walk_v01'
+    assert read('data/ArenaBattleMotion.json')['enemies']['20']==profile
+    enemies=read('data/Enemies.json');mage,spell=enemies[19],enemies[20]
+    assert spell['id']==20 and spell['name']=='Spellsword'
+    for key in mage:
+        if key not in ['id','name','note']:assert spell[key]==mage[key],key
+    assert spell['params'] is not mage['params'] and spell['actions'] is not mage['actions']
+    assert [a['skillId'] for a in spell['actions']]==[1,10]
+    assert profile['skillMotions']=={'10':'cast'} and profile['motions']['cast']['impact']==2
+    troop=read('data/Troops.json')[21];assert troop['name']=='Spellsword' and len(troop['members'])==1 and troop['members'][0]['enemyId']==20
+    assert [e['eventId'] for e in active]==list(range(150,155))
+    assert len({e['id'] for e in config['encounters']['entries']})==14
+    assert read('data/ArenaPursuit.json')['species']['20']=={**read('data/ArenaPursuit.json')['species']['19'],'name':'Spellsword'}
+    ui=read('data/ArenaBattleUI.json');assert ui['contactFormation']['extents']['20']==output['extents']
+    assert profile['motions']['defeat']['frames'][-1]['rect']==[960,640,192,160]
+    print(json.dumps(dict(status='technical-pass',approvedImages=7,exactPixelRows=5,walkByteIdentical=True,
         approvedFallV02=True,rejectedFallV01Excluded=True,expectedOccurrences=5,activeOccurrences=len(active),
         functionalDecision=approved['functionalDecision'],limits='Static checks only; no manual or balance approval'),ensure_ascii=False))
 

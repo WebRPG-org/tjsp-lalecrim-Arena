@@ -8,6 +8,9 @@
   "version": "spellsword-approved-fall-v02",
   "facing": "left",
   "actionMotion": "strike",
+  "skillMotions": {
+    "10": "cast"
+  },
   "motions": {
     "idle": {
       "frames": [
