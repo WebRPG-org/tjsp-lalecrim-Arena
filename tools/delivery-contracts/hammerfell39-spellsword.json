@@ -25,7 +25,8 @@
     "doc/HAMMERFELL39_SPELLSWORD_INTEGRACAO.md",
     "doc/HAMMERFELL_DUNGEON39_PILOTO.md",
     "doc/referencias/CATALOGO_HUMANOS_MAGE_SPELLSWORD.md",
-    "doc/referencias/INVENTARIO_EXTRACOES_ORIGINAIS.md"
+    "doc/referencias/INVENTARIO_EXTRACOES_ORIGINAIS.md",
+    "tools/validate-battle-motion.cjs"
   ],
   "protectedFiles": [
     "js/**",
