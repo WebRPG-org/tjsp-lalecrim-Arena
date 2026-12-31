@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "verifierSha256": "1521ac7e458d850e010e35ed708241f10c5b52caf48c5d591d0866d9738f57b8",
   "contract": "hammerfell39-spellsword",
-  "contractSha256": "ebcdea55f3d566df0c4b11495cf5e84c48051660b23b2be7d737c633edf9cdee",
+  "contractSha256": "68d35bd63c290c63f44e23e39ded2bc7a16cf625e0d2c86cfe4e8871f5ba48f9",
   "base": {
     "ref": "4a81915f96eac6f88f3a949152117edd51d11475",
     "commit": "4a81915f96eac6f88f3a949152117edd51d11475"
   },
   "delivery": {
     "ref": "HEAD",
-    "commit": "2bfbdfbf246b7b2cc9eff5eb1e0ae1976e980e08"
+    "commit": "ba0a90321d55fefd05ed1843816e3b3274af2ae5"
   },
   "status": "technical_pass",
   "checks": [
@@ -18,7 +18,7 @@
       "required": true,
       "observed": {
         "changed": {
-          "count": 23,
+          "count": 75,
           "shown": [
             "art/approved/spellsword-runtime-v01/cast.png",
             "art/approved/spellsword-runtime-v01/defeat.png",
@@ -27,14 +27,14 @@
             "art/approved/spellsword-runtime-v01/south.png",
             "art/approved/spellsword-runtime-v01/strike.png",
             "art/approved/spellsword-runtime-v01/walk.png",
-            "doc/HAMMERFELL39_SPELLSWORD_INTEGRACAO.md",
-            "doc/arte/spellsword-runtime-v01/approved-sources.json",
-            "doc/arte/spellsword-runtime-v01/profile.json",
-            "doc/arte/spellsword-runtime-v01/reconstruction.json",
-            "doc/arte/spellsword-runtime-v01/runtime-exports.json"
+            "data/ArenaBattle.json",
+            "data/ArenaBattleMotion.json",
+            "data/ArenaBattleUI.json",
+            "data/ArenaHammerfellDungeon39.json",
+            "data/ArenaLoot.json"
           ],
-          "omitted": 11,
-          "sha256": "c30d19a613e1b4cfecdcccc2f25bfbc6053275db97e10ea6484c2baaf1790ab2"
+          "omitted": 63,
+          "sha256": "422d3c7000ef9471b21c423f4a866192eaa5d2595abd56a2a5caf908a9eaff88"
         },
         "outsideScope": 0
       },
@@ -53,7 +53,7 @@
       "id": "protected.fields",
       "required": true,
       "observed": {
-        "fieldsCompared": 360
+        "fieldsCompared": 468
       },
       "status": "pass"
     },
@@ -67,8 +67,11 @@
     },
     {
       "id": "counts",
-      "required": false,
-      "status": "not_declared"
+      "required": true,
+      "observed": {
+        "countsCompared": 5
+      },
+      "status": "pass"
     },
     {
       "id": "proposal.0",
@@ -95,8 +98,6 @@
         "commit": "84c7507d817b5296eb579270bf4b4d42fee86aca",
         "ancestor": false,
         "contentPaths": [
-          "data/Map026.json",
-          "data/ArenaHammerfellDungeon39.json",
           "data/Tilesets.json",
           "js/plugins/Arena_HammerfellDungeon39.js",
           "img/characters/!$Arena_Hammerfell39_Column_V01.png",
@@ -105,7 +106,7 @@
           "img/characters/!$Arena_Hammerfell39_StairUp_V01.png",
           "img/tilesets/Arena_Hammerfell39_RFloorC2_V01.png"
         ],
-        "filesCompared": 4,
+        "filesCompared": 2,
         "emptyPathsVerifiedAbsent": false,
         "limit": "No universal detection of renamed/modified copies outside declared paths"
       },

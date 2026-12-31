@@ -71,6 +71,10 @@ Resultado de [isolamento](evidencias/hammerfell39-spellsword-integracao/isolamen
 
 O verificador local deve ser lido como certificação de escopo/contratos, não suíte completa ou aprovação manual. Conferidos somente checks pertinentes; não houve nova avaliação de balanceamento, original DOS ou save histórico/pessoal.
 
+Verificação final: `technical_pass`, zero divergências obrigatórias; contagens21registros de Enemies(incluindo null)/22de Troops,14encontros e cinco Spellswords, hashes dos PNGs aprovados, campos anteriores/Mage e propostas preservados. [Relatório local](evidencias/hammerfell39-spellsword-integracao/delivery-check.json) identifica a referência verificada `ba0a903`; o commit final de evidências também passa pelo comando antes da promoção. O primeiro contrato tinha uma guarda de arquivo inteiro incompatível com a autorização explícita de acrescentar encontros em Map026/config. [Ajuste documentado](evidencias/hammerfell39-spellsword-integracao/contract-refinement.json): mantidas ancestralidade/assets das propostas e substituída apenas essa guarda por baseline de todas as camadas, eventos anteriores e campos de cenário/sorteio; não houve alteração do verificador ou jogo para passar. Pages online não consultado/publicado.
+
+Para reproduzir os runners desta integração, definir `ARENA_TEST_BASE=4a81915f96eac6f88f3a949152117edd51d11475` e `ARENA_EVIDENCE_DIR=doc/evidencias/hammerfell39-spellsword-integracao/isolamento` no runner geral. Chrome159 e dependências Node/Python já existentes foram utilizados; sem instalar pacotes. Evidências de carregamento técnico anteriores permanecem históricas e separadas das ações nativas desta execução.
+
 ## Retenção
 
 Uma worktree `D:/RPG Maker MV/Projects/Arena-worktrees/integracao-hammerfell39-spellsword`, mesmos recursos da preparação. Sem cópias completas por teste, caches duplicados ou saves pessoais. Evidências focalizadas em `doc/evidencias/hammerfell39-spellsword-integracao`. Propostas/fontes aprovadas anteriores preservadas; retirada deste checkout somente após conferir publicação, conteúdo único/ignorado e consumidores, conforme diretiva.
